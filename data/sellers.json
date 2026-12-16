@@ -7,9 +7,11 @@
   ],
   "resources": [],
   "listed_endpoints": 0,
-  "payments": 1758,
-  "usdc": 29.515846,
-  "payers_hint": null,
+  "payments": 1746,
+  "usdc": 23.325846,
+  "payers": 26,
+  "relayed_share": 1.0,
+  "classic_transfers_excluded": 2,
   "first_paid": "2026-04-10T07:03:57Z",
   "last_paid": "2026-12-14T01:00:54Z",
   "daily": {
@@ -58,7 +60,6 @@
    "2026-08-10": 5,
    "2026-08-11": 6,
    "2026-08-12": 6,
-   "2026-08-13": 4,
    "2026-08-14": 3,
    "2026-08-17": 3,
    "2026-08-18": 21,
@@ -81,7 +82,7 @@
    "2026-09-12": 10,
    "2026-09-13": 11,
    "2026-09-14": 12,
-   "2026-09-15": 41,
+   "2026-09-15": 33,
    "2026-09-16": 10,
    "2026-09-17": 11,
    "2026-09-18": 9,
@@ -149,12 +150,12 @@
    "2026-12-10": 2,
    "2026-12-14": 2
   },
-  "sample_ops": [
-   "283398061203079169",
-   "283398044023394305",
-   "283101227423318017",
-   "283101205948469249",
-   "283029312491450369"
+  "sample_txs": [
+   "ac8efbd4d541c4d424c0298ec070264751d24f96f9b7181a5218b6c2984490bb",
+   "6b93b193fb2a175a7a7141e33e561b38927ffe1843171f0f79071b23172455f3",
+   "cacdebc1be7002095f88b96975d997c39d12ba0b1bc5dd7816770d404abec956",
+   "755ab01c013dcedcba09e9ffce2419c5b3def9f8f6949b587ce763447e061c18",
+   "c38282080b014710353c3a5b2b15915061bfdaa1ea3f998671554af2ae89763b"
   ]
  },
  {
@@ -290,13 +291,13 @@
     "description": null
    },
    {
-    "url": "https://agent402.tools/api/company-financials",
-    "price_usdc": 0.015,
+    "url": "https://agent402.tools/api/skill/crypto-dossier",
+    "price_usdc": 0.027,
     "description": null
    },
    {
-    "url": "https://agent402.tools/api/skill/crypto-dossier",
-    "price_usdc": 0.027,
+    "url": "https://agent402.tools/api/company-financials",
+    "price_usdc": 0.015,
     "description": null
    },
    {
@@ -465,6 +466,16 @@
     "description": null
    },
    {
+    "url": "https://agent402.tools/api/skill/domain-intel",
+    "price_usdc": 0.008,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/api/skill/market-brief",
+    "price_usdc": 0.005,
+    "description": null
+   },
+   {
     "url": "https://agent402.tools/v1/nano/responses",
     "price_usdc": 0.003,
     "description": null
@@ -495,16 +506,6 @@
     "description": null
    },
    {
-    "url": "https://agent402.tools/api/skill/domain-intel",
-    "price_usdc": 0.008,
-    "description": null
-   },
-   {
-    "url": "https://agent402.tools/api/skill/market-brief",
-    "price_usdc": 0.005,
-    "description": null
-   },
-   {
     "url": "https://agent402.tools/api/duration",
     "price_usdc": 0.001,
     "description": null
@@ -517,6 +518,11 @@
    {
     "url": "https://agent402.tools/api/card-validate",
     "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/api/multi-search",
+    "price_usdc": 0.08,
     "description": null
    },
    {
@@ -567,11 +573,6 @@
    {
     "url": "https://agent402.tools/api/edgar-company-lookup",
     "price_usdc": 0.001,
-    "description": null
-   },
-   {
-    "url": "https://agent402.tools/api/multi-search",
-    "price_usdc": 0.08,
     "description": null
    },
    {
@@ -3288,12 +3289,29 @@
     "url": "https://agent402.tools/mcp#pdf.markdown",
     "price_usdc": 0.003,
     "description": null
+   },
+   {
+    "url": "https://agent402.tools/mcp#browser.render",
+    "price_usdc": 0.003,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/mcp#weather.current",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/mcp#pdf.markdown",
+    "price_usdc": 0.003,
+    "description": null
    }
   ],
-  "listed_endpoints": 625,
+  "listed_endpoints": 628,
   "payments": 733,
   "usdc": 4.378,
-  "payers_hint": null,
+  "payers": 15,
+  "relayed_share": 1.0,
+  "classic_transfers_excluded": 1,
   "first_paid": "2026-07-04T14:52:48Z",
   "last_paid": "2026-12-16T12:34:03Z",
   "daily": {
@@ -3454,12 +3472,12 @@
    "2026-12-15": 5,
    "2026-12-16": 8
   },
-  "sample_ops": [
-   "283582199336632321",
-   "283575761179947009",
-   "283572952271339521",
-   "283568519865036801",
-   "283563726681522177"
+  "sample_txs": [
+   "86d67ec85c2b846e5e0218562ae2bed0704d6730473539618a985c1d81579d38",
+   "5ca91aced4684927cee02bc2f5673033e7c1df2fe8f5ffe9ab1902993d30a9c2",
+   "ba08db4d7369894555ad733880212abd067857d33ba4ed1277a38b24c941e0b8",
+   "218502557d12932435b59ae53032bd046fded17f373b0f08e346601037ff1a06",
+   "5ac118f180a6be7c36c98695731ef5bfd87a307a46192e7b64112cd901b04e2e"
   ]
  },
  {
@@ -9591,13 +9609,15 @@
    }
   ],
   "listed_endpoints": 1224,
-  "payments": 314,
-  "usdc": 1.0063287,
-  "payers_hint": null,
-  "first_paid": "2026-10-24T04:33:18Z",
+  "payments": 313,
+  "usdc": 0.834,
+  "payers": 3,
+  "relayed_share": 1.0,
+  "classic_transfers_excluded": 0,
+  "first_paid": "2026-10-24T04:39:38Z",
   "last_paid": "2026-12-16T10:29:20Z",
   "daily": {
-   "2026-10-24": 12,
+   "2026-10-24": 11,
    "2026-10-26": 8,
    "2026-10-27": 2,
    "2026-10-28": 4,
@@ -9649,84 +9669,12 @@
    "2026-12-15": 1,
    "2026-12-16": 2
   },
-  "sample_ops": [
-   "283575774064758785",
-   "283575748295172097",
-   "283500259950043137",
-   "283427434484826113",
-   "283376444632567809"
-  ]
- },
- {
-  "pay_to": "GB7THTEVT2T7CZQ5TFUOIQSI32XCJ7BHWS35OBTAI2V4FNL7BXZZ2GM2",
-  "name": null,
-  "sources": [
-   "x402 Bazaar"
-  ],
-  "resources": [
-   {
-    "url": "https://agentpay.tools/tools/verified_route/call",
-    "price_usdc": 0.01,
-    "description": "AgentPay verified_route"
-   },
-   {
-    "url": "https://agentpay.tools/tools/pre_trade_check/call",
-    "price_usdc": 0.01,
-    "description": "AgentPay pre_trade_check"
-   },
-   {
-    "url": "https://agentpay.tools/tools/sbtc_peg/call",
-    "price_usdc": 0.01,
-    "description": "AgentPay sbtc_peg"
-   },
-   {
-    "url": "https://agentpay.tools/tools/funding_spread/call",
-    "price_usdc": 0.01,
-    "description": "AgentPay funding_spread"
-   },
-   {
-    "url": "https://agentpay.tools/v1/session/create",
-    "price_usdc": 0.01,
-    "description": "A stateful, multi-chain spending session for AI agents. One session enforces a hard USDC budget cap across every tool call, with a verifiable receipt and running ledger for each payment \u2014 not a one-shot budget check, but persistent spend governance with a full audit trail. USDC settles on Base (standard x402) or Stellar (via the AgentPay SDK). Costs $0.01 USDC once; returns a session_id and budget config. Enforce the cap client-side with the AgentPay SDK (from agentpay import Session)."
-   }
-  ],
-  "listed_endpoints": 5,
-  "payments": 91,
-  "usdc": 0.3466,
-  "payers_hint": null,
-  "first_paid": "2026-03-31T21:07:48Z",
-  "last_paid": "2026-12-15T10:03:44Z",
-  "daily": {
-   "2026-03-31": 4,
-   "2026-04-01": 20,
-   "2026-04-16": 8,
-   "2026-04-17": 32,
-   "2026-04-25": 2,
-   "2026-05-31": 2,
-   "2026-08-16": 1,
-   "2026-10-26": 4,
-   "2026-10-29": 1,
-   "2026-10-31": 1,
-   "2026-11-02": 1,
-   "2026-11-04": 1,
-   "2026-11-05": 4,
-   "2026-11-09": 1,
-   "2026-11-12": 1,
-   "2026-11-19": 1,
-   "2026-11-21": 1,
-   "2026-11-25": 1,
-   "2026-11-27": 1,
-   "2026-11-30": 1,
-   "2026-12-04": 1,
-   "2026-12-08": 1,
-   "2026-12-15": 1
-  },
-  "sample_ops": [
-   "283500247064907777",
-   "282980775065407489",
-   "282689653592891393",
-   "282391419653083137",
-   "282170198773383169"
+  "sample_txs": [
+   "6616915759abc467c6cfe3486f23afe4ebcd05e5fe5759682136c03a06667479",
+   "3080928efd59c6b83af4f4c74a23155a70aa314955c96f11c9301715fd60eeed",
+   "72c1dbe5d3c2269096f0adee4c9fcfe3705d25c9da446a984cde5d8b8e4238e2",
+   "35e8e772f74c736a65aa5d2f86d3f4e2a12c0fbea0f9233501bb5b728b604b55",
+   "8d05f7e38ed616d215c19de99200a217f42b06d5f9fc00ba799fb083511ed4d6"
   ]
  },
  {
@@ -9878,13 +9826,15 @@
    }
   ],
   "listed_endpoints": 28,
-  "payments": 59,
-  "usdc": 1.1902477,
-  "payers_hint": null,
+  "payments": 58,
+  "usdc": 1.014,
+  "payers": 3,
+  "relayed_share": 1.0,
+  "classic_transfers_excluded": 1,
   "first_paid": "2026-10-17T15:29:27Z",
   "last_paid": "2026-12-15T10:03:29Z",
   "daily": {
-   "2026-10-17": 2,
+   "2026-10-17": 1,
    "2026-10-19": 3,
    "2026-10-20": 1,
    "2026-10-21": 1,
@@ -9925,12 +9875,12 @@
    "2026-12-13": 2,
    "2026-12-15": 1
   },
-  "sample_ops": [
-   "283500234180407297",
-   "283357924733669377",
-   "283353238924529665",
-   "283130832632934401",
-   "282980753590853633"
+  "sample_txs": [
+   "9d84d8c178324f8fba67080c7fc9e02633ab8eadfe5242e96a9ece260e7ed381",
+   "9688df01a07564d3bb4a0ada2feccda7be0e26322688dda46e4fc1bacd3cad6d",
+   "292f233807d1d5d5257ec97307f599ee9924ce1bfddf6e0339f6519956f21f6c",
+   "29e15edf062e5c4bc11d78473d17cf72fbb34d401c10b04e4e71b8af2bb7938b",
+   "df99185c1fa494f75a63a22c1454c196b2ee5aaed6cfbe2055181ab0ccd60a02"
   ]
  },
  {
@@ -11124,7 +11074,9 @@
   "listed_endpoints": 236,
   "payments": 20,
   "usdc": 0.039,
-  "payers_hint": null,
+  "payers": 3,
+  "relayed_share": 1.0,
+  "classic_transfers_excluded": 1,
   "first_paid": "2026-11-09T17:23:22Z",
   "last_paid": "2026-12-14T10:30:28Z",
   "daily": {
@@ -11145,48 +11097,79 @@
    "2026-12-11": 1,
    "2026-12-14": 1
   },
-  "sample_ops": [
-   "283427413009379329",
-   "283172377851355137",
-   "282986852444176385",
-   "282911458588958721",
-   "282490298390052865"
+  "sample_txs": [
+   "e274025e18f9bfc8ad069f4fbc8f9d4509e7c94a1f61c221f23154ef64e7bb06",
+   "6aae7b420911545346d19d3795092d8aa33c51b6e8210e7e47bd868edfaf476b",
+   "1a03f324ce438c8e7b78b4dcc3397aaefc4f38c8de8367f768765c0d27ff8ca1",
+   "698fb11386516ecbfaa8728324c736b354f2d609c149993d0ba9ddf6dab56c07",
+   "775782764535bf70813ea6c4ecb1ba5e9fc038df143f3e0911a6de5cf3fdb0e1"
   ]
  },
  {
-  "pay_to": "GB3XVWOCLA6XERF4AXOW5UV6Z534CGP2KFUPNYSXCNNVA57PWAMWYJP7",
+  "pay_to": "GB7THTEVT2T7CZQ5TFUOIQSI32XCJ7BHWS35OBTAI2V4FNL7BXZZ2GM2",
   "name": null,
   "sources": [
    "x402 Bazaar"
   ],
   "resources": [
    {
-    "url": "https://helprentdanang.com/api/v1/paid/listings/",
-    "price_usdc": 0.25,
-    "description": null
+    "url": "https://agentpay.tools/tools/verified_route/call",
+    "price_usdc": 0.01,
+    "description": "AgentPay verified_route"
+   },
+   {
+    "url": "https://agentpay.tools/tools/pre_trade_check/call",
+    "price_usdc": 0.01,
+    "description": "AgentPay pre_trade_check"
+   },
+   {
+    "url": "https://agentpay.tools/tools/sbtc_peg/call",
+    "price_usdc": 0.01,
+    "description": "AgentPay sbtc_peg"
+   },
+   {
+    "url": "https://agentpay.tools/tools/funding_spread/call",
+    "price_usdc": 0.01,
+    "description": "AgentPay funding_spread"
+   },
+   {
+    "url": "https://agentpay.tools/v1/session/create",
+    "price_usdc": 0.01,
+    "description": "A stateful, multi-chain spending session for AI agents. One session enforces a hard USDC budget cap across every tool call, with a verifiable receipt and running ledger for each payment \u2014 not a one-shot budget check, but persistent spend governance with a full audit trail. USDC settles on Base (standard x402) or Stellar (via the AgentPay SDK). Costs $0.01 USDC once; returns a session_id and budget config. Enforce the cap client-side with the AgentPay SDK (from agentpay import Session)."
    }
   ],
-  "listed_endpoints": 1,
-  "payments": 9,
-  "usdc": 1.41,
-  "payers_hint": null,
-  "first_paid": "2026-09-30T06:35:47Z",
-  "last_paid": "2026-12-08T00:01:09Z",
+  "listed_endpoints": 5,
+  "payments": 19,
+  "usdc": 0.19,
+  "payers": 3,
+  "relayed_share": 1.0,
+  "classic_transfers_excluded": 72,
+  "first_paid": "2026-10-26T10:32:48Z",
+  "last_paid": "2026-12-15T10:03:44Z",
   "daily": {
-   "2026-09-30": 3,
-   "2026-10-23": 1,
-   "2026-10-30": 1,
-   "2026-11-06": 1,
-   "2026-11-13": 1,
-   "2026-11-20": 1,
-   "2026-12-08": 1
+   "2026-10-26": 4,
+   "2026-10-29": 1,
+   "2026-10-31": 1,
+   "2026-11-02": 1,
+   "2026-11-04": 1,
+   "2026-11-05": 1,
+   "2026-11-09": 1,
+   "2026-11-12": 1,
+   "2026-11-19": 1,
+   "2026-11-21": 1,
+   "2026-11-25": 1,
+   "2026-11-27": 1,
+   "2026-11-30": 1,
+   "2026-12-04": 1,
+   "2026-12-08": 1,
+   "2026-12-15": 1
   },
-  "sample_ops": [
-   "282950766129872897",
-   "281649287960264705",
-   "281131387917774849",
-   "280610322485276673",
-   "280088015807799297"
+  "sample_txs": [
+   "1e306be9b9f6c6942d810cf01b66d02b159ffca044ef4ebabf5ee57552ac309d",
+   "f438ed2876de58461acab322fd6ac9ac31e81b2f2b15a147160541d088c04d28",
+   "433c187b9404587f006a1c096ee9efbc423f5be22b8ee45dabeab6e8e4529192",
+   "9aa8440ebc2f6e7128ec8e5615394d20e1b1200c473d052c6f9be754c4ef7b77",
+   "68ba017b35aaa84fa1a00091732de9e30245a7218becdbcb15e33fcc797192b4"
   ]
  },
  {
@@ -11223,69 +11206,64 @@
    }
   ],
   "listed_endpoints": 5,
-  "payments": 8,
-  "usdc": 0.273328,
-  "payers_hint": null,
-  "first_paid": "2026-11-28T00:11:54Z",
+  "payments": 7,
+  "usdc": 0.019,
+  "payers": 3,
+  "relayed_share": 1.0,
+  "classic_transfers_excluded": 1,
+  "first_paid": "2026-11-28T01:20:39Z",
   "last_paid": "2026-12-14T10:30:43Z",
   "daily": {
-   "2026-11-28": 3,
+   "2026-11-28": 2,
    "2026-12-03": 1,
    "2026-12-07": 2,
    "2026-12-10": 1,
    "2026-12-14": 1
   },
-  "sample_ops": [
-   "283427425894596609",
-   "283130815453020161",
-   "282916084269309953",
-   "282911445704110081",
-   "282637169092231169"
+  "sample_txs": [
+   "84ffec05fc5a7fd15726cea8bdf65c8a068fa0a32ddace5afea3532f5949db40",
+   "74bcf1cc91067f3f39ac9496fdb060357c28b46ce12deaface142702b2a42d55",
+   "b5eb64d035cc969e828682410495a34f2e820a9358e115bfa42941663750f4ad",
+   "b6210f37732110786ecdf07038923d9eef77fb9f588d7dc16630e35dc245fc3f",
+   "15ad3bcb39602ba1cc676d36c8e0aa3f33644bca813eb6f70faceda406345d23"
   ]
  },
  {
-  "pay_to": "GCB5WZT5VCBBATGMQMTB6TLUXD6KQC6N5ITRWK3CCP4J3YOCE45FA2GO",
+  "pay_to": "GB3XVWOCLA6XERF4AXOW5UV6Z534CGP2KFUPNYSXCNNVA57PWAMWYJP7",
   "name": null,
   "sources": [
    "x402 Bazaar"
   ],
   "resources": [
    {
-    "url": "https://app.heinrichstech.com/v1/cdp/echo",
-    "price_usdc": 0.001,
-    "description": null
-   },
-   {
-    "url": "https://app.heinrichstech.com/v1/cdp/whois",
-    "price_usdc": 0.01,
-    "description": null
-   },
-   {
-    "url": "https://app.heinrichstech.com/v1/cdp/pii-redact",
-    "price_usdc": 0.008,
-    "description": null
-   },
-   {
-    "url": "https://app.heinrichstech.com/v1/cdp/webhook-sig-verify",
-    "price_usdc": 0.005,
+    "url": "https://helprentdanang.com/api/v1/paid/listings/",
+    "price_usdc": 0.25,
     "description": null
    }
   ],
-  "listed_endpoints": 4,
-  "payments": 5,
-  "usdc": 0.0005,
-  "payers_hint": null,
-  "first_paid": "2026-05-13T13:24:28Z",
-  "last_paid": "2026-05-13T16:10:13Z",
+  "listed_endpoints": 1,
+  "payments": 7,
+  "usdc": 0.31,
+  "payers": 3,
+  "relayed_share": 1.0,
+  "classic_transfers_excluded": 1,
+  "first_paid": "2026-09-30T08:21:57Z",
+  "last_paid": "2026-12-08T00:01:09Z",
   "daily": {
-   "2026-05-13": 5
+   "2026-09-30": 1,
+   "2026-10-23": 1,
+   "2026-10-30": 1,
+   "2026-11-06": 1,
+   "2026-11-13": 1,
+   "2026-11-20": 1,
+   "2026-12-08": 1
   },
-  "sample_ops": [
-   "268657381256298497",
-   "268656204434366465",
-   "268655878016790529",
-   "268654769915588609",
-   "268650062631333889"
+  "sample_txs": [
+   "043e452ee3aa033962665f6d43770f0c70a7b4cdd44d6dfb698685b382ef335e",
+   "03769527206a1fcb011ab56c0c394d25192f962641bbf2ce05ac5c10b778de42",
+   "b49aaad93eee68dca204f11320781f14bb297a3f7a05dd863c3f5e1840a1c7f9",
+   "bc4c2a72977f60709a2dc071e4131edc4be222425293ec38c6bf9fe113e1d7b7",
+   "db901d92298666f8520e750254e7cb49251fd1cde7bc6d149ae8635d02038b5b"
   ]
  },
  {
@@ -11329,7 +11307,9 @@
   "listed_endpoints": 6,
   "payments": 3,
   "usdc": 0.033,
-  "payers_hint": null,
+  "payers": 2,
+  "relayed_share": 1.0,
+  "classic_transfers_excluded": 1,
   "first_paid": "2026-10-23T15:49:03Z",
   "last_paid": "2026-12-11T12:01:43Z",
   "daily": {
@@ -11337,10 +11317,10 @@
    "2026-10-25": 1,
    "2026-12-11": 1
   },
-  "sample_ops": [
-   "283209482073882625",
-   "279718150404296705",
-   "279589279910301697"
+  "sample_txs": [
+   "d92af15b6895d6de5cb2a7ab2635c0ac7a4ae5d325a68e1b315948db0971dfe0",
+   "bcd26f364ed7c6e304a8a9e43259bc31f28e760c23e0ab9ab3a9d492e975def6",
+   "cdd9ad6fd87cc1ce74b595a395630e28f05822fb03e37652796f772576ea89fb"
   ]
  },
  {
@@ -11353,15 +11333,56 @@
   "listed_endpoints": 0,
   "payments": 1,
   "usdc": 0.004,
-  "payers_hint": null,
+  "payers": 1,
+  "relayed_share": 1.0,
+  "classic_transfers_excluded": 0,
   "first_paid": "2026-11-06T15:36:07Z",
   "last_paid": "2026-11-06T15:36:07Z",
   "daily": {
    "2026-11-06": 1
   },
-  "sample_ops": [
-   "280627429340684289"
+  "sample_txs": [
+   "9df640713b913a55f6bf943b912a70c8f46b250bef4cfe7eb87b79676e4426e9"
   ]
+ },
+ {
+  "pay_to": "GCB5WZT5VCBBATGMQMTB6TLUXD6KQC6N5ITRWK3CCP4J3YOCE45FA2GO",
+  "name": null,
+  "sources": [
+   "x402 Bazaar"
+  ],
+  "resources": [
+   {
+    "url": "https://app.heinrichstech.com/v1/cdp/echo",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://app.heinrichstech.com/v1/cdp/whois",
+    "price_usdc": 0.01,
+    "description": null
+   },
+   {
+    "url": "https://app.heinrichstech.com/v1/cdp/pii-redact",
+    "price_usdc": 0.008,
+    "description": null
+   },
+   {
+    "url": "https://app.heinrichstech.com/v1/cdp/webhook-sig-verify",
+    "price_usdc": 0.005,
+    "description": null
+   }
+  ],
+  "listed_endpoints": 4,
+  "payments": 0,
+  "usdc": 0,
+  "payers": 0,
+  "relayed_share": null,
+  "classic_transfers_excluded": 5,
+  "first_paid": null,
+  "last_paid": null,
+  "daily": {},
+  "sample_txs": []
  },
  {
   "pay_to": "GDYFWCUFLG7MZAITOOVITYDNCLVJXWJ7OASYJAJPPOTONUQRNBCRO2VP",
@@ -11599,10 +11620,12 @@
   "listed_endpoints": 45,
   "payments": 0,
   "usdc": 0,
-  "payers_hint": null,
+  "payers": 0,
+  "relayed_share": null,
+  "classic_transfers_excluded": 0,
   "first_paid": null,
   "last_paid": null,
   "daily": {},
-  "sample_ops": []
+  "sample_txs": []
  }
 ]

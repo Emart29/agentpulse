@@ -1,9 +1,989 @@
 {
- "generated_at": "2026-12-16T12:40:14+00:00",
+ "generated_at": "2026-12-16T12:46:00+00:00",
  "sellers_listed": 12,
- "sellers_ever_paid": 11,
- "endpoints_listed": 2179,
- "payments": 3001,
- "usdc": 38.1969,
- "method": "Sellers: x402 Bazaar resources with network stellar:pubnet, plus sellers cited in public source. Payments: USDC credits of at most 1.0 USDC to each seller address, from Horizon account effects."
+ "sellers_ever_paid": 10,
+ "endpoints_listed": 2182,
+ "payments": 2907,
+ "usdc": 30.1468,
+ "paying_accounts": 46,
+ "relayed_share": 1.0,
+ "first_payment": "2026-04-10T07:03:57Z",
+ "daily": [
+  {
+   "date": "2026-04-10",
+   "payments": 3,
+   "usdc": 0.0077
+  },
+  {
+   "date": "2026-04-11",
+   "payments": 10,
+   "usdc": 0.0288
+  },
+  {
+   "date": "2026-04-12",
+   "payments": 63,
+   "usdc": 0.8092
+  },
+  {
+   "date": "2026-04-13",
+   "payments": 17,
+   "usdc": 2.656
+  },
+  {
+   "date": "2026-04-14",
+   "payments": 1,
+   "usdc": 0.025
+  },
+  {
+   "date": "2026-04-23",
+   "payments": 2,
+   "usdc": 0.32
+  },
+  {
+   "date": "2026-05-08",
+   "payments": 6,
+   "usdc": 0.181
+  },
+  {
+   "date": "2026-05-09",
+   "payments": 9,
+   "usdc": 0.055
+  },
+  {
+   "date": "2026-05-10",
+   "payments": 1,
+   "usdc": 0.01
+  },
+  {
+   "date": "2026-05-11",
+   "payments": 7,
+   "usdc": 0.0741
+  },
+  {
+   "date": "2026-05-17",
+   "payments": 1,
+   "usdc": 0.025
+  },
+  {
+   "date": "2026-05-20",
+   "payments": 1,
+   "usdc": 0.054
+  },
+  {
+   "date": "2026-06-03",
+   "payments": 2,
+   "usdc": 0.0083
+  },
+  {
+   "date": "2026-06-05",
+   "payments": 28,
+   "usdc": 0.1485
+  },
+  {
+   "date": "2026-06-07",
+   "payments": 22,
+   "usdc": 0.1119
+  },
+  {
+   "date": "2026-06-08",
+   "payments": 22,
+   "usdc": 0.1507
+  },
+  {
+   "date": "2026-06-09",
+   "payments": 47,
+   "usdc": 0.3875
+  },
+  {
+   "date": "2026-06-11",
+   "payments": 7,
+   "usdc": 0.0452
+  },
+  {
+   "date": "2026-06-13",
+   "payments": 6,
+   "usdc": 0.0411
+  },
+  {
+   "date": "2026-06-15",
+   "payments": 6,
+   "usdc": 0.0411
+  },
+  {
+   "date": "2026-06-16",
+   "payments": 1,
+   "usdc": 0.0041
+  },
+  {
+   "date": "2026-06-17",
+   "payments": 50,
+   "usdc": 0.3851
+  },
+  {
+   "date": "2026-06-18",
+   "payments": 8,
+   "usdc": 0.062
+  },
+  {
+   "date": "2026-06-19",
+   "payments": 20,
+   "usdc": 0.2052
+  },
+  {
+   "date": "2026-06-20",
+   "payments": 5,
+   "usdc": 0.145
+  },
+  {
+   "date": "2026-06-21",
+   "payments": 73,
+   "usdc": 1.8082
+  },
+  {
+   "date": "2026-06-22",
+   "payments": 5,
+   "usdc": 0.082
+  },
+  {
+   "date": "2026-06-23",
+   "payments": 11,
+   "usdc": 0.162
+  },
+  {
+   "date": "2026-06-24",
+   "payments": 16,
+   "usdc": 0.43
+  },
+  {
+   "date": "2026-06-25",
+   "payments": 34,
+   "usdc": 0.3124
+  },
+  {
+   "date": "2026-06-29",
+   "payments": 15,
+   "usdc": 0.0829
+  },
+  {
+   "date": "2026-07-03",
+   "payments": 1,
+   "usdc": 0.02
+  },
+  {
+   "date": "2026-07-04",
+   "payments": 1,
+   "usdc": 0.001
+  },
+  {
+   "date": "2026-07-05",
+   "payments": 1,
+   "usdc": 0.002
+  },
+  {
+   "date": "2026-07-06",
+   "payments": 2,
+   "usdc": 0.0085
+  },
+  {
+   "date": "2026-07-08",
+   "payments": 7,
+   "usdc": 0.007
+  },
+  {
+   "date": "2026-07-09",
+   "payments": 10,
+   "usdc": 0.01
+  },
+  {
+   "date": "2026-07-10",
+   "payments": 2,
+   "usdc": 0.002
+  },
+  {
+   "date": "2026-07-11",
+   "payments": 2,
+   "usdc": 0.002
+  },
+  {
+   "date": "2026-07-12",
+   "payments": 18,
+   "usdc": 0.181
+  },
+  {
+   "date": "2026-07-13",
+   "payments": 2,
+   "usdc": 0.002
+  },
+  {
+   "date": "2026-07-14",
+   "payments": 3,
+   "usdc": 0.003
+  },
+  {
+   "date": "2026-07-15",
+   "payments": 1,
+   "usdc": 0.001
+  },
+  {
+   "date": "2026-07-16",
+   "payments": 4,
+   "usdc": 0.004
+  },
+  {
+   "date": "2026-07-17",
+   "payments": 3,
+   "usdc": 0.003
+  },
+  {
+   "date": "2026-07-18",
+   "payments": 1,
+   "usdc": 0.001
+  },
+  {
+   "date": "2026-07-19",
+   "payments": 5,
+   "usdc": 0.005
+  },
+  {
+   "date": "2026-07-20",
+   "payments": 4,
+   "usdc": 0.008
+  },
+  {
+   "date": "2026-07-21",
+   "payments": 1,
+   "usdc": 0.001
+  },
+  {
+   "date": "2026-07-22",
+   "payments": 3,
+   "usdc": 0.003
+  },
+  {
+   "date": "2026-07-23",
+   "payments": 1,
+   "usdc": 0.001
+  },
+  {
+   "date": "2026-07-24",
+   "payments": 4,
+   "usdc": 0.004
+  },
+  {
+   "date": "2026-07-25",
+   "payments": 2,
+   "usdc": 0.002
+  },
+  {
+   "date": "2026-07-26",
+   "payments": 1,
+   "usdc": 0.001
+  },
+  {
+   "date": "2026-07-27",
+   "payments": 3,
+   "usdc": 0.003
+  },
+  {
+   "date": "2026-07-28",
+   "payments": 4,
+   "usdc": 0.004
+  },
+  {
+   "date": "2026-07-29",
+   "payments": 28,
+   "usdc": 0.2277
+  },
+  {
+   "date": "2026-07-30",
+   "payments": 24,
+   "usdc": 0.649
+  },
+  {
+   "date": "2026-07-31",
+   "payments": 14,
+   "usdc": 0.0835
+  },
+  {
+   "date": "2026-08-01",
+   "payments": 25,
+   "usdc": 0.2307
+  },
+  {
+   "date": "2026-08-02",
+   "payments": 2,
+   "usdc": 0.002
+  },
+  {
+   "date": "2026-08-03",
+   "payments": 3,
+   "usdc": 0.003
+  },
+  {
+   "date": "2026-08-05",
+   "payments": 1,
+   "usdc": 0.001
+  },
+  {
+   "date": "2026-08-06",
+   "payments": 2,
+   "usdc": 0.022
+  },
+  {
+   "date": "2026-08-07",
+   "payments": 2,
+   "usdc": 0.002
+  },
+  {
+   "date": "2026-08-08",
+   "payments": 3,
+   "usdc": 0.121
+  },
+  {
+   "date": "2026-08-09",
+   "payments": 39,
+   "usdc": 0.1832
+  },
+  {
+   "date": "2026-08-10",
+   "payments": 5,
+   "usdc": 0.152
+  },
+  {
+   "date": "2026-08-11",
+   "payments": 6,
+   "usdc": 0.003
+  },
+  {
+   "date": "2026-08-12",
+   "payments": 6,
+   "usdc": 0.0248
+  },
+  {
+   "date": "2026-08-13",
+   "payments": 4,
+   "usdc": 0.004
+  },
+  {
+   "date": "2026-08-14",
+   "payments": 3,
+   "usdc": 0.006
+  },
+  {
+   "date": "2026-08-16",
+   "payments": 1,
+   "usdc": 0.001
+  },
+  {
+   "date": "2026-08-17",
+   "payments": 4,
+   "usdc": 0.007
+  },
+  {
+   "date": "2026-08-18",
+   "payments": 27,
+   "usdc": 0.1038
+  },
+  {
+   "date": "2026-08-19",
+   "payments": 8,
+   "usdc": 0.018
+  },
+  {
+   "date": "2026-08-20",
+   "payments": 7,
+   "usdc": 0.0192
+  },
+  {
+   "date": "2026-08-21",
+   "payments": 20,
+   "usdc": 0.0306
+  },
+  {
+   "date": "2026-08-22",
+   "payments": 2,
+   "usdc": 0.002
+  },
+  {
+   "date": "2026-08-23",
+   "payments": 4,
+   "usdc": 0.018
+  },
+  {
+   "date": "2026-08-24",
+   "payments": 9,
+   "usdc": 0.0272
+  },
+  {
+   "date": "2026-08-25",
+   "payments": 1,
+   "usdc": 0.001
+  },
+  {
+   "date": "2026-08-26",
+   "payments": 5,
+   "usdc": 0.005
+  },
+  {
+   "date": "2026-08-27",
+   "payments": 1,
+   "usdc": 0.001
+  },
+  {
+   "date": "2026-08-28",
+   "payments": 5,
+   "usdc": 0.005
+  },
+  {
+   "date": "2026-08-29",
+   "payments": 2,
+   "usdc": 0.002
+  },
+  {
+   "date": "2026-08-30",
+   "payments": 3,
+   "usdc": 0.003
+  },
+  {
+   "date": "2026-08-31",
+   "payments": 2,
+   "usdc": 0.002
+  },
+  {
+   "date": "2026-09-01",
+   "payments": 52,
+   "usdc": 0.828
+  },
+  {
+   "date": "2026-09-02",
+   "payments": 8,
+   "usdc": 0.019
+  },
+  {
+   "date": "2026-09-03",
+   "payments": 17,
+   "usdc": 0.065
+  },
+  {
+   "date": "2026-09-04",
+   "payments": 19,
+   "usdc": 0.121
+  },
+  {
+   "date": "2026-09-05",
+   "payments": 14,
+   "usdc": 0.058
+  },
+  {
+   "date": "2026-09-06",
+   "payments": 15,
+   "usdc": 0.184
+  },
+  {
+   "date": "2026-09-07",
+   "payments": 23,
+   "usdc": 0.1409
+  },
+  {
+   "date": "2026-09-08",
+   "payments": 26,
+   "usdc": 0.1096
+  },
+  {
+   "date": "2026-09-09",
+   "payments": 13,
+   "usdc": 0.057
+  },
+  {
+   "date": "2026-09-10",
+   "payments": 11,
+   "usdc": 0.047
+  },
+  {
+   "date": "2026-09-11",
+   "payments": 13,
+   "usdc": 0.057
+  },
+  {
+   "date": "2026-09-12",
+   "payments": 13,
+   "usdc": 0.055
+  },
+  {
+   "date": "2026-09-13",
+   "payments": 13,
+   "usdc": 0.057
+  },
+  {
+   "date": "2026-09-14",
+   "payments": 14,
+   "usdc": 0.065
+  },
+  {
+   "date": "2026-09-15",
+   "payments": 35,
+   "usdc": 0.157
+  },
+  {
+   "date": "2026-09-16",
+   "payments": 12,
+   "usdc": 0.048
+  },
+  {
+   "date": "2026-09-17",
+   "payments": 12,
+   "usdc": 0.052
+  },
+  {
+   "date": "2026-09-18",
+   "payments": 16,
+   "usdc": 0.052
+  },
+  {
+   "date": "2026-09-19",
+   "payments": 4,
+   "usdc": 0.012
+  },
+  {
+   "date": "2026-09-20",
+   "payments": 2,
+   "usdc": 0.002
+  },
+  {
+   "date": "2026-09-21",
+   "payments": 2,
+   "usdc": 0.002
+  },
+  {
+   "date": "2026-09-22",
+   "payments": 8,
+   "usdc": 0.008
+  },
+  {
+   "date": "2026-09-23",
+   "payments": 10,
+   "usdc": 0.038
+  },
+  {
+   "date": "2026-09-24",
+   "payments": 3,
+   "usdc": 0.003
+  },
+  {
+   "date": "2026-09-25",
+   "payments": 9,
+   "usdc": 0.033
+  },
+  {
+   "date": "2026-09-26",
+   "payments": 11,
+   "usdc": 0.047
+  },
+  {
+   "date": "2026-09-27",
+   "payments": 15,
+   "usdc": 0.077
+  },
+  {
+   "date": "2026-09-28",
+   "payments": 14,
+   "usdc": 0.067
+  },
+  {
+   "date": "2026-09-29",
+   "payments": 11,
+   "usdc": 0.051
+  },
+  {
+   "date": "2026-09-30",
+   "payments": 13,
+   "usdc": 0.062
+  },
+  {
+   "date": "2026-10-01",
+   "payments": 12,
+   "usdc": 0.052
+  },
+  {
+   "date": "2026-10-02",
+   "payments": 11,
+   "usdc": 0.047
+  },
+  {
+   "date": "2026-10-03",
+   "payments": 4,
+   "usdc": 0.012
+  },
+  {
+   "date": "2026-10-04",
+   "payments": 2,
+   "usdc": 0.002
+  },
+  {
+   "date": "2026-10-05",
+   "payments": 3,
+   "usdc": 0.012
+  },
+  {
+   "date": "2026-10-06",
+   "payments": 3,
+   "usdc": 0.003
+  },
+  {
+   "date": "2026-10-07",
+   "payments": 9,
+   "usdc": 0.037
+  },
+  {
+   "date": "2026-10-08",
+   "payments": 15,
+   "usdc": 0.051
+  },
+  {
+   "date": "2026-10-09",
+   "payments": 12,
+   "usdc": 0.052
+  },
+  {
+   "date": "2026-10-10",
+   "payments": 12,
+   "usdc": 0.052
+  },
+  {
+   "date": "2026-10-11",
+   "payments": 12,
+   "usdc": 0.056
+  },
+  {
+   "date": "2026-10-12",
+   "payments": 11,
+   "usdc": 0.047
+  },
+  {
+   "date": "2026-10-13",
+   "payments": 14,
+   "usdc": 0.058
+  },
+  {
+   "date": "2026-10-14",
+   "payments": 12,
+   "usdc": 0.052
+  },
+  {
+   "date": "2026-10-15",
+   "payments": 15,
+   "usdc": 0.051
+  },
+  {
+   "date": "2026-10-16",
+   "payments": 13,
+   "usdc": 0.053
+  },
+  {
+   "date": "2026-10-17",
+   "payments": 15,
+   "usdc": 0.059
+  },
+  {
+   "date": "2026-10-18",
+   "payments": 15,
+   "usdc": 0.073
+  },
+  {
+   "date": "2026-10-19",
+   "payments": 29,
+   "usdc": 0.31
+  },
+  {
+   "date": "2026-10-20",
+   "payments": 27,
+   "usdc": 0.155
+  },
+  {
+   "date": "2026-10-21",
+   "payments": 37,
+   "usdc": 0.234
+  },
+  {
+   "date": "2026-10-22",
+   "payments": 30,
+   "usdc": 0.409
+  },
+  {
+   "date": "2026-10-23",
+   "payments": 35,
+   "usdc": 0.438
+  },
+  {
+   "date": "2026-10-24",
+   "payments": 79,
+   "usdc": 0.9624
+  },
+  {
+   "date": "2026-10-25",
+   "payments": 25,
+   "usdc": 0.135
+  },
+  {
+   "date": "2026-10-26",
+   "payments": 32,
+   "usdc": 0.18
+  },
+  {
+   "date": "2026-10-27",
+   "payments": 30,
+   "usdc": 0.7854
+  },
+  {
+   "date": "2026-10-28",
+   "payments": 25,
+   "usdc": 0.23
+  },
+  {
+   "date": "2026-10-29",
+   "payments": 23,
+   "usdc": 0.073
+  },
+  {
+   "date": "2026-10-30",
+   "payments": 24,
+   "usdc": 0.172
+  },
+  {
+   "date": "2026-10-31",
+   "payments": 31,
+   "usdc": 0.132
+  },
+  {
+   "date": "2026-11-01",
+   "payments": 28,
+   "usdc": 0.112
+  },
+  {
+   "date": "2026-11-02",
+   "payments": 30,
+   "usdc": 0.15
+  },
+  {
+   "date": "2026-11-03",
+   "payments": 24,
+   "usdc": 0.097
+  },
+  {
+   "date": "2026-11-04",
+   "payments": 33,
+   "usdc": 0.137
+  },
+  {
+   "date": "2026-11-05",
+   "payments": 26,
+   "usdc": 0.072
+  },
+  {
+   "date": "2026-11-06",
+   "payments": 157,
+   "usdc": 4.667
+  },
+  {
+   "date": "2026-11-07",
+   "payments": 97,
+   "usdc": 1.62
+  },
+  {
+   "date": "2026-11-08",
+   "payments": 17,
+   "usdc": 0.051
+  },
+  {
+   "date": "2026-11-09",
+   "payments": 51,
+   "usdc": 0.4605
+  },
+  {
+   "date": "2026-11-10",
+   "payments": 21,
+   "usdc": 0.0582
+  },
+  {
+   "date": "2026-11-11",
+   "payments": 21,
+   "usdc": 0.1533
+  },
+  {
+   "date": "2026-11-12",
+   "payments": 21,
+   "usdc": 0.073
+  },
+  {
+   "date": "2026-11-13",
+   "payments": 29,
+   "usdc": 0.2196
+  },
+  {
+   "date": "2026-11-14",
+   "payments": 12,
+   "usdc": 0.062
+  },
+  {
+   "date": "2026-11-15",
+   "payments": 17,
+   "usdc": 0.1405
+  },
+  {
+   "date": "2026-11-16",
+   "payments": 12,
+   "usdc": 0.093
+  },
+  {
+   "date": "2026-11-17",
+   "payments": 18,
+   "usdc": 0.1583
+  },
+  {
+   "date": "2026-11-18",
+   "payments": 15,
+   "usdc": 0.026
+  },
+  {
+   "date": "2026-11-19",
+   "payments": 17,
+   "usdc": 0.1583
+  },
+  {
+   "date": "2026-11-20",
+   "payments": 14,
+   "usdc": 0.047
+  },
+  {
+   "date": "2026-11-21",
+   "payments": 25,
+   "usdc": 0.1674
+  },
+  {
+   "date": "2026-11-22",
+   "payments": 16,
+   "usdc": 0.038
+  },
+  {
+   "date": "2026-11-23",
+   "payments": 24,
+   "usdc": 0.136
+  },
+  {
+   "date": "2026-11-24",
+   "payments": 11,
+   "usdc": 0.047
+  },
+  {
+   "date": "2026-11-25",
+   "payments": 12,
+   "usdc": 0.05
+  },
+  {
+   "date": "2026-11-26",
+   "payments": 5,
+   "usdc": 0.007
+  },
+  {
+   "date": "2026-11-27",
+   "payments": 37,
+   "usdc": 0.404
+  },
+  {
+   "date": "2026-11-28",
+   "payments": 21,
+   "usdc": 0.063
+  },
+  {
+   "date": "2026-11-29",
+   "payments": 14,
+   "usdc": 0.1404
+  },
+  {
+   "date": "2026-11-30",
+   "payments": 6,
+   "usdc": 0.096
+  },
+  {
+   "date": "2026-12-01",
+   "payments": 15,
+   "usdc": 0.2195
+  },
+  {
+   "date": "2026-12-02",
+   "payments": 8,
+   "usdc": 0.359
+  },
+  {
+   "date": "2026-12-03",
+   "payments": 16,
+   "usdc": 0.1634
+  },
+  {
+   "date": "2026-12-04",
+   "payments": 8,
+   "usdc": 0.038
+  },
+  {
+   "date": "2026-12-05",
+   "payments": 14,
+   "usdc": 0.1143
+  },
+  {
+   "date": "2026-12-06",
+   "payments": 8,
+   "usdc": 0.089
+  },
+  {
+   "date": "2026-12-07",
+   "payments": 19,
+   "usdc": 0.1834
+  },
+  {
+   "date": "2026-12-08",
+   "payments": 14,
+   "usdc": 0.291
+  },
+  {
+   "date": "2026-12-09",
+   "payments": 11,
+   "usdc": 0.0832
+  },
+  {
+   "date": "2026-12-10",
+   "payments": 11,
+   "usdc": 0.042
+  },
+  {
+   "date": "2026-12-11",
+   "payments": 9,
+   "usdc": 0.057
+  },
+  {
+   "date": "2026-12-12",
+   "payments": 7,
+   "usdc": 0.023
+  },
+  {
+   "date": "2026-12-13",
+   "payments": 8,
+   "usdc": 0.052
+  },
+  {
+   "date": "2026-12-14",
+   "payments": 12,
+   "usdc": 0.016
+  },
+  {
+   "date": "2026-12-15",
+   "payments": 8,
+   "usdc": 0.026
+  },
+  {
+   "date": "2026-12-16",
+   "payments": 10,
+   "usdc": 0.027
+  }
+ ],
+ "method": "Sellers: x402 Bazaar resources whose payment option is stellar:pubnet, plus sellers cited in public source. Payments: Soroban calls to the USDC Stellar Asset Contract's transfer function that credited a seller address with at most 1.0 USDC, from Horizon. Classic USDC payments to the same addresses are counted separately and excluded."
 }
