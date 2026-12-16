@@ -52,4 +52,22 @@ Then open http://localhost:8000.
 - [x] Dashboard: `docs/index.html`, served by GitHub Pages
 - [x] Public API: static JSON under `docs/api/v1/`
 - [x] Daily update by GitHub Actions (`.github/workflows/update.yml`)
-- [ ] On-chain snapshot attestation
+- [x] On-chain snapshot attestation (Soroban contract on testnet)
+
+## On-chain proof
+
+Each snapshot's SHA-256 (of `docs/api/v1/sellers.json`) and its totals are recorded in a Soroban contract, so nobody, including us, can quietly change published numbers later.
+
+| | |
+|---|---|
+| Contract (testnet) | [`CAYYVHBRSOMMJHEQQYY5GTSIJANHTJVSLWIYJZ2BEGUEAAXSGX2YGS7Q`](https://stellar.expert/explorer/testnet/contract/CAYYVHBRSOMMJHEQQYY5GTSIJANHTJVSLWIYJZ2BEGUEAAXSGX2YGS7Q) |
+| Deploy tx | [`e7fa95ca…`](https://stellar.expert/explorer/testnet/tx/e7fa95caf279b5d000837745ea4091544ed016cdf6260630e688b211b5f029a1) |
+| First snapshot (Dec 16, 2026) | [`219b3a34…`](https://stellar.expert/explorer/testnet/tx/219b3a34f6fec5ad302e9639948a08656bbe48beb454525940d4755dc4e46685) |
+
+Source: `contracts/attest` (Soroban SDK 30.0.0, 4 tests: `cargo test` in that folder). Snapshots are write-once per day, days must increase, and only the publisher can write. To check the current data against the chain (needs the Stellar CLI, no key):
+
+```bash
+python -m agentpulse.attest verify
+```
+
+It prints `MATCH` when the local `sellers.json` hashes to the digest stored on-chain.
