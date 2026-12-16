@@ -3291,6 +3291,11 @@
    "description": null
   },
   {
+   "url": "https://api.fadeandco.workers.dev/api/dev/nascar-racing-reference",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
    "url": "https://api.fadeandco.workers.dev/api/dev/espn-wnba",
    "price_usdc": 0.002,
    "description": null
@@ -6126,7 +6131,7 @@
    "description": null
   }
  ],
- "listed_endpoints": 1224,
+ "listed_endpoints": 1225,
  "payments": 313,
  "usdc": 0.834,
  "payers": 3,

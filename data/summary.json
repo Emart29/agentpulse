@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T13:41:32+00:00",
+ "generated_at": "2026-12-16T13:44:10+00:00",
  "sellers_listed": 12,
  "sellers_ever_paid": 10,
- "endpoints_listed": 2179,
+ "endpoints_listed": 2180,
  "payments": 2907,
  "usdc": 30.1468,
  "paying_accounts": 46,
@@ -986,21 +986,21 @@
   }
  ],
  "funnel": {
-  "endpoints_listed": 2179,
-  "endpoints_of_paid_sellers": 2130,
+  "endpoints_listed": 2180,
+  "endpoints_of_paid_sellers": 2131,
   "sellers_listed": 12,
   "sellers_ever_paid": 10,
   "sellers_paid_last_30d": 9
  },
  "last_30d": {
-  "payments": 417,
-  "usdc": 3.3752,
+  "payments": 416,
+  "usdc": 3.3742,
   "payers": 24,
   "sellers": 9
  },
  "previous_30d": {
-  "payments": 1041,
-  "usdc": 12.425,
+  "payments": 1042,
+  "usdc": 12.426,
   "payers": 15,
   "sellers": 9
  },
