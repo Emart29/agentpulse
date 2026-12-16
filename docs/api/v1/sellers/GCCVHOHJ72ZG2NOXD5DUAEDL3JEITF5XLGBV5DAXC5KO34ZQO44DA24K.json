@@ -1,0 +1,22 @@
+{
+ "pay_to": "GCCVHOHJ72ZG2NOXD5DUAEDL3JEITF5XLGBV5DAXC5KO34ZQO44DA24K",
+ "name": "StellarExpert API",
+ "sources": [
+  "payment-required header of https://api.stellar.expert/explorer/public/asset/..."
+ ],
+ "resources": [],
+ "listed_endpoints": 0,
+ "payments": 1,
+ "usdc": 0.004,
+ "payers": 1,
+ "relayed_share": 1.0,
+ "classic_transfers_excluded": 0,
+ "first_paid": "2026-11-06T15:36:07Z",
+ "last_paid": "2026-11-06T15:36:07Z",
+ "daily": {
+  "2026-11-06": 1
+ },
+ "sample_txs": [
+  "9df640713b913a55f6bf943b912a70c8f46b250bef4cfe7eb87b79676e4426e9"
+ ]
+}

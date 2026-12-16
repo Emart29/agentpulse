@@ -1,0 +1,244 @@
+{
+ "pay_to": "GDYFWCUFLG7MZAITOOVITYDNCLVJXWJ7OASYJAJPPOTONUQRNBCRO2VP",
+ "name": null,
+ "sources": [
+  "x402 Bazaar"
+ ],
+ "resources": [
+  {
+   "url": "https://api.carbon-cashmere.de/v1/btc-derivatives/coinbase-messages",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/network-fundamentals",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/kaspa-derivatives/network-hashrate",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/kaspa-derivatives/fee-estimate",
+   "price_usdc": 0.03,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/btc-derivatives/blocks/:height",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/btc-derivatives/diversity",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/btc-derivatives/fee-curve",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/alpha-prices",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/subtensor-derivatives/events/:block_number",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/kaspa-derivatives/recent-blocks",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/kaspa-derivatives/throughput-health",
+   "price_usdc": 0.1,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/subtensor-derivatives/weights-activity",
+   "price_usdc": 0.1,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/btc-derivatives/reorg-stream",
+   "price_usdc": 0.1,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/subnet/:netuid/coordination",
+   "price_usdc": 0.1,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/subnet/:netuid/stake-flows",
+   "price_usdc": 0.1,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/top-validators-cross-subnet",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/subnets-all",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/subtensor-derivatives/evm-activity",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/subnet/:netuid/metagraph",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/subtensor-derivatives/transfer-flow",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/kaspa-derivatives/chain-density",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/btc-derivatives/whale-stream",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/btc-derivatives/blocks-range",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/kaspa-derivatives/chain-color",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/kaspa-derivatives/fee-regime",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/btc-derivatives/mining-economics",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/kaspa-derivatives/mining-economics",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/kaspa-derivatives/timeseries",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/kaspa-derivatives/toccata-status",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/subtensor-derivatives/registration-pulse",
+   "price_usdc": 0.03,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/subtensor-derivatives/event-stream",
+   "price_usdc": 0.03,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/kaspa-derivatives/supply-trend",
+   "price_usdc": 0.03,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/kaspa-derivatives/blocks/:block_hash",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/btc-derivatives/coin-days-destroyed",
+   "price_usdc": 0.03,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/btc-derivatives/miner-attribution",
+   "price_usdc": 0.03,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/kaspa-derivatives/mempool-pulse",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/kaspa-derivatives/dag-state",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/btc-derivatives/mempool-pressure",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/btc-derivatives/ordinals-flow",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/registration-cost-history",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/subnet/:netuid/emission-trend",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/alpha-price-history/:netuid",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/subnet/:netuid/validators",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/subnet/:netuid",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/subtensor-derivatives/block-metrics",
+   "price_usdc": 0.02,
+   "description": null
+  }
+ ],
+ "listed_endpoints": 45,
+ "payments": 0,
+ "usdc": 0,
+ "payers": 0,
+ "relayed_share": null,
+ "classic_transfers_excluded": 0,
+ "first_paid": null,
+ "last_paid": null,
+ "daily": {},
+ "sample_txs": []
+}

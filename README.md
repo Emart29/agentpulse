@@ -36,13 +36,20 @@ Python 3.11+, no dependencies.
 python -m agentpulse.build
 ```
 
-It writes `data/sellers.json` and `data/summary.json`.
+It writes `data/sellers.json` and `data/summary.json`, and the public API files under `docs/api/v1/`. To view the dashboard locally:
+
+```bash
+python -m http.server -d docs 8000
+```
+
+Then open http://localhost:8000.
 
 ## Status
 
 - [x] Seller discovery from the x402 Bazaar
 - [x] Payment history per seller from Horizon
 - [x] Separate Soroban USDC `transfer` payments from classic payments to the same address, and count payers
-- [ ] Dashboard
-- [ ] Public API
+- [x] Dashboard: `docs/index.html`, served by GitHub Pages
+- [x] Public API: static JSON under `docs/api/v1/`
+- [x] Daily update by GitHub Actions (`.github/workflows/update.yml`)
 - [ ] On-chain snapshot attestation

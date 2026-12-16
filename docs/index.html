@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AgentPulse</title>
+<meta name="description" content="A public tracker of AI-agent payments (x402 and MPP) on Stellar mainnet.">
+<style>
+:root{--bg:#fbfaf8;--fg:#1d1d1f;--muted:#6b6b70;--card:#fff;--line:#e6e4df;--accent:#2f6fed;--accent2:#9db8f5;--good:#1f8a4c}
+@media (prefers-color-scheme:dark){:root{--bg:#121315;--fg:#ececef;--muted:#9a9aa2;--card:#1b1c1f;--line:#2c2d31;--accent:#6f9bff;--accent2:#2f4a80;--good:#4cc27e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1040px;margin:0 auto;padding:28px 16px 56px}
+h1{font-size:28px;margin:0 0 4px;letter-spacing:-.02em}
+h2{font-size:18px;margin:36px 0 12px}
+p.lead{color:var(--muted);margin:0 0 20px;max-width:720px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.kpi .v{font-size:26px;font-weight:650;font-variant-numeric:tabular-nums}
+.kpi .l{color:var(--muted);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+svg text{fill:var(--muted);font-size:11px}
+.bar{fill:var(--accent)}
+.bar:hover{fill:var(--good)}
+.tbl{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.tbl th,.tbl td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl th{font-size:12px;color:var(--muted);font-weight:600}
+.tbl td.n,.tbl th.n{text-align:right}
+.tbl a{color:var(--accent);text-decoration:none}
+.wrap{overflow-x:auto}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px}
+.muted{color:var(--muted)}
+footer{margin-top:40px;color:var(--muted);font-size:13px}
+code{font-family:ui-monospace,Menlo,monospace;font-size:13px}
+</style>
+</head>
+<body>
+<main>
+  <h1>AgentPulse</h1>
+  <p class="lead">How much AI agents pay for APIs on Stellar mainnet over x402 and MPP. Every number links back to a public source: the x402 Bazaar for who sells, Horizon for who got paid.</p>
+
+  <div class="kpis" id="kpis"></div>
+
+  <h2>Agent payments per week</h2>
+  <div class="card"><svg id="chart" width="100%" height="220" role="img" aria-label="Weekly agent payments"></svg></div>
+
+  <h2>Sellers</h2>
+  <div class="card wrap">
+    <table class="tbl" id="sellers">
+      <thead><tr><th>Seller</th><th class="n">Endpoints listed</th><th class="n">Payments</th><th class="n">USDC</th><th class="n">Payers</th><th>Last paid</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <h2>How it is measured</h2>
+  <div class="card">
+    <p id="method" class="muted"></p>
+    <p class="muted">An x402 or MPP payment on Stellar has no tag of its own: it is a Soroban call to the USDC Stellar Asset Contract's <code>transfer</code>, usually submitted by a facilitator. AgentPulse counts only those calls, at most 1 USDC each, to addresses that sell over x402. Classic wallet payments to the same addresses are excluded.</p>
+    <p class="muted">Data: <a href="api/v1/summary.json">summary.json</a> · <a href="api/v1/sellers.json">sellers.json</a> · one file per seller at <code>api/v1/sellers/&lt;address&gt;.json</code>.</p>
+    <p class="muted" id="attest"></p>
+  </div>
+
+  <footer id="foot"></footer>
+</main>
+<script>
+const fmt=n=>n.toLocaleString('en-US');
+const usd=n=>n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+const short=a=>a.slice(0,6)+'…'+a.slice(-4);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function weekKey(d){const t=new Date(d+'T00:00:00Z');const day=(t.getUTCDay()+6)%7;t.setUTCDate(t.getUTCDate()-day);return t.toISOString().slice(0,10)}
+function chart(daily){
+  const svg=document.getElementById('chart'),W=svg.clientWidth||900,H=220,pad={l:36,r:8,t:10,b:28};
+  const by={};daily.forEach(d=>{const k=weekKey(d.date);by[k]=(by[k]||0)+d.payments});
+  const keys=Object.keys(by).sort();if(!keys.length)return;
+  // fill empty weeks
+  const all=[];let t=new Date(keys[0]+'T00:00:00Z');const end=new Date(keys[keys.length-1]+'T00:00:00Z');
+  while(t<=end){const k=t.toISOString().slice(0,10);all.push([k,by[k]||0]);t.setUTCDate(t.getUTCDate()+7)}
+  const max=Math.max(...all.map(x=>x[1])),bw=(W-pad.l-pad.r)/all.length;
+  let s='';for(let i=0;i<=4;i++){const v=Math.round(max*i/4),y=H-pad.b-(H-pad.t-pad.b)*i/4;s+=`<text x="${pad.l-6}" y="${y+4}" text-anchor="end">${v}</text><line x1="${pad.l}" x2="${W-pad.r}" y1="${y}" y2="${y}" stroke="var(--line)"/>`}
+  all.forEach(([k,v],i)=>{const h=(H-pad.t-pad.b)*v/max,x=pad.l+i*bw;s+=`<rect class="bar" x="${x+1}" y="${H-pad.b-h}" width="${Math.max(bw-2,1)}" height="${h}"><title>Week of ${k}: ${v} payments</title></rect>`;
+    if(i%Math.ceil(all.length/8)===0)s+=`<text x="${x}" y="${H-8}">${k.slice(5)}</text>`});
+  svg.innerHTML=s;
+}
+Promise.all([fetch('api/v1/summary.json').then(r=>r.json()),fetch('api/v1/sellers.json').then(r=>r.json())]).then(([s,rows])=>{
+  const k=[['Agent payments',fmt(s.payments)],['USDC paid',usd(s.usdc)],['Paying accounts',fmt(s.paying_accounts)],['Sellers paid',`${s.sellers_ever_paid} of ${s.sellers_listed}`],['Endpoints listed',fmt(s.endpoints_listed)],['Relayed',Math.round(s.relayed_share*100)+'%']];
+  document.getElementById('kpis').innerHTML=k.map(([l,v])=>`<div class="kpi"><div class="v">${v}</div><div class="l">${l}</div></div>`).join('');
+  chart(s.daily);
+  document.querySelector('#sellers tbody').innerHTML=rows.map(r=>{
+    const name=r.name||(r.hosts&&r.hosts.slice(0,2).join(', '))||'—';
+    return `<tr><td>${esc(name)}<br><a class="mono" href="https://stellar.expert/explorer/public/account/${r.pay_to}">${short(r.pay_to)}</a> · <a class="mono" href="api/v1/sellers/${r.pay_to}.json">json</a></td><td class="n">${fmt(r.listed_endpoints)}</td><td class="n">${fmt(r.payments)}</td><td class="n">${usd(r.usdc)}</td><td class="n">${fmt(r.payers)}</td><td>${r.last_paid?r.last_paid.slice(0,10):'<span class="muted">never</span>'}</td></tr>`}).join('');
+  document.getElementById('method').textContent=s.method;
+  if(s.attestation){const a=s.attestation;document.getElementById('attest').innerHTML=`On-chain proof: the SHA-256 of this snapshot is stored in Soroban contract <a class="mono" href="https://stellar.expert/explorer/${a.network}/contract/${a.contract}">${short(a.contract)}</a>, transaction <a class="mono" href="https://stellar.expert/explorer/${a.network}/tx/${a.tx}">${short(a.tx)}</a>.`}
+  document.getElementById('foot').textContent=`Updated ${s.generated_at.replace('T',' ').replace('+00:00',' UTC')} · first agent payment ${s.first_payment?s.first_payment.slice(0,10):'—'} · source: github.com/Emart29/agentpulse`;
+}).catch(e=>{document.getElementById('kpis').textContent='Could not load data: '+e});
+</script>
+</body>
+</html>

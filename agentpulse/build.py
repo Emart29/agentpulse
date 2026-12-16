@@ -68,7 +68,18 @@ def main(out_dir="data"):
     }
     json.dump(rows, open(f"{out_dir}/sellers.json", "w"), indent=1)
     json.dump(summary, open(f"{out_dir}/summary.json", "w"), indent=1)
+    publish(rows, summary)
     print(json.dumps(summary, indent=1))
+
+
+def publish(rows, summary, api_dir="docs/api/v1"):
+    """Write the public API: summary.json, sellers.json (without resource lists) and one file per seller."""
+    os.makedirs(f"{api_dir}/sellers", exist_ok=True)
+    json.dump(summary, open(f"{api_dir}/summary.json", "w"), indent=1)
+    slim = [{k: v for k, v in r.items() if k not in ("resources", "daily")} | {"hosts": sorted({u["url"].split("/")[2] for u in r["resources"] if u.get("url")})} for r in rows]
+    json.dump(slim, open(f"{api_dir}/sellers.json", "w"), indent=1)
+    for r in rows:
+        json.dump(r, open(f"{api_dir}/sellers/{r['pay_to']}.json", "w"), indent=1)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,39 @@
+{
+ "pay_to": "GCB5WZT5VCBBATGMQMTB6TLUXD6KQC6N5ITRWK3CCP4J3YOCE45FA2GO",
+ "name": null,
+ "sources": [
+  "x402 Bazaar"
+ ],
+ "resources": [
+  {
+   "url": "https://app.heinrichstech.com/v1/cdp/echo",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://app.heinrichstech.com/v1/cdp/whois",
+   "price_usdc": 0.01,
+   "description": null
+  },
+  {
+   "url": "https://app.heinrichstech.com/v1/cdp/pii-redact",
+   "price_usdc": 0.008,
+   "description": null
+  },
+  {
+   "url": "https://app.heinrichstech.com/v1/cdp/webhook-sig-verify",
+   "price_usdc": 0.005,
+   "description": null
+  }
+ ],
+ "listed_endpoints": 4,
+ "payments": 0,
+ "usdc": 0,
+ "payers": 0,
+ "relayed_share": null,
+ "classic_transfers_excluded": 5,
+ "first_paid": null,
+ "last_paid": null,
+ "daily": {},
+ "sample_txs": []
+}
