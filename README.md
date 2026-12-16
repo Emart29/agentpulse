@@ -2,6 +2,8 @@
 
 A public tracker of agent payments on Stellar mainnet: x402 and MPP, the protocols AI agents use to pay for APIs per call.
 
+**Live dashboard: https://emart29.github.io/agentpulse/** · API: [`summary.json`](https://emart29.github.io/agentpulse/api/v1/summary.json), [`sellers.json`](https://emart29.github.io/agentpulse/api/v1/sellers.json)
+
 > Work in progress for Stellar Hacks: Full Orbit (Dec 14–29, 2026). What is finished and what is not is listed below.
 
 ## What it measures
