@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T13:28:45+00:00",
+ "generated_at": "2026-12-16T13:41:32+00:00",
  "sellers_listed": 12,
  "sellers_ever_paid": 10,
  "endpoints_listed": 2179,
@@ -983,6 +983,88 @@
    "date": "2026-12-16",
    "payments": 10,
    "usdc": 0.027
+  }
+ ],
+ "funnel": {
+  "endpoints_listed": 2179,
+  "endpoints_of_paid_sellers": 2130,
+  "sellers_listed": 12,
+  "sellers_ever_paid": 10,
+  "sellers_paid_last_30d": 9
+ },
+ "last_30d": {
+  "payments": 417,
+  "usdc": 3.3752,
+  "payers": 24,
+  "sellers": 9
+ },
+ "previous_30d": {
+  "payments": 1041,
+  "usdc": 12.425,
+  "payers": 15,
+  "sellers": 9
+ },
+ "agents": {
+  "paying_accounts": 46,
+  "median_payments_per_account": 3,
+  "top3_share_of_payments": 0.462,
+  "accounts_paying_more_than_one_seller": 4
+ },
+ "median_payment_usdc": 0.005,
+ "monthly": [
+  {
+   "month": "2026-04",
+   "payments": 96,
+   "usdc": 3.8467,
+   "payers": 4
+  },
+  {
+   "month": "2026-05",
+   "payments": 25,
+   "usdc": 0.3991,
+   "payers": 6
+  },
+  {
+   "month": "2026-06",
+   "payments": 378,
+   "usdc": 4.6132,
+   "payers": 3
+  },
+  {
+   "month": "2026-07",
+   "payments": 152,
+   "usdc": 1.2398,
+   "payers": 6
+  },
+  {
+   "month": "2026-08",
+   "payments": 202,
+   "usdc": 1.0005,
+   "payers": 7
+  },
+  {
+   "month": "2026-09",
+   "payments": 428,
+   "usdc": 2.5745,
+   "payers": 10
+  },
+  {
+   "month": "2026-10",
+   "payments": 617,
+   "usdc": 4.9848,
+   "payers": 12
+  },
+  {
+   "month": "2026-11",
+   "payments": 831,
+   "usdc": 9.7047,
+   "payers": 25
+  },
+  {
+   "month": "2026-12",
+   "payments": 178,
+   "usdc": 1.7837,
+   "payers": 9
   }
  ],
  "method": "Sellers: x402 Bazaar resources whose payment option is stellar:pubnet, plus sellers cited in public source. Payments: Soroban calls to the USDC Stellar Asset Contract's transfer function that credited a seller address with at most 1.0 USDC, from Horizon. Classic USDC payments to the same addresses are counted separately and excluded."

@@ -6903,6 +6903,11 @@
     "description": null
    },
    {
+    "url": "https://api.fadeandco.workers.dev/api/agent-intel/bundle-sniper-detector",
+    "price_usdc": 0.003,
+    "description": null
+   },
+   {
     "url": "https://api.fadeandco.workers.dev/api/dev/tennisexplorer",
     "price_usdc": 0.002,
     "description": null
@@ -7074,11 +7079,6 @@
    },
    {
     "url": "https://api.fadeandco.workers.dev/api/agent-intel/deployer-rug-forensics",
-    "price_usdc": 0.003,
-    "description": null
-   },
-   {
-    "url": "https://api.fadeandco.workers.dev/api/agent-intel/bundle-sniper-detector",
     "price_usdc": 0.003,
     "description": null
    },

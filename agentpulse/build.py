@@ -35,7 +35,7 @@ def main(out_dir="data"):
         classic = [r for r in rec if r["kind"] == "classic"]
         payers = {r["payer"] for r in pay}
         payers_all |= payers
-        all_pay += pay
+        all_pay += [dict(r, seller=addr) for r in pay]
         rows.append({
             "pay_to": addr, "name": s.get("name"), "sources": sorted(s["sources"]),
             "resources": s["resources"], "listed_endpoints": len(s["resources"]),
@@ -51,6 +51,7 @@ def main(out_dir="data"):
     daily = collections.defaultdict(lambda: [0, 0.0])
     for r in all_pay:
         daily[r["at"][:10]][0] += 1; daily[r["at"][:10]][1] += r["amount"]
+    summary_story = story(rows, all_pay, now)
     summary = {
         "generated_at": now,
         "sellers_listed": len(rows),
@@ -62,6 +63,7 @@ def main(out_dir="data"):
         "relayed_share": round(sum(r["relayed"] for r in all_pay) / len(all_pay), 3) if all_pay else None,
         "first_payment": min((r["at"] for r in all_pay), default=None),
         "daily": [{"date": d, "payments": v[0], "usdc": round(v[1], 4)} for d, v in sorted(daily.items())],
+        **summary_story,
         "method": ("Sellers: x402 Bazaar resources whose payment option is stellar:pubnet, plus sellers cited in public source. "
                    f"Payments: Soroban calls to the USDC Stellar Asset Contract's transfer function that credited a seller address "
                    f"with at most {MICRO_MAX} USDC, from Horizon. Classic USDC payments to the same addresses are counted separately and excluded."),
@@ -70,6 +72,51 @@ def main(out_dir="data"):
     json.dump(summary, open(f"{out_dir}/summary.json", "w"), indent=1)
     publish(rows, summary)
     print(json.dumps(summary, indent=1))
+
+
+def story(rows, pay, now_iso):
+    """Funnel, trend and agent-side figures for the dashboard."""
+    now = datetime.datetime.fromisoformat(now_iso)
+    def window(days_from, days_to):
+        lo = (now - datetime.timedelta(days=days_from)).isoformat()
+        hi = (now - datetime.timedelta(days=days_to)).isoformat()
+        return [r for r in pay if lo <= r["at"] < hi]
+    last30, prev30 = window(30, 0), window(60, 30)
+    def agg(w):
+        return {"payments": len(w), "usdc": round(sum(r["amount"] for r in w), 4), "payers": len({r["payer"] for r in w}),
+                "sellers": len({r["seller"] for r in w})}
+    paid_sellers = {r["pay_to"] for r in rows if r["payments"]}
+    active30 = {r["seller"] for r in last30}
+    funnel = {
+        "endpoints_listed": sum(r["listed_endpoints"] for r in rows),
+        "endpoints_of_paid_sellers": sum(r["listed_endpoints"] for r in rows if r["pay_to"] in paid_sellers),
+        "sellers_listed": len(rows),
+        "sellers_ever_paid": len(paid_sellers),
+        "sellers_paid_last_30d": len(active30),
+    }
+    by_payer = collections.defaultdict(lambda: {"payments": 0, "sellers": set(), "usdc": 0.0})
+    for r in pay:
+        b = by_payer[r["payer"]]; b["payments"] += 1; b["sellers"].add(r["seller"]); b["usdc"] += r["amount"]
+    counts = sorted((b["payments"] for b in by_payer.values()), reverse=True)
+    total = sum(counts) or 1
+    top3 = sum(counts[:3]) / total
+    multi = sum(1 for b in by_payer.values() if len(b["sellers"]) > 1)
+    amounts = sorted(r["amount"] for r in pay)
+    monthly = collections.defaultdict(lambda: [0, 0.0, set()])
+    for r in pay:
+        m = monthly[r["at"][:7]]; m[0] += 1; m[1] += r["amount"]; m[2].add(r["payer"])
+    return {
+        "funnel": funnel,
+        "last_30d": agg(last30), "previous_30d": agg(prev30),
+        "agents": {
+            "paying_accounts": len(by_payer),
+            "median_payments_per_account": counts[len(counts) // 2] if counts else 0,
+            "top3_share_of_payments": round(top3, 3),
+            "accounts_paying_more_than_one_seller": multi,
+        },
+        "median_payment_usdc": amounts[len(amounts) // 2] if amounts else None,
+        "monthly": [{"month": k, "payments": v[0], "usdc": round(v[1], 4), "payers": len(v[2])} for k, v in sorted(monthly.items())],
+    }
 
 
 def publish(rows, summary, api_dir="docs/api/v1"):
