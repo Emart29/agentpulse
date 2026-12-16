@@ -3289,24 +3289,9 @@
     "url": "https://agent402.tools/mcp#pdf.markdown",
     "price_usdc": 0.003,
     "description": null
-   },
-   {
-    "url": "https://agent402.tools/mcp#browser.render",
-    "price_usdc": 0.003,
-    "description": null
-   },
-   {
-    "url": "https://agent402.tools/mcp#weather.current",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://agent402.tools/mcp#pdf.markdown",
-    "price_usdc": 0.003,
-    "description": null
    }
   ],
-  "listed_endpoints": 628,
+  "listed_endpoints": 625,
   "payments": 733,
   "usdc": 4.378,
   "payers": 15,
