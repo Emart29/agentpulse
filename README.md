@@ -58,7 +58,7 @@ Then open http://localhost:8000.
 
 ## On-chain proof
 
-Each snapshot's SHA-256 (of `docs/api/v1/sellers.json`) and its totals are recorded in a Soroban contract, so nobody, including us, can quietly change published numbers later.
+Each day's `sellers.json` is archived as `docs/api/v1/snapshots/<YYYYMMDD>.json`, and its SHA-256 and totals are recorded in a Soroban contract, so nobody, including us, can quietly change published numbers later.
 
 | | |
 |---|---|
@@ -72,4 +72,4 @@ Source: `contracts/attest` (Soroban SDK 30.0.0, 4 tests: `cargo test` in that fo
 python -m agentpulse.attest verify
 ```
 
-It prints `MATCH` when the local `sellers.json` hashes to the digest stored on-chain.
+It hashes the archived snapshot of the latest on-chain day and prints `MATCH` when it equals the digest stored on-chain. Add a day (`verify 20261216`) to check an older one.
