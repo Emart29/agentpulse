@@ -1,0 +1,9 @@
+{
+ "generated_at": "2026-12-16T12:40:14+00:00",
+ "sellers_listed": 12,
+ "sellers_ever_paid": 11,
+ "endpoints_listed": 2179,
+ "payments": 3001,
+ "usdc": 38.1969,
+ "method": "Sellers: x402 Bazaar resources with network stellar:pubnet, plus sellers cited in public source. Payments: USDC credits of at most 1.0 USDC to each seller address, from Horizon account effects."
+}
