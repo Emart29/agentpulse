@@ -12,6 +12,8 @@ jobs:
   update:
     runs-on: ubuntu-24.04
     timeout-minutes: 60
+    env:
+      PUBLISHER_SEED_PHRASE: ${{ secrets.PUBLISHER_SEED_PHRASE }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -19,6 +21,15 @@ jobs:
           python-version: "3.12"
       - name: Build the dataset and the public API
         run: python -m agentpulse.build
+      - name: Record the snapshot on Stellar
+        if: ${{ env.PUBLISHER_SEED_PHRASE != '' }}
+        run: |
+          curl -sSL https://github.com/stellar/stellar-cli/releases/download/v30.0.1/stellar-cli-30.0.1-x86_64-unknown-linux-gnu.tar.gz | sudo tar xz -C /usr/local/bin stellar
+          mkdir -p ~/.config/stellar/identity
+          umask 077
+          printf 'seed_phrase = "%s"\n' "$PUBLISHER_SEED_PHRASE" > ~/.config/stellar/identity/agentpulse-publisher.toml
+          python -m agentpulse.attest publish
+          python -m agentpulse.attest verify
       - name: Commit if anything changed
         run: |
           git config user.name "agentpulse-bot"
