@@ -31,6 +31,36 @@
    "description": null
   },
   {
+   "url": "https://api.vextorium.com/v1/country-info",
+   "price_usdc": 0.005,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/cron-explain",
+   "price_usdc": 0.01,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/eu-vat-validate",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/fed-rates",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/market-sentiment",
+   "price_usdc": 0.006,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/llm-token-count",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
    "url": "https://api.vextorium.com/v1/spain-boe-item",
    "price_usdc": 0.012,
    "description": null
@@ -163,6 +193,16 @@
   {
    "url": "https://api.vextorium.com/v1/eu-fuel-prices",
    "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/us-market-hours",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/portfolio-valuation",
+   "price_usdc": 0.005,
    "description": null
   },
   {
@@ -346,11 +386,6 @@
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/cron-explain",
-   "price_usdc": 0.01,
-   "description": null
-  },
-  {
    "url": "https://api.vextorium.com/v1/timezone-convert",
    "price_usdc": 0.01,
    "description": null
@@ -392,11 +427,6 @@
   },
   {
    "url": "https://api.vextorium.com/v1/spain-company-registry",
-   "price_usdc": 0.006,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/market-sentiment",
    "price_usdc": 0.006,
    "description": null
   },
@@ -781,11 +811,6 @@
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/llm-token-count",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
    "url": "https://api.vextorium.com/v1/staking-calculator",
    "price_usdc": 0.003,
    "description": null
@@ -902,11 +927,6 @@
   },
   {
    "url": "https://api.vextorium.com/v1/number-base-convert",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/fed-rates",
    "price_usdc": 0.003,
    "description": null
   },
@@ -1036,11 +1056,6 @@
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/us-market-hours",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
    "url": "https://api.vextorium.com/v1/detect-language-ai",
    "price_usdc": 0.003,
    "description": null
@@ -1052,11 +1067,6 @@
   },
   {
    "url": "https://api.vextorium.com/v1/bic-validate",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/eu-vat-validate",
    "price_usdc": 0.003,
    "description": null
   },
@@ -1146,11 +1156,6 @@
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/country-info",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
    "url": "https://api.vextorium.com/v1/arxiv-search",
    "price_usdc": 0.003,
    "description": null
@@ -1178,11 +1183,6 @@
   {
    "url": "https://api.vextorium.com/v1/solana-signature-verify",
    "price_usdc": 0.003,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/us-treasury-yield-curve",
-   "price_usdc": 0.004,
    "description": null
   }
  ],
