@@ -51,11 +51,6 @@
    "description": null
   },
   {
-   "url": "https://api.carbon-cashmere.de/v1/kaspa-derivatives/recent-blocks",
-   "price_usdc": 0.02,
-   "description": null
-  },
-  {
    "url": "https://api.carbon-cashmere.de/v1/kaspa-derivatives/throughput-health",
    "price_usdc": 0.1,
    "description": null
@@ -227,6 +222,11 @@
   },
   {
    "url": "https://api.carbon-cashmere.de/v1/subtensor-derivatives/block-metrics",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/kaspa-derivatives/recent-blocks",
    "price_usdc": 0.02,
    "description": null
   }

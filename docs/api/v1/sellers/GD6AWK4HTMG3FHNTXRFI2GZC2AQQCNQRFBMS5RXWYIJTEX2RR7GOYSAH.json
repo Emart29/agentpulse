@@ -16,6 +16,11 @@
    "description": null
   },
   {
+   "url": "https://api.vextorium.com/v1/abi-decode",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
    "url": "https://api.vextorium.com/v1/wikipedia-trending",
    "price_usdc": 0.002,
    "description": null
@@ -28,6 +33,51 @@
   {
    "url": "https://api.vextorium.com/v1/wikidata-entity",
    "price_usdc": 0.005,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/apr-apy",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/jsonpath",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/company-fundamentals",
+   "price_usdc": 0.0133,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/us-treasury-auctions",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/keywords",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/space-weather",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/country-rankings",
+   "price_usdc": 0.004,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/bic-validate",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/us-market-hours",
+   "price_usdc": 0.003,
    "description": null
   },
   {
@@ -196,11 +246,6 @@
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/us-market-hours",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
    "url": "https://api.vextorium.com/v1/portfolio-valuation",
    "price_usdc": 0.005,
    "description": null
@@ -318,11 +363,6 @@
   {
    "url": "https://api.vextorium.com/v1/eu-vat-vies",
    "price_usdc": 0.015,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/company-fundamentals",
-   "price_usdc": 0.0133,
    "description": null
   },
   {
@@ -621,11 +661,6 @@
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/country-rankings",
-   "price_usdc": 0.004,
-   "description": null
-  },
-  {
    "url": "https://api.vextorium.com/v1/eu-mortgage-rates",
    "price_usdc": 0.004,
    "description": null
@@ -801,11 +836,6 @@
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/keywords",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
    "url": "https://api.vextorium.com/v1/detect-language",
    "price_usdc": 0.003,
    "description": null
@@ -862,11 +892,6 @@
   },
   {
    "url": "https://api.vextorium.com/v1/margin-calculator",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/us-treasury-auctions",
    "price_usdc": 0.003,
    "description": null
   },
@@ -1031,11 +1056,6 @@
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/apr-apy",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
    "url": "https://api.vextorium.com/v1/barcode-validate",
    "price_usdc": 0.003,
    "description": null
@@ -1066,11 +1086,6 @@
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/bic-validate",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
    "url": "https://api.vextorium.com/v1/spain-tax-id-validate",
    "price_usdc": 0.003,
    "description": null
@@ -1082,11 +1097,6 @@
   },
   {
    "url": "https://api.vextorium.com/v1/wallet-sanctions-check",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/space-weather",
    "price_usdc": 0.002,
    "description": null
   },
@@ -1151,11 +1161,6 @@
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/jsonpath",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
    "url": "https://api.vextorium.com/v1/arxiv-search",
    "price_usdc": 0.003,
    "description": null
@@ -1168,11 +1173,6 @@
   {
    "url": "https://api.vextorium.com/v1/wikipedia-summary",
    "price_usdc": 0.002,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/abi-decode",
-   "price_usdc": 0.003,
    "description": null
   },
   {

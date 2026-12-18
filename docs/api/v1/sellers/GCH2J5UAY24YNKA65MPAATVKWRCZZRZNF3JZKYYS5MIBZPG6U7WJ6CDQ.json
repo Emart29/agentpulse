@@ -41,11 +41,6 @@
    "description": null
   },
   {
-   "url": "https://x402-doctor.fizzl.eu/api/v1/diagnose",
-   "price_usdc": 0.01,
-   "description": null
-  },
-  {
    "url": "https://ichimoku-signal.fizzl.eu/setup/:pair",
    "price_usdc": 0.1,
    "description": null
@@ -73,6 +68,11 @@
   {
    "url": "https://x402-doctor.fizzl.eu/api/v1/preflight/batch",
    "price_usdc": 0.005,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/diagnose",
+   "price_usdc": 0.01,
    "description": null
   },
   {
