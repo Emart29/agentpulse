@@ -147,13 +147,13 @@
   }
  ],
  "listed_endpoints": 28,
- "payments": 59,
- "usdc": 1.015,
+ "payments": 60,
+ "usdc": 1.016,
  "payers": 3,
  "relayed_share": 1.0,
  "classic_transfers_excluded": 1,
  "first_paid": "2026-10-17T15:29:27Z",
- "last_paid": "2026-12-17T10:03:18Z",
+ "last_paid": "2026-12-19T10:32:29Z",
  "daily": {
   "2026-10-17": 1,
   "2026-10-19": 3,
@@ -195,13 +195,14 @@
   "2026-12-10": 1,
   "2026-12-13": 2,
   "2026-12-15": 1,
-  "2026-12-17": 1
+  "2026-12-17": 1,
+  "2026-12-19": 1
  },
  "sample_txs": [
+  "a8bd6583ef70cd9cabda90e4a3f96dae88b1d42a1dbee9a69d7decc4a9f68e94",
   "8ab277b57b5aaf9d81b8efd0153b9b026046927fa51359bac2b6173ebba42762",
   "9d84d8c178324f8fba67080c7fc9e02633ab8eadfe5242e96a9ece260e7ed381",
   "9688df01a07564d3bb4a0ada2feccda7be0e26322688dda46e4fc1bacd3cad6d",
-  "292f233807d1d5d5257ec97307f599ee9924ce1bfddf6e0339f6519956f21f6c",
-  "29e15edf062e5c4bc11d78473d17cf72fbb34d401c10b04e4e71b8af2bb7938b"
+  "292f233807d1d5d5257ec97307f599ee9924ce1bfddf6e0339f6519956f21f6c"
  ]
 }

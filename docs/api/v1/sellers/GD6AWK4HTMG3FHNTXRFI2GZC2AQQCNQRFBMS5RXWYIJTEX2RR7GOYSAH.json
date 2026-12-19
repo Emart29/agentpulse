@@ -36,6 +36,41 @@
    "description": null
   },
   {
+   "url": "https://api.vextorium.com/v1/eu-government-deficit",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/insider-trades",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/arxiv-search",
+   "price_usdc": 0.01,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/uuid",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/fear-greed",
+   "price_usdc": 0.005,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/us-treasury-fx-rates",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/sec-company-profile",
+   "price_usdc": 0.01,
+   "description": null
+  },
+  {
    "url": "https://api.vextorium.com/v1/apr-apy",
    "price_usdc": 0.003,
    "description": null
@@ -241,11 +276,6 @@
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/eu-fuel-prices",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
    "url": "https://api.vextorium.com/v1/portfolio-valuation",
    "price_usdc": 0.005,
    "description": null
@@ -317,11 +347,6 @@
   },
   {
    "url": "https://api.vextorium.com/v1/npm-package",
-   "price_usdc": 0.02,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/insider-trades",
    "price_usdc": 0.02,
    "description": null
   },
@@ -468,11 +493,6 @@
   {
    "url": "https://api.vextorium.com/v1/spain-company-registry",
    "price_usdc": 0.006,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/fear-greed",
-   "price_usdc": 0.005,
    "description": null
   },
   {
@@ -721,11 +741,6 @@
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/uuid",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
    "url": "https://api.vextorium.com/v1/ics-to-json",
    "price_usdc": 0.003,
    "description": null
@@ -926,11 +941,6 @@
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/eu-government-deficit",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
    "url": "https://api.vextorium.com/v1/text-extract-entities",
    "price_usdc": 0.003,
    "description": null
@@ -972,11 +982,6 @@
   },
   {
    "url": "https://api.vextorium.com/v1/spain-bank-account-validate",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/us-treasury-fx-rates",
    "price_usdc": 0.003,
    "description": null
   },
@@ -1156,16 +1161,6 @@
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/sec-company-profile",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/arxiv-search",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
    "url": "https://api.vextorium.com/v1/ping",
    "price_usdc": 0.001,
    "description": null
@@ -1179,14 +1174,9 @@
    "url": "https://api.vextorium.com/v1/list-compare",
    "price_usdc": 0.003,
    "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/solana-signature-verify",
-   "price_usdc": 0.003,
-   "description": null
   }
  ],
- "listed_endpoints": 236,
+ "listed_endpoints": 234,
  "payments": 20,
  "usdc": 0.039,
  "payers": 3,

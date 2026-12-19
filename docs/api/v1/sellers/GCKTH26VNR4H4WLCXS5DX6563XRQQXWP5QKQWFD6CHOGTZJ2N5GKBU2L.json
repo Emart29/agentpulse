@@ -6,6 +6,11 @@
  ],
  "resources": [
   {
+   "url": "https://api.lumitrades.io/v1/trust/receipts",
+   "price_usdc": 0.005,
+   "description": null
+  },
+  {
    "url": "https://api.lumitrades.io/v1/check/batch",
    "price_usdc": 0.008,
    "description": null
@@ -13,11 +18,6 @@
   {
    "url": "https://api.lumitrades.io/v1/trust/vendors/printmoneylab/report",
    "price_usdc": 0.02,
-   "description": null
-  },
-  {
-   "url": "https://api.lumitrades.io/v1/trust/receipts",
-   "price_usdc": 0.005,
    "description": null
   },
   {
