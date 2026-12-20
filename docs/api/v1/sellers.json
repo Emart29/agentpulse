@@ -28,20 +28,20 @@
   "sources": [
    "x402 Bazaar"
   ],
-  "listed_endpoints": 627,
-  "payments": 744,
-  "usdc": 4.413,
+  "listed_endpoints": 654,
+  "payments": 747,
+  "usdc": 4.425,
   "payers": 15,
   "relayed_share": 1.0,
   "classic_transfers_excluded": 1,
   "first_paid": "2026-07-04T14:52:48Z",
-  "last_paid": "2026-12-19T05:38:32Z",
+  "last_paid": "2026-12-19T23:56:35Z",
   "sample_txs": [
+   "39d8a2baef4e360ccd5482fa2c59ffb831019b21446e6fd06ccccfa66d631d18",
+   "606bc7c004a7e237c413effe8a122931c01bcb0665ba3c20542f164a944a541a",
+   "07d9356d595b8f25cfd324460ac8f8e99b67e40651428469a4a89479879c60f6",
    "7130bb76c30415a8861b928b3fb71db6a771eed29c9e35dbcd6ae0a343d1f462",
-   "ddd0dfd95722390ce7424ae3a2aa9a042968998ef5efc41d9140daff706b7290",
-   "645267d31c530d2584e46de18187efed30c4f4b6f86c95fe9b1199f90302b3e7",
-   "916d6d234e488885df8d45fe6ca6882dce4bb8daf2f800fcc5130668c6ef9305",
-   "30be7de7c86e91fe05ee2bfccdedb88114053389abcfa76f0eb16fadb8bb0adf"
+   "ddd0dfd95722390ce7424ae3a2aa9a042968998ef5efc41d9140daff706b7290"
   ],
   "hosts": [
    "agent402.tools"
@@ -53,20 +53,20 @@
   "sources": [
    "x402 Bazaar"
   ],
-  "listed_endpoints": 1236,
-  "payments": 318,
-  "usdc": 0.844,
+  "listed_endpoints": 1234,
+  "payments": 320,
+  "usdc": 0.848,
   "payers": 4,
   "relayed_share": 1.0,
   "classic_transfers_excluded": 0,
   "first_paid": "2026-10-24T04:39:38Z",
-  "last_paid": "2026-12-19T10:32:09Z",
+  "last_paid": "2026-12-20T10:30:14Z",
   "sample_txs": [
+   "70e17fdad660c153c954cf814a058de608f5393d34b779e70d5240dffa50f741",
+   "6e63866cc11f54a4c23643ebd82b62a8d26be23d0971f3d0f6594585897765cb",
    "263cf5310ec02ee3187a8af838e74d10d2cd0f2c2f0a857fb174a65720cf1bdd",
    "b32b72c9cb5c2b2d3d40048710fd688917039db27df7fc72c1da87f00e7b721f",
-   "40eb30833249104bc682a31cd1d1355b1ebd8825565c067e48c46a2049b2e0be",
-   "4638bec78adabeddb499d80753dfdc027144a0fd282c50fb1a2567a0299194a5",
-   "c1c955728303b0de133657cef7fbd6744218c590f4b9129b5c2bc1a43b8ebb63"
+   "40eb30833249104bc682a31cd1d1355b1ebd8825565c067e48c46a2049b2e0be"
   ],
   "hosts": [
    "api.chainmarket-api.workers.dev",
@@ -87,19 +87,19 @@
    "x402 Bazaar"
   ],
   "listed_endpoints": 28,
-  "payments": 60,
-  "usdc": 1.016,
+  "payments": 62,
+  "usdc": 1.027,
   "payers": 3,
   "relayed_share": 1.0,
   "classic_transfers_excluded": 1,
   "first_paid": "2026-10-17T15:29:27Z",
-  "last_paid": "2026-12-19T10:32:29Z",
+  "last_paid": "2026-12-20T10:30:29Z",
   "sample_txs": [
+   "6bf5ce2cd3c200f6b4b9e3aa58d9ea02ff82be05f75e69f9dd86c8fad7d33679",
+   "b0308165ac3c365ef6f8e458b9ddd45dafbf6753feeed75744fc1eeb0a331f9b",
    "a8bd6583ef70cd9cabda90e4a3f96dae88b1d42a1dbee9a69d7decc4a9f68e94",
    "8ab277b57b5aaf9d81b8efd0153b9b026046927fa51359bac2b6173ebba42762",
-   "9d84d8c178324f8fba67080c7fc9e02633ab8eadfe5242e96a9ece260e7ed381",
-   "9688df01a07564d3bb4a0ada2feccda7be0e26322688dda46e4fc1bacd3cad6d",
-   "292f233807d1d5d5257ec97307f599ee9924ce1bfddf6e0339f6519956f21f6c"
+   "9d84d8c178324f8fba67080c7fc9e02633ab8eadfe5242e96a9ece260e7ed381"
   ],
   "hosts": [
    "buy.fizzl.eu",

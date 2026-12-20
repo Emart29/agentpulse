@@ -16,7 +16,7 @@
    "description": null
   },
   {
-   "url": "https://presign-guard.fizzl.eu/v1/screen",
+   "url": "https://x402-doctor.fizzl.eu/api/v1/preflight/deep",
    "price_usdc": 0.01,
    "description": null
   },
@@ -31,13 +31,23 @@
    "description": null
   },
   {
-   "url": "https://x402-doctor.fizzl.eu/api/v1/preflight/deep",
+   "url": "https://buy.fizzl.eu/v1/buy",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://presign-guard.fizzl.eu/v1/screen",
    "price_usdc": 0.01,
    "description": null
   },
   {
-   "url": "https://buy.fizzl.eu/v1/buy",
-   "price_usdc": 0.02,
+   "url": "https://presign-guard.fizzl.eu/v1/check",
+   "price_usdc": 0.01,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/diagnose",
+   "price_usdc": 0.01,
    "description": null
   },
   {
@@ -51,8 +61,8 @@
    "description": null
   },
   {
-   "url": "https://presign-guard.fizzl.eu/v1/check",
-   "price_usdc": 0.01,
+   "url": "https://presign-guard.fizzl.eu/v1/approvals",
+   "price_usdc": 0.02,
    "description": null
   },
   {
@@ -61,18 +71,8 @@
    "description": null
   },
   {
-   "url": "https://presign-guard.fizzl.eu/v1/approvals",
-   "price_usdc": 0.02,
-   "description": null
-  },
-  {
    "url": "https://x402-doctor.fizzl.eu/api/v1/preflight/batch",
    "price_usdc": 0.005,
-   "description": null
-  },
-  {
-   "url": "https://x402-doctor.fizzl.eu/api/v1/diagnose",
-   "price_usdc": 0.01,
    "description": null
   },
   {
@@ -147,13 +147,13 @@
   }
  ],
  "listed_endpoints": 28,
- "payments": 60,
- "usdc": 1.016,
+ "payments": 62,
+ "usdc": 1.027,
  "payers": 3,
  "relayed_share": 1.0,
  "classic_transfers_excluded": 1,
  "first_paid": "2026-10-17T15:29:27Z",
- "last_paid": "2026-12-19T10:32:29Z",
+ "last_paid": "2026-12-20T10:30:29Z",
  "daily": {
   "2026-10-17": 1,
   "2026-10-19": 3,
@@ -196,13 +196,14 @@
   "2026-12-13": 2,
   "2026-12-15": 1,
   "2026-12-17": 1,
-  "2026-12-19": 1
+  "2026-12-19": 1,
+  "2026-12-20": 2
  },
  "sample_txs": [
+  "6bf5ce2cd3c200f6b4b9e3aa58d9ea02ff82be05f75e69f9dd86c8fad7d33679",
+  "b0308165ac3c365ef6f8e458b9ddd45dafbf6753feeed75744fc1eeb0a331f9b",
   "a8bd6583ef70cd9cabda90e4a3f96dae88b1d42a1dbee9a69d7decc4a9f68e94",
   "8ab277b57b5aaf9d81b8efd0153b9b026046927fa51359bac2b6173ebba42762",
-  "9d84d8c178324f8fba67080c7fc9e02633ab8eadfe5242e96a9ece260e7ed381",
-  "9688df01a07564d3bb4a0ada2feccda7be0e26322688dda46e4fc1bacd3cad6d",
-  "292f233807d1d5d5257ec97307f599ee9924ce1bfddf6e0339f6519956f21f6c"
+  "9d84d8c178324f8fba67080c7fc9e02633ab8eadfe5242e96a9ece260e7ed381"
  ]
 }
