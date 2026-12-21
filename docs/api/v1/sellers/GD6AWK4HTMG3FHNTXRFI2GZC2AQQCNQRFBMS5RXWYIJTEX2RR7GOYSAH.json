@@ -6,6 +6,16 @@
  ],
  "resources": [
   {
+   "url": "https://api.vextorium.com/v1/wikidata-entity",
+   "price_usdc": 0.005,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/abi-decode",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
    "url": "https://api.vextorium.com/v1/ecb-exchange-rates",
    "price_usdc": 0.003,
    "description": null
@@ -16,8 +26,8 @@
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/abi-decode",
-   "price_usdc": 0.003,
+   "url": "https://api.vextorium.com/v1/csv-stats",
+   "price_usdc": 0.004,
    "description": null
   },
   {
@@ -26,13 +36,53 @@
    "description": null
   },
   {
+   "url": "https://api.vextorium.com/v1/crypto-price",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
    "url": "https://api.vextorium.com/v1/my-ip",
    "price_usdc": 0.001,
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/wikidata-entity",
+   "url": "https://api.vextorium.com/v1/broken-links",
    "price_usdc": 0.005,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/agent-readiness",
+   "price_usdc": 0.006,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/eu-electricity-prices",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/company-filings",
+   "price_usdc": 0.0088,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/ping",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/vehicle-recalls",
+   "price_usdc": 0.004,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/json-inspect",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/csv-clean",
+   "price_usdc": 0.02,
    "description": null
   },
   {
@@ -361,11 +411,6 @@
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/csv-stats",
-   "price_usdc": 0.004,
-   "description": null
-  },
-  {
    "url": "https://api.vextorium.com/v1/coordinate-convert",
    "price_usdc": 0.003,
    "description": null
@@ -396,6 +441,11 @@
    "description": null
   },
   {
+   "url": "https://api.vextorium.com/v1/eu-government-debt",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
    "url": "https://api.vextorium.com/v1/portfolio-valuation",
    "price_usdc": 0.005,
    "description": null
@@ -422,11 +472,6 @@
   },
   {
    "url": "https://api.vextorium.com/v1/sec-form144-latest",
-   "price_usdc": 0.02,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/csv-clean",
    "price_usdc": 0.02,
    "description": null
   },
@@ -561,11 +606,6 @@
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/company-filings",
-   "price_usdc": 0.0088,
-   "description": null
-  },
-  {
    "url": "https://api.vextorium.com/v1/extract-structured-data",
    "price_usdc": 0.008,
    "description": null
@@ -582,11 +622,6 @@
   },
   {
    "url": "https://api.vextorium.com/v1/sec-company-ranking",
-   "price_usdc": 0.006,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/agent-readiness",
    "price_usdc": 0.006,
    "description": null
   },
@@ -642,11 +677,6 @@
   },
   {
    "url": "https://api.vextorium.com/v1/qr-generate",
-   "price_usdc": 0.005,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/broken-links",
    "price_usdc": 0.005,
    "description": null
   },
@@ -751,11 +781,6 @@
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/vehicle-recalls",
-   "price_usdc": 0.004,
-   "description": null
-  },
-  {
    "url": "https://api.vextorium.com/v1/csv-sql",
    "price_usdc": 0.004,
    "description": null
@@ -797,11 +822,6 @@
   },
   {
    "url": "https://api.vextorium.com/v1/eu-instrument-lookup",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/crypto-price",
    "price_usdc": 0.003,
    "description": null
   },
@@ -1021,11 +1041,6 @@
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/eu-electricity-prices",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
    "url": "https://api.vextorium.com/v1/savings-plan",
    "price_usdc": 0.003,
    "description": null
@@ -1047,11 +1062,6 @@
   },
   {
    "url": "https://api.vextorium.com/v1/semver-compare",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/json-inspect",
    "price_usdc": 0.003,
    "description": null
   },
@@ -1164,26 +1174,16 @@
    "url": "https://api.vextorium.com/v1/iban-validate",
    "price_usdc": 0.005,
    "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/ping",
-   "price_usdc": 0.001,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/list-compare",
-   "price_usdc": 0.003,
-   "description": null
   }
  ],
  "listed_endpoints": 234,
- "payments": 20,
- "usdc": 0.039,
+ "payments": 21,
+ "usdc": 0.04,
  "payers": 3,
  "relayed_share": 1.0,
  "classic_transfers_excluded": 1,
  "first_paid": "2026-11-09T17:23:22Z",
- "last_paid": "2026-12-14T10:30:28Z",
+ "last_paid": "2026-12-21T10:36:56Z",
  "daily": {
   "2026-11-09": 1,
   "2026-11-10": 1,
@@ -1200,13 +1200,14 @@
   "2026-12-07": 1,
   "2026-12-08": 1,
   "2026-12-11": 1,
-  "2026-12-14": 1
+  "2026-12-14": 1,
+  "2026-12-21": 1
  },
  "sample_txs": [
+  "4fb06c565a600c4636aae9ddbecb34e895459366e41513d4440a85cce2a2ccb4",
   "e274025e18f9bfc8ad069f4fbc8f9d4509e7c94a1f61c221f23154ef64e7bb06",
   "6aae7b420911545346d19d3795092d8aa33c51b6e8210e7e47bd868edfaf476b",
   "1a03f324ce438c8e7b78b4dcc3397aaefc4f38c8de8367f768765c0d27ff8ca1",
-  "698fb11386516ecbfaa8728324c736b354f2d609c149993d0ba9ddf6dab56c07",
-  "775782764535bf70813ea6c4ecb1ba5e9fc038df143f3e0911a6de5cf3fdb0e1"
+  "698fb11386516ecbfaa8728324c736b354f2d609c149993d0ba9ddf6dab56c07"
  ]
 }

@@ -36,11 +36,6 @@
    "description": null
   },
   {
-   "url": "https://api.carbon-cashmere.de/v1/btc-derivatives/fee-curve",
-   "price_usdc": 0.02,
-   "description": null
-  },
-  {
    "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/alpha-prices",
    "price_usdc": 0.02,
    "description": null
@@ -182,6 +177,11 @@
   },
   {
    "url": "https://api.carbon-cashmere.de/v1/kaspa-derivatives/dag-state",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/btc-derivatives/fee-curve",
    "price_usdc": 0.02,
    "description": null
   },
