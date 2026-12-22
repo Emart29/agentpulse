@@ -6,12 +6,37 @@
  ],
  "resources": [
   {
+   "url": "https://api.vextorium.com/v1/bic-validate",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
    "url": "https://api.vextorium.com/v1/wikidata-entity",
    "price_usdc": 0.005,
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/abi-decode",
+   "url": "https://api.vextorium.com/v1/broken-links",
+   "price_usdc": 0.005,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/coordinate-convert",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/csv-stats",
+   "price_usdc": 0.004,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/format-convert",
+   "price_usdc": 0.005,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/crypto-price",
    "price_usdc": 0.003,
    "description": null
   },
@@ -26,8 +51,28 @@
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/csv-stats",
-   "price_usdc": 0.004,
+   "url": "https://api.vextorium.com/v1/detect-language",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/jwt-verify",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/arxiv-search",
+   "price_usdc": 0.01,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/agent-readiness",
+   "price_usdc": 0.006,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/abi-decode",
+   "price_usdc": 0.003,
    "description": null
   },
   {
@@ -36,23 +81,53 @@
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/crypto-price",
+   "url": "https://api.vextorium.com/v1/crypto-address-validate",
    "price_usdc": 0.003,
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/my-ip",
-   "price_usdc": 0.001,
+   "url": "https://api.vextorium.com/v1/isin-validate",
+   "price_usdc": 0.003,
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/broken-links",
+   "url": "https://api.vextorium.com/v1/sitemap-urls",
+   "price_usdc": 0.004,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/text-similarity",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/eu-tenders",
    "price_usdc": 0.005,
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/agent-readiness",
-   "price_usdc": 0.006,
+   "url": "https://api.vextorium.com/v1/us-grants",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/security-headers",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/weather",
+   "price_usdc": 0.005,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/extract-structured-data",
+   "price_usdc": 0.008,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/hash",
+   "price_usdc": 0.0045,
    "description": null
   },
   {
@@ -107,11 +182,6 @@
   },
   {
    "url": "https://api.vextorium.com/v1/date-calculator",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/detect-language",
    "price_usdc": 0.003,
    "description": null
   },
@@ -171,11 +241,6 @@
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/format-convert",
-   "price_usdc": 0.005,
-   "description": null
-  },
-  {
    "url": "https://api.vextorium.com/v1/tropical-cyclones",
    "price_usdc": 0.002,
    "description": null
@@ -213,11 +278,6 @@
   {
    "url": "https://api.vextorium.com/v1/insider-trades",
    "price_usdc": 0.02,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/arxiv-search",
-   "price_usdc": 0.01,
    "description": null
   },
   {
@@ -273,11 +333,6 @@
   {
    "url": "https://api.vextorium.com/v1/country-rankings",
    "price_usdc": 0.004,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/bic-validate",
-   "price_usdc": 0.003,
    "description": null
   },
   {
@@ -411,11 +466,6 @@
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/coordinate-convert",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
    "url": "https://api.vextorium.com/v1/eur-fx-history",
    "price_usdc": 0.004,
    "description": null
@@ -438,6 +488,16 @@
   {
    "url": "https://api.vextorium.com/v1/us-cpi",
    "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/my-ip",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/solana-signature-verify",
+   "price_usdc": 0.003,
    "description": null
   },
   {
@@ -507,11 +567,6 @@
   },
   {
    "url": "https://api.vextorium.com/v1/us-federal-register",
-   "price_usdc": 0.02,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/security-headers",
    "price_usdc": 0.02,
    "description": null
   },
@@ -606,11 +661,6 @@
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/extract-structured-data",
-   "price_usdc": 0.008,
-   "description": null
-  },
-  {
    "url": "https://api.vextorium.com/v1/translate",
    "price_usdc": 0.008,
    "description": null
@@ -652,11 +702,6 @@
   },
   {
    "url": "https://api.vextorium.com/v1/sunrise-sunset",
-   "price_usdc": 0.005,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/weather",
    "price_usdc": 0.005,
    "description": null
   },
@@ -708,11 +753,6 @@
   {
    "url": "https://api.vextorium.com/v1/email-validate",
    "price_usdc": 0.005,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/hash",
-   "price_usdc": 0.0045,
    "description": null
   },
   {
@@ -801,11 +841,6 @@
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/sitemap-urls",
-   "price_usdc": 0.004,
-   "description": null
-  },
-  {
    "url": "https://api.vextorium.com/v1/perp-calculator",
    "price_usdc": 0.004,
    "description": null
@@ -842,11 +877,6 @@
   },
   {
    "url": "https://api.vextorium.com/v1/europe-power-prices",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/us-grants",
    "price_usdc": 0.003,
    "description": null
   },
@@ -896,11 +926,6 @@
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/jwt-verify",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
    "url": "https://api.vextorium.com/v1/email-headers",
    "price_usdc": 0.003,
    "description": null
@@ -912,11 +937,6 @@
   },
   {
    "url": "https://api.vextorium.com/v1/text-extract-numbers",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/text-similarity",
    "price_usdc": 0.003,
    "description": null
   },
@@ -1081,11 +1101,6 @@
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/crypto-address-validate",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
    "url": "https://api.vextorium.com/v1/ip-subnet",
    "price_usdc": 0.003,
    "description": null
@@ -1097,11 +1112,6 @@
   },
   {
    "url": "https://api.vextorium.com/v1/lei-validate",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/isin-validate",
    "price_usdc": 0.003,
    "description": null
   },
@@ -1156,11 +1166,6 @@
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/eu-tenders",
-   "price_usdc": 0.005,
-   "description": null
-  },
-  {
    "url": "https://api.vextorium.com/v1/color-contrast",
    "price_usdc": 0.003,
    "description": null
@@ -1176,7 +1181,7 @@
    "description": null
   }
  ],
- "listed_endpoints": 234,
+ "listed_endpoints": 235,
  "payments": 21,
  "usdc": 0.04,
  "payers": 3,

@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-21T12:58:49+00:00",
+ "generated_at": "2026-12-22T12:42:07+00:00",
  "sellers_listed": 12,
  "sellers_ever_paid": 10,
- "endpoints_listed": 2191,
- "payments": 2942,
- "usdc": 30.2408,
+ "endpoints_listed": 2192,
+ "payments": 2950,
+ "usdc": 30.2698,
  "paying_accounts": 48,
  "relayed_share": 1.0,
  "first_payment": "2026-04-10T07:03:57Z",
@@ -1006,27 +1006,32 @@
   },
   {
    "date": "2026-12-21",
-   "payments": 6,
-   "usdc": 0.015
+   "payments": 10,
+   "usdc": 0.021
+  },
+  {
+   "date": "2026-12-22",
+   "payments": 4,
+   "usdc": 0.023
   }
  ],
  "funnel": {
-  "endpoints_listed": 2191,
-  "endpoints_of_paid_sellers": 2142,
+  "endpoints_listed": 2192,
+  "endpoints_of_paid_sellers": 2143,
   "sellers_listed": 12,
   "sellers_ever_paid": 10,
   "sellers_paid_last_30d": 9
  },
  "last_30d": {
-  "payments": 371,
-  "usdc": 2.9745,
-  "payers": 26,
+  "payments": 357,
+  "usdc": 2.8591,
+  "payers": 22,
   "sellers": 9
  },
  "previous_30d": {
-  "payments": 990,
-  "usdc": 11.9986,
-  "payers": 12,
+  "payments": 981,
+  "usdc": 11.679,
+  "payers": 16,
   "sellers": 9
  },
  "agents": {
@@ -1087,8 +1092,8 @@
   },
   {
    "month": "2026-12",
-   "payments": 213,
-   "usdc": 1.8777,
+   "payments": 221,
+   "usdc": 1.9067,
    "payers": 11
   }
  ],

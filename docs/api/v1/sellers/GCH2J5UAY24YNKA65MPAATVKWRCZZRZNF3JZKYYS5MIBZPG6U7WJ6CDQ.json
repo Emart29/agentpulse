@@ -21,11 +21,6 @@
    "description": null
   },
   {
-   "url": "https://ichimoku-signal.fizzl.eu/signal/:pair",
-   "price_usdc": 0.01,
-   "description": null
-  },
-  {
    "url": "https://presign-guard.fizzl.eu/v1/injection",
    "price_usdc": 0.01,
    "description": null
@@ -33,6 +28,16 @@
   {
    "url": "https://buy.fizzl.eu/v1/buy",
    "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://ichimoku-signal.fizzl.eu/signal/:pair",
+   "price_usdc": 0.01,
+   "description": null
+  },
+  {
+   "url": "https://ichimoku-signal.fizzl.eu/setup/:pair",
+   "price_usdc": 0.1,
    "description": null
   },
   {
@@ -51,13 +56,28 @@
    "description": null
   },
   {
-   "url": "https://ichimoku-signal.fizzl.eu/setup/:pair",
+   "url": "https://ichimoku-signal.fizzl.eu/scan",
    "price_usdc": 0.1,
    "description": null
   },
   {
-   "url": "https://ichimoku-signal.fizzl.eu/scan",
-   "price_usdc": 0.1,
+   "url": "https://ichimoku-signal.fizzl.eu/watch",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
+   "url": "https://ichimoku-signal.fizzl.eu/alert",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
+   "url": "https://ichimoku-signal.fizzl.eu/setups",
+   "price_usdc": 0.5,
+   "description": null
+  },
+  {
+   "url": "https://ichimoku-signal.fizzl.eu/levels/:pair",
+   "price_usdc": 0.05,
    "description": null
   },
   {
@@ -91,38 +111,8 @@
    "description": null
   },
   {
-   "url": "https://ichimoku-signal.fizzl.eu/watch",
-   "price_usdc": 0.05,
-   "description": null
-  },
-  {
-   "url": "https://ichimoku-signal.fizzl.eu/alert",
-   "price_usdc": 0.05,
-   "description": null
-  },
-  {
-   "url": "https://ichimoku-signal.fizzl.eu/setups",
-   "price_usdc": 0.5,
-   "description": null
-  },
-  {
-   "url": "https://ichimoku-signal.fizzl.eu/levels/:pair",
-   "price_usdc": 0.05,
-   "description": null
-  },
-  {
-   "url": "https://buy.fizzl.eu/v1/find-and-buy-api",
-   "price_usdc": 0.02,
-   "description": null
-  },
-  {
    "url": "https://buy.fizzl.eu/v1/pay",
    "price_usdc": 0.012,
-   "description": null
-  },
-  {
-   "url": "https://x402-doctor.fizzl.eu/api/v1/x402-preflight",
-   "price_usdc": 0.001,
    "description": null
   },
   {
@@ -144,16 +134,26 @@
    "url": "https://x402-doctor.fizzl.eu/api/v1/seller-check",
    "price_usdc": 0.001,
    "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/x402-preflight",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://buy.fizzl.eu/v1/find-and-buy-api",
+   "price_usdc": 0.02,
+   "description": null
   }
  ],
  "listed_endpoints": 28,
- "payments": 63,
- "usdc": 1.028,
+ "payments": 64,
+ "usdc": 1.038,
  "payers": 3,
  "relayed_share": 1.0,
  "classic_transfers_excluded": 1,
  "first_paid": "2026-10-17T15:29:27Z",
- "last_paid": "2026-12-21T10:37:21Z",
+ "last_paid": "2026-12-22T10:03:37Z",
  "daily": {
   "2026-10-17": 1,
   "2026-10-19": 3,
@@ -198,13 +198,14 @@
   "2026-12-17": 1,
   "2026-12-19": 1,
   "2026-12-20": 2,
-  "2026-12-21": 1
+  "2026-12-21": 1,
+  "2026-12-22": 1
  },
  "sample_txs": [
+  "c24fb7486b59d2c556f2eae9cdb66655db2bbc01abbe2865c3a5b1b64d54abce",
   "0b92a5d8bc4b7fdd7e2c2d208ee65e5d029a7f33927097090db2dc6f1ed8b8c2",
   "6bf5ce2cd3c200f6b4b9e3aa58d9ea02ff82be05f75e69f9dd86c8fad7d33679",
   "b0308165ac3c365ef6f8e458b9ddd45dafbf6753feeed75744fc1eeb0a331f9b",
-  "a8bd6583ef70cd9cabda90e4a3f96dae88b1d42a1dbee9a69d7decc4a9f68e94",
-  "8ab277b57b5aaf9d81b8efd0153b9b026046927fa51359bac2b6173ebba42762"
+  "a8bd6583ef70cd9cabda90e4a3f96dae88b1d42a1dbee9a69d7decc4a9f68e94"
  ]
 }
