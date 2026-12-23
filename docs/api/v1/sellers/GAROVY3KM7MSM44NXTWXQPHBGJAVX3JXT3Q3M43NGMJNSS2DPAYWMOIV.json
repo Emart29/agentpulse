@@ -21,13 +21,13 @@
    "description": null
   },
   {
-   "url": "https://api.agentweather.io/v1/decide/cheapest-model",
-   "price_usdc": 0.003,
+   "url": "https://api.agentweather.io/v1/price-index",
+   "price_usdc": 0.005,
    "description": null
   },
   {
-   "url": "https://api.agentweather.io/v1/price-index",
-   "price_usdc": 0.005,
+   "url": "https://api.agentweather.io/v1/decide/cheapest-model",
+   "price_usdc": 0.003,
    "description": null
   }
  ],

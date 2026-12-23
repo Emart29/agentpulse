@@ -29,19 +29,19 @@
    "x402 Bazaar"
   ],
   "listed_endpoints": 628,
-  "payments": 751,
-  "usdc": 4.429,
+  "payments": 755,
+  "usdc": 4.437,
   "payers": 15,
   "relayed_share": 1.0,
   "classic_transfers_excluded": 1,
   "first_paid": "2026-07-04T14:52:48Z",
-  "last_paid": "2026-12-21T21:43:12Z",
+  "last_paid": "2026-12-23T12:01:56Z",
   "sample_txs": [
-   "ae7e5b7b5984b1404fda10e92cfc67945dcf850482d0ac54c8a33cfc521e58ed",
-   "c3431331f31a0c1773938fe9d28eff0dca831e0ee62d7da4cfd8474146789f98",
-   "8e1d0e7d7cb2ad0c250529c6de924c8ec2ef5bf5cecbb17fcd3f9a5101b3e1a0",
-   "712d5a252a757287b6c2915290dc0fba2c9b45ae6edfe1a2439144835ee19a36",
-   "39d8a2baef4e360ccd5482fa2c59ffb831019b21446e6fd06ccccfa66d631d18"
+   "64dba8d9fb75c1114e0eef7df9dfa96ddd8db47edc54053fe675dbe946f32dfb",
+   "c690f3660334b031e0e374ce6e3e5ad5272ca41ab2c7cd29863819dfe0c14e69",
+   "7d2492ba05b04424b6498b516f7c7bfbb8de59498483ae4c1b619af23ce9e0f1",
+   "7fd757db354b2cf8b235c055815e20dc1aee1f50ee1c92634b8ceabbc5d01a2d",
+   "ae7e5b7b5984b1404fda10e92cfc67945dcf850482d0ac54c8a33cfc521e58ed"
   ],
   "hosts": [
    "agent402.tools"
@@ -53,20 +53,20 @@
   "sources": [
    "x402 Bazaar"
   ],
-  "listed_endpoints": 1235,
-  "payments": 327,
-  "usdc": 0.861,
+  "listed_endpoints": 1231,
+  "payments": 330,
+  "usdc": 0.867,
   "payers": 4,
   "relayed_share": 1.0,
   "classic_transfers_excluded": 0,
   "first_paid": "2026-10-24T04:39:38Z",
-  "last_paid": "2026-12-22T10:04:12Z",
+  "last_paid": "2026-12-23T10:33:20Z",
   "sample_txs": [
+   "016baad68ee4916f428cd46953af590ed1f715195d9357d10d2dfcac0f7212a7",
+   "91e8d2eced0576c065e8052b7a7e93a087a6ade16d230ffc86ca83faee5257ac",
+   "6d885b1e517291e6c174b0c4353cd7c52d272c455b836bbb3606646bf5348832",
    "e53572ab9d31d5b216354119455b30a81b55f172b22e3185c7257dc0ac07e522",
-   "bd56ceac9c37fe80ce31007d4f1dcef7dfb44132f3d7ad966bb28022d19661b8",
-   "9f077cd8c52fb84a979bb4b4cd5d9be4660c58417789aa9c208d002f647af450",
-   "fa1f9af802398741dd66f1b9d3532bb470c4a497b75b15fd483e09f9a353fbdd",
-   "43e056a3d0576a29853d119af7f8e3622fe55af7511584bccf967adf30d1effc"
+   "bd56ceac9c37fe80ce31007d4f1dcef7dfb44132f3d7ad966bb28022d19661b8"
   ],
   "hosts": [
    "api.chainmarket-api.workers.dev",
