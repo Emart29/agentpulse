@@ -26,6 +26,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Test the MPP session counter
+        run: python -m unittest discover tests
       - name: Build the dataset and the public API
         run: python -m agentpulse.build
       - name: Record the snapshot on Stellar

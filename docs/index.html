@@ -65,11 +65,23 @@ code{font-family:ui-monospace,Menlo,monospace;font-size:13px}
     </table>
   </div>
 
+  <h2>MPP sessions</h2>
+  <p class="muted" style="margin:-4px 2px 12px;max-width:820px">In an MPP session an agent locks a deposit in a payment channel, pays per call off-chain, and the seller collects the total on-chain. These are counted apart from the payments above.</p>
+  <div class="kpis" id="mpp"></div>
+  <p class="muted" id="mppnote" style="margin:12px 2px;max-width:820px"></p>
+  <div class="card wrap">
+    <table class="tbl" id="channels">
+      <thead><tr><th>Agent account</th><th>Seller</th><th class="n">Sessions</th><th class="n">Paid out</th><th>Total paid</th><th>Last opened</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
   <h2>How it is measured</h2>
   <div class="card">
     <p id="method" class="muted"></p>
     <p class="muted">An x402 or MPP payment on Stellar has no tag of its own: it is a Soroban call to the USDC Stellar Asset Contract's <code>transfer</code>, usually submitted by a facilitator. AgentPulse counts only those calls, at most 1 USDC each, to addresses that sell over x402. Classic wallet payments to the same addresses are excluded.</p>
-    <p class="muted">Data: <a href="api/v1/summary.json">summary.json</a> · <a href="api/v1/sellers.json">sellers.json</a> · one file per seller at <code>api/v1/sellers/&lt;address&gt;.json</code>.</p>
+    <p class="muted">MPP sessions are found by contract code: every mainnet contract running a published build of the <a href="https://github.com/stellar-experimental/one-way-channel">one-way-channel</a> contract. The amount paid is read from the contract's own storage and must equal the transfers Horizon shows. How many calls a session covered stays off-chain, so it is not shown.</p>
+    <p class="muted">Data: <a href="api/v1/summary.json">summary.json</a> · <a href="api/v1/sellers.json">sellers.json</a> · <a href="api/v1/sessions.json">sessions.json</a> · one file per seller at <code>api/v1/sellers/&lt;address&gt;.json</code>.</p>
     <p class="muted" id="attest"></p>
   </div>
 
@@ -112,6 +124,18 @@ function story(s){
   bars('monthly',s.monthly.map(m=>[m.month.slice(2).replace('-','/'),m.payers]),'paying accounts');
   document.getElementById('funnel').textContent=`${F.sellers_listed} sellers list Stellar as a payment option for ${fmt(F.endpoints_listed)} endpoints. ${F.sellers_ever_paid} have ever been paid, ${F.sellers_paid_last_30d} in the last 30 days.`;
 }
+
+const amt=n=>n.toLocaleString('en-US',{maximumFractionDigits:7});
+function mpp(d){
+  const s=d.summary;
+  document.getElementById('mpp').innerHTML=[['Sessions opened',fmt(s.opened)],['Sessions that paid a seller',fmt(s.paid)],['Agent accounts',fmt(s.funders)],['Sellers',fmt(s.sellers)],['USDC paid through sessions',usd((s.by_asset.USDC||{paid:0}).paid)]]
+    .map(([l,v])=>`<div class="kpi"><div class="v">${v}</div><div class="l">${l}</div></div>`).join('');
+  document.getElementById('mppnote').textContent=`${s.funded_by_seller} of ${s.opened} sessions were funded by a seller's own address, so they look like trials rather than customers. ${s.still_open} sessions are still open. First opened ${s.first_opened.slice(0,10)}, latest ${s.last_opened.slice(0,10)}.`;
+  const g={};d.sessions.forEach(r=>{const k=r.funder+r.seller,x=g[k]=g[k]||{f:r.funder,s:r.seller,n:0,p:0,t:{},o:''};x.n++;if(r.paid){x.p++;const a=r.asset||short(r.token);x.t[a]=(x.t[a]||0)+r.paid}if((r.opened||'')>x.o)x.o=r.opened});
+  const link=a=>`<a class="mono" href="https://stellar.expert/explorer/public/account/${a}">${short(a)}</a>`;
+  document.querySelector('#channels tbody').innerHTML=Object.values(g).sort((a,b)=>b.n-a.n||(a.o<b.o?1:-1)).map(x=>`<tr><td>${link(x.f)}</td><td>${link(x.s)}</td><td class="n">${x.n}</td><td class="n">${x.p}</td><td>${Object.entries(x.t).map(([a,v])=>`${amt(v)} ${esc(a)}`).join('<br>')||'<span class="muted">nothing yet</span>'}</td><td>${x.o?x.o.slice(0,10):'<span class="muted">no deposit</span>'}</td></tr>`).join('');
+}
+fetch('api/v1/sessions.json').then(r=>{if(!r.ok)throw r.status;return r.json()}).then(mpp).catch(e=>{document.getElementById('mppnote').textContent='Could not load sessions: '+e});
 
 Promise.all([fetch('api/v1/summary.json').then(r=>r.json()),fetch('api/v1/sellers.json').then(r=>r.json())]).then(([s,rows])=>{
   const k=[['Agent payments',fmt(s.payments)],['USDC paid',usd(s.usdc)],['Paying accounts',fmt(s.paying_accounts)],['Sellers paid',`${s.sellers_ever_paid} of ${s.sellers_listed}`],['Endpoints listed',fmt(s.endpoints_listed)],['Relayed',Math.round(s.relayed_share*100)+'%']];

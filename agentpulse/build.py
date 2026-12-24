@@ -1,9 +1,10 @@
 """Build the AgentPulse dataset: Stellar x402 sellers from the Bazaar, joined with the payments Horizon shows they received.
 
-Run: python -m agentpulse.build   (writes data/sellers.json and data/summary.json)
+Run: python -m agentpulse.build   (writes data/ and the public API under docs/api/v1/)
 """
 import collections, datetime, json, os
 from . import USDC_DECIMALS
+from . import channels
 from .bazaar import stellar_resources
 from .horizon import usdc_receipts
 
@@ -16,6 +17,7 @@ EXTRA_SELLERS = {
 }
 # A credit counts as a likely per-call agent payment when it is at most this many USDC.
 MICRO_MAX = 1.0
+SESSIONS_FILE = "docs/api/v1/sessions.json"
 
 
 def main(out_dir="data"):
@@ -52,6 +54,7 @@ def main(out_dir="data"):
     for r in all_pay:
         daily[r["at"][:10]][0] += 1; daily[r["at"][:10]][1] += r["amount"]
     summary_story = story(rows, all_pay, now)
+    session_data = mpp_sessions(set(sellers), now)
     summary = {
         "generated_at": now,
         "sellers_listed": len(rows),
@@ -64,14 +67,30 @@ def main(out_dir="data"):
         "first_payment": min((r["at"] for r in all_pay), default=None),
         "daily": [{"date": d, "payments": v[0], "usdc": round(v[1], 4)} for d, v in sorted(daily.items())],
         **summary_story,
+        "mpp_sessions": {"as_of": session_data["generated_at"], **session_data["summary"]},
         "method": ("Sellers: x402 Bazaar resources whose payment option is stellar:pubnet, plus sellers cited in public source. "
                    f"Payments: Soroban calls to the USDC Stellar Asset Contract's transfer function that credited a seller address "
-                   f"with at most {MICRO_MAX} USDC, from Horizon. Classic USDC payments to the same addresses are counted separately and excluded."),
+                   f"with at most {MICRO_MAX} USDC, from Horizon. Classic USDC payments to the same addresses are counted separately and excluded. "
+                   "MPP sessions: payment channels running a published one-way-channel build, read from contract storage and checked "
+                   "against Horizon; they are not added to the payment totals."),
     }
     json.dump(rows, open(f"{out_dir}/sellers.json", "w"), indent=1)
     json.dump(summary, open(f"{out_dir}/summary.json", "w"), indent=1)
+    json.dump(session_data, open(SESSIONS_FILE, "w"), indent=1)
     publish(rows, summary)
     print(json.dumps(summary, indent=1))
+
+
+def mpp_sessions(sellers, now, path=SESSIONS_FILE):
+    """Today's payment channels. If a source is down, the last published ones are kept with their own date."""
+    try:
+        rows = channels.sessions(sellers)
+        return {"generated_at": now, "source": channels.SOURCE, "summary": channels.summarise(rows), "sessions": rows}
+    except Exception as e:
+        if not os.path.exists(path):
+            raise
+        print(f"MPP sessions not refreshed, keeping the last ones: {e!r}")
+        return json.load(open(path))
 
 
 def story(rows, pay, now_iso):
