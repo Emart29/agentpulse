@@ -1,9 +1,9 @@
 {
  "network": "testnet",
  "contract": "CAYYVHBRSOMMJHEQQYY5GTSIJANHTJVSLWIYJZ2BEGUEAAXSGX2YGS7Q",
- "tx": "2fbc723ceae6a9653c806afc4965e55ea11eb2280c6b54f4701f7df86c47f273",
- "day": 20261223,
- "file": "snapshots/20261223.json",
- "sha256": "bd8ea5057b2d09b27f40087370c4c8b000d24f626e488763a80a35195de37c07",
- "recorded_at": "2026-12-23T12:19:40+00:00"
+ "tx": "6a681cd35d5a4e45a803f0649926aa538fa3b531d35529941d6d2157b214b344",
+ "day": 20261224,
+ "file": "snapshots/20261224.json",
+ "sha256": "4955ed54156e6ca0f9a177c73db2ee50daa64a18f1c01721b17c649ac54e07f0",
+ "recorded_at": "2026-12-24T08:09:51+00:00"
 }

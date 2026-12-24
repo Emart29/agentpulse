@@ -311,17 +311,7 @@
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/sec-company-profile",
-   "price_usdc": 0.01,
-   "description": null
-  },
-  {
    "url": "https://api.vextorium.com/v1/apr-apy",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/jsonpath",
    "price_usdc": 0.003,
    "description": null
   },
@@ -353,11 +343,6 @@
   {
    "url": "https://api.vextorium.com/v1/us-market-hours",
    "price_usdc": 0.003,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/country-info",
-   "price_usdc": 0.005,
    "description": null
   },
   {
@@ -522,6 +507,21 @@
   },
   {
    "url": "https://api.vextorium.com/v1/wikipedia-summary",
+   "price_usdc": 0.005,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/sec-company-profile",
+   "price_usdc": 0.01,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/jsonpath",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/country-info",
    "price_usdc": 0.005,
    "description": null
   },
@@ -1174,21 +1174,16 @@
    "url": "https://api.vextorium.com/v1/airport-distance",
    "price_usdc": 0.003,
    "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/iban-validate",
-   "price_usdc": 0.005,
-   "description": null
   }
  ],
- "listed_endpoints": 235,
- "payments": 21,
- "usdc": 0.04,
- "payers": 3,
+ "listed_endpoints": 234,
+ "payments": 23,
+ "usdc": 0.042,
+ "payers": 4,
  "relayed_share": 1.0,
  "classic_transfers_excluded": 1,
  "first_paid": "2026-11-09T17:23:22Z",
- "last_paid": "2026-12-21T10:36:56Z",
+ "last_paid": "2026-12-23T14:28:22Z",
  "daily": {
   "2026-11-09": 1,
   "2026-11-10": 1,
@@ -1206,13 +1201,14 @@
   "2026-12-08": 1,
   "2026-12-11": 1,
   "2026-12-14": 1,
-  "2026-12-21": 1
+  "2026-12-21": 1,
+  "2026-12-23": 2
  },
  "sample_txs": [
+  "5d9ff5c01158bb7c45dd6e48c551baddc87d07d4fec8b10824548ff6e00f067d",
+  "b21fb964929aa00b9d213f30d32d51a33047cd09700446839d25af7e2819f2c2",
   "4fb06c565a600c4636aae9ddbecb34e895459366e41513d4440a85cce2a2ccb4",
   "e274025e18f9bfc8ad069f4fbc8f9d4509e7c94a1f61c221f23154ef64e7bb06",
-  "6aae7b420911545346d19d3795092d8aa33c51b6e8210e7e47bd868edfaf476b",
-  "1a03f324ce438c8e7b78b4dcc3397aaefc4f38c8de8367f768765c0d27ff8ca1",
-  "698fb11386516ecbfaa8728324c736b354f2d609c149993d0ba9ddf6dab56c07"
+  "6aae7b420911545346d19d3795092d8aa33c51b6e8210e7e47bd868edfaf476b"
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T08:06:02+00:00",
+ "generated_at": "2026-12-24T08:09:17+00:00",
  "sellers_listed": 12,
  "sellers_ever_paid": 10,
  "endpoints_listed": 2221,
@@ -1108,7 +1108,7 @@
   }
  ],
  "mpp_sessions": {
-  "as_of": "2026-12-24T08:06:02+00:00",
+  "as_of": "2026-12-24T08:09:17+00:00",
   "opened": 45,
   "paid": 31,
   "funders": 9,
