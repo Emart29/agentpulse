@@ -1341,6 +1341,11 @@
    "description": null
   },
   {
+   "url": "https://api.tradeenergy-api.workers.dev/api/energy/pvwatts-solar-simulator",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
    "url": "https://api.tradeenergy-api.workers.dev/api/energy/global-wind-atlas-data",
    "price_usdc": 0.002,
    "description": null
@@ -1946,6 +1951,11 @@
    "description": null
   },
   {
+   "url": "https://api.companyrecords-api.workers.dev/api/gov/ip-australia-trademarks",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
    "url": "https://api.companyrecords-api.workers.dev/api/b2b/importyeti",
    "price_usdc": 0.002,
    "description": null
@@ -2227,11 +2237,6 @@
   },
   {
    "url": "https://api.companyrecords-api.workers.dev/api/gov/finland-prh",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
-   "url": "https://api.companyrecords-api.workers.dev/api/gov/ip-australia-trademarks",
    "price_usdc": 0.002,
    "description": null
   },
@@ -4566,6 +4571,11 @@
    "description": null
   },
   {
+   "url": "https://api.sitecheck-api.workers.dev/api/congress",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
    "url": "https://api.sitecheck-api.workers.dev/api/markets/brief",
    "price_usdc": 0.01,
    "description": null
@@ -4607,11 +4617,6 @@
   },
   {
    "url": "https://api.sitecheck-api.workers.dev/api/crypto/fear-greed",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
-   "url": "https://api.sitecheck-api.workers.dev/api/congress",
    "price_usdc": 0.002,
    "description": null
   },
@@ -4953,6 +4958,16 @@
   {
    "url": "https://api.sitecheck-api.workers.dev/api/rpc/solana",
    "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://api.sitecheck-api.workers.dev/api/markets/quote",
+   "price_usdc": 0.005,
+   "description": null
+  },
+  {
+   "url": "https://api.sitecheck-api.workers.dev/api/markets/build-buy",
+   "price_usdc": 0.01,
    "description": null
   },
   {
@@ -5392,16 +5407,6 @@
   },
   {
    "url": "https://api.sitecheck-api.workers.dev/api/transcribe",
-   "price_usdc": 0.01,
-   "description": null
-  },
-  {
-   "url": "https://api.sitecheck-api.workers.dev/api/markets/quote",
-   "price_usdc": 0.005,
-   "description": null
-  },
-  {
-   "url": "https://api.sitecheck-api.workers.dev/api/markets/build-buy",
    "price_usdc": 0.01,
    "description": null
   },
@@ -6331,7 +6336,7 @@
    "description": null
   }
  ],
- "listed_endpoints": 1265,
+ "listed_endpoints": 1266,
  "payments": 350,
  "usdc": 0.905,
  "payers": 5,

@@ -29,19 +29,19 @@
    "x402 Bazaar"
   ],
   "listed_endpoints": 628,
-  "payments": 759,
-  "usdc": 4.441,
+  "payments": 760,
+  "usdc": 4.442,
   "payers": 16,
   "relayed_share": 1.0,
   "classic_transfers_excluded": 1,
   "first_paid": "2026-07-04T14:52:48Z",
-  "last_paid": "2026-12-23T19:38:31Z",
+  "last_paid": "2026-12-24T10:53:04Z",
   "sample_txs": [
+   "ee49c973304c1b95f67cee2ca99f1c2bc95f89a2be8a69c617c6afbee855d318",
    "c6fce35884f7dfa1ad45171e787fe9bc9cb87c2e50fed8e1ae2ef4e69da91028",
    "6ae6ea924c2a833d9b0ffcb558cd937ea394bc126776139891df0d844b557a1c",
    "bf6a20ecbe2324b9e3afdaeffe167027058da1c7d08a53d26c8d5f15f9a347c1",
-   "6a3fdb70f28d0cddafeb6cf36d52b9cfb662f67ab6b1580ada31d4d8fde95e22",
-   "64dba8d9fb75c1114e0eef7df9dfa96ddd8db47edc54053fe675dbe946f32dfb"
+   "6a3fdb70f28d0cddafeb6cf36d52b9cfb662f67ab6b1580ada31d4d8fde95e22"
   ],
   "hosts": [
    "agent402.tools"
@@ -53,7 +53,7 @@
   "sources": [
    "x402 Bazaar"
   ],
-  "listed_endpoints": 1265,
+  "listed_endpoints": 1266,
   "payments": 350,
   "usdc": 0.905,
   "payers": 5,
@@ -115,19 +115,19 @@
    "x402 Bazaar"
   ],
   "listed_endpoints": 234,
-  "payments": 23,
-  "usdc": 0.042,
+  "payments": 24,
+  "usdc": 0.046,
   "payers": 4,
   "relayed_share": 1.0,
   "classic_transfers_excluded": 1,
   "first_paid": "2026-11-09T17:23:22Z",
-  "last_paid": "2026-12-23T14:28:22Z",
+  "last_paid": "2026-12-24T12:02:10Z",
   "sample_txs": [
+   "8c270108e79bc7affa3dd494a43c6b17306881202a8c03150b9c2f2857d22c1c",
    "5d9ff5c01158bb7c45dd6e48c551baddc87d07d4fec8b10824548ff6e00f067d",
    "b21fb964929aa00b9d213f30d32d51a33047cd09700446839d25af7e2819f2c2",
    "4fb06c565a600c4636aae9ddbecb34e895459366e41513d4440a85cce2a2ccb4",
-   "e274025e18f9bfc8ad069f4fbc8f9d4509e7c94a1f61c221f23154ef64e7bb06",
-   "6aae7b420911545346d19d3795092d8aa33c51b6e8210e7e47bd868edfaf476b"
+   "e274025e18f9bfc8ad069f4fbc8f9d4509e7c94a1f61c221f23154ef64e7bb06"
   ],
   "hosts": [
    "api.vextorium.com"
