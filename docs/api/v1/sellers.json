@@ -28,20 +28,20 @@
   "sources": [
    "x402 Bazaar"
   ],
-  "listed_endpoints": 628,
-  "payments": 760,
-  "usdc": 4.442,
+  "listed_endpoints": 631,
+  "payments": 761,
+  "usdc": 4.443,
   "payers": 16,
   "relayed_share": 1.0,
   "classic_transfers_excluded": 1,
   "first_paid": "2026-07-04T14:52:48Z",
-  "last_paid": "2026-12-24T10:53:04Z",
+  "last_paid": "2026-12-25T07:48:03Z",
   "sample_txs": [
+   "06d1d7ec96e6c98053ec8b85eb7cd555ec3a0a257f4219580b23df65cccb8826",
    "ee49c973304c1b95f67cee2ca99f1c2bc95f89a2be8a69c617c6afbee855d318",
    "c6fce35884f7dfa1ad45171e787fe9bc9cb87c2e50fed8e1ae2ef4e69da91028",
    "6ae6ea924c2a833d9b0ffcb558cd937ea394bc126776139891df0d844b557a1c",
-   "bf6a20ecbe2324b9e3afdaeffe167027058da1c7d08a53d26c8d5f15f9a347c1",
-   "6a3fdb70f28d0cddafeb6cf36d52b9cfb662f67ab6b1580ada31d4d8fde95e22"
+   "bf6a20ecbe2324b9e3afdaeffe167027058da1c7d08a53d26c8d5f15f9a347c1"
   ],
   "hosts": [
    "agent402.tools"
@@ -54,19 +54,19 @@
    "x402 Bazaar"
   ],
   "listed_endpoints": 1266,
-  "payments": 350,
-  "usdc": 0.905,
+  "payments": 356,
+  "usdc": 0.917,
   "payers": 5,
   "relayed_share": 1.0,
   "classic_transfers_excluded": 0,
   "first_paid": "2026-10-24T04:39:38Z",
-  "last_paid": "2026-12-24T00:01:38Z",
+  "last_paid": "2026-12-25T11:48:54Z",
   "sample_txs": [
-   "0a83cb8d6af920365116517d712db71f9822dd8e92b9dae6c9955a769bc522f1",
-   "82e7063a24543122342f909b9459ae091dfd759b827817fbd9f42d3d9246c557",
-   "a012901e6be3c81b773661948fe97dee481849322e4934dbe3bf16e4dd2e6baa",
-   "820d20aec91e82147d82cd6822c504bc60cd48981719e8c3941065ef0135c8b9",
-   "2a1c4896d96dd721506ee953a1dcf64aebe92260967031d7f403d9cc443c305a"
+   "a61d1e6c1fe98cfd53ecef2a80ac9c01c81159674f4790d987215d3e98d3da1d",
+   "2a3f0cba6b335b8f23526ada26a8de665ba0ddb614f9cac9c84ae0f11febcdca",
+   "ef7935fc599269328abb4a21ebcdaa79ea819b1271fe14ec3374c381693aa9fb",
+   "615bc00b5052fbecbeadcad5ebb4a58532bce3766a04673ef5f57e2ab9fa40f2",
+   "c8b20bb9faf2993da05f88869ade7b3f0c6a473492798e992ad4f4f388d436cb"
   ],
   "hosts": [
    "api.chainmarket-api.workers.dev",
@@ -114,20 +114,20 @@
   "sources": [
    "x402 Bazaar"
   ],
-  "listed_endpoints": 234,
-  "payments": 24,
-  "usdc": 0.046,
+  "listed_endpoints": 232,
+  "payments": 25,
+  "usdc": 0.051,
   "payers": 4,
   "relayed_share": 1.0,
   "classic_transfers_excluded": 1,
   "first_paid": "2026-11-09T17:23:22Z",
-  "last_paid": "2026-12-24T12:02:10Z",
+  "last_paid": "2026-12-24T18:01:44Z",
   "sample_txs": [
+   "63b091041b2e97c6247bb1b84581d41eaaef40a93248a283c5c85b95794aace2",
    "8c270108e79bc7affa3dd494a43c6b17306881202a8c03150b9c2f2857d22c1c",
    "5d9ff5c01158bb7c45dd6e48c551baddc87d07d4fec8b10824548ff6e00f067d",
    "b21fb964929aa00b9d213f30d32d51a33047cd09700446839d25af7e2819f2c2",
-   "4fb06c565a600c4636aae9ddbecb34e895459366e41513d4440a85cce2a2ccb4",
-   "e274025e18f9bfc8ad069f4fbc8f9d4509e7c94a1f61c221f23154ef64e7bb06"
+   "4fb06c565a600c4636aae9ddbecb34e895459366e41513d4440a85cce2a2ccb4"
   ],
   "hosts": [
    "api.vextorium.com"
@@ -165,19 +165,19 @@
    "x402 Bazaar"
   ],
   "listed_endpoints": 5,
-  "payments": 10,
-  "usdc": 0.022,
+  "payments": 11,
+  "usdc": 0.023,
   "payers": 4,
   "relayed_share": 1.0,
   "classic_transfers_excluded": 1,
   "first_paid": "2026-11-28T01:20:39Z",
-  "last_paid": "2026-12-23T14:37:17Z",
+  "last_paid": "2026-12-25T10:30:49Z",
   "sample_txs": [
+   "0bdef1380f2b6c80d4a42485f844e206beb6e1afa63fea27559b4b3d93afbdc9",
    "f0e2f1825f76637c379cff2d49643f6dd3087d56c19888c88e6a890cb1ff971d",
    "2d4ae2957c4c853dcedcba1609f8da00bd706b1c872a4df5da0725b170c3f8e1",
    "7111aaf3dad8b4cd7934d345036c0fff4f88807e4a7e0e4a89d567a0773a9fb4",
-   "84ffec05fc5a7fd15726cea8bdf65c8a068fa0a32ddace5afea3532f5949db40",
-   "74bcf1cc91067f3f39ac9496fdb060357c28b46ce12deaface142702b2a42d55"
+   "84ffec05fc5a7fd15726cea8bdf65c8a068fa0a32ddace5afea3532f5949db40"
   ],
   "hosts": [
    "api.agentweather.io"
@@ -277,7 +277,7 @@
   "sources": [
    "x402 Bazaar"
   ],
-  "listed_endpoints": 45,
+  "listed_endpoints": 39,
   "payments": 0,
   "usdc": 0,
   "payers": 0,

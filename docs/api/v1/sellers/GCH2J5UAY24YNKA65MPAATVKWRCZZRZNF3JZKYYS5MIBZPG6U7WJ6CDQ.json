@@ -26,11 +26,6 @@
    "description": null
   },
   {
-   "url": "https://ichimoku-signal.fizzl.eu/setup/:pair",
-   "price_usdc": 0.1,
-   "description": null
-  },
-  {
    "url": "https://presign-guard.fizzl.eu/v1/injection",
    "price_usdc": 0.01,
    "description": null
@@ -51,8 +46,18 @@
    "description": null
   },
   {
+   "url": "https://ichimoku-signal.fizzl.eu/setup/:pair",
+   "price_usdc": 0.1,
+   "description": null
+  },
+  {
    "url": "https://ichimoku-signal.fizzl.eu/scan",
    "price_usdc": 0.1,
+   "description": null
+  },
+  {
+   "url": "https://presign-guard.fizzl.eu/v1/screen",
+   "price_usdc": 0.01,
    "description": null
   },
   {
@@ -73,11 +78,6 @@
   {
    "url": "https://ichimoku-signal.fizzl.eu/levels/:pair",
    "price_usdc": 0.05,
-   "description": null
-  },
-  {
-   "url": "https://presign-guard.fizzl.eu/v1/screen",
-   "price_usdc": 0.01,
    "description": null
   },
   {

@@ -26,6 +26,11 @@
    "description": null
   },
   {
+   "url": "https://api.sitecheck-api.workers.dev/api/hn/search",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
    "url": "https://api.fadeandco.workers.dev/api/agent-intel/crosschain-gas-priority-fee",
    "price_usdc": 0.002,
    "description": null
@@ -36,7 +41,7 @@
    "description": null
   },
   {
-   "url": "https://api.sitecheck-api.workers.dev/api/hn/search",
+   "url": "https://api.sitecheck-api.workers.dev/api/github/user",
    "price_usdc": 0.002,
    "description": null
   },
@@ -61,22 +66,7 @@
    "description": null
   },
   {
-   "url": "https://api.sitecheck-api.workers.dev/api/github/user",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
-   "url": "https://api.webintel-api.workers.dev/api/search/cnbc",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
    "url": "https://api.jobsproperty-api.workers.dev/api/jobs/teamtailor-jobs",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
-   "url": "https://api.webintel-api.workers.dev/api/search/wechat-articles",
    "price_usdc": 0.002,
    "description": null
   },
@@ -92,6 +82,11 @@
   },
   {
    "url": "https://api.webintel-api.workers.dev/api/security/shodan-host-summary",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://api.webintel-api.workers.dev/api/search/cnbc",
    "price_usdc": 0.002,
    "description": null
   },
@@ -116,6 +111,11 @@
    "description": null
   },
   {
+   "url": "https://api.webintel-api.workers.dev/api/search/wechat-articles",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
    "url": "https://api.sitecheck-api.workers.dev/api/read",
    "price_usdc": 0.002,
    "description": null
@@ -131,12 +131,12 @@
    "description": null
   },
   {
-   "url": "https://api.shopsocial-api.workers.dev/api/social/x-com-profiles",
+   "url": "https://api.tradeenergy-api.workers.dev/api/energy/eia-weekly-petroleum",
    "price_usdc": 0.002,
    "description": null
   },
   {
-   "url": "https://api.tradeenergy-api.workers.dev/api/energy/eia-weekly-petroleum",
+   "url": "https://api.shopsocial-api.workers.dev/api/social/x-com-profiles",
    "price_usdc": 0.002,
    "description": null
   },
@@ -171,11 +171,6 @@
    "description": null
   },
   {
-   "url": "https://api.jobsproperty-api.workers.dev/api/realestate/uae-dubai-property-leads",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
    "url": "https://api.shopsocial-api.workers.dev/api/ecommerce/gmx-arbitrum-prices",
    "price_usdc": 0.002,
    "description": null
@@ -187,11 +182,6 @@
   },
   {
    "url": "https://api.webintel-api.workers.dev/api/security/robots-security-txt",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
-   "url": "https://api.webintel-api.workers.dev/api/search/seo-audit-tool",
    "price_usdc": 0.002,
    "description": null
   },
@@ -291,7 +281,17 @@
    "description": null
   },
   {
+   "url": "https://api.sitecheck-api.workers.dev/api/iban",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
    "url": "https://api.sitecheck-api.workers.dev/api/macro",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://api.webintel-api.workers.dev/api/security/dkim-key-checker",
    "price_usdc": 0.002,
    "description": null
   },
@@ -326,17 +326,7 @@
    "description": null
   },
   {
-   "url": "https://api.fadeandco.workers.dev/api/agent-intel/html-dom-to-clean-markdown",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
    "url": "https://api.fadeandco.workers.dev/api/dev/mlb-statsapi",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
-   "url": "https://api.webintel-api.workers.dev/api/security/dkim-key-checker",
    "price_usdc": 0.002,
    "description": null
   },
@@ -351,12 +341,22 @@
    "description": null
   },
   {
+   "url": "https://api.fadeandco.workers.dev/api/agent-intel/html-dom-to-clean-markdown",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
    "url": "https://api.jobsproperty-api.workers.dev/api/realestate/estatesales-listings",
    "price_usdc": 0.002,
    "description": null
   },
   {
    "url": "https://api.jobsproperty-api.workers.dev/api/realestate/trade-me-property",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://api.jobsproperty-api.workers.dev/api/realestate/uae-dubai-property-leads",
    "price_usdc": 0.002,
    "description": null
   },
@@ -383,16 +383,6 @@
   {
    "url": "https://api.shopsocial-api.workers.dev/api/social/youtube",
    "price_usdc": 0.002,
-   "description": null
-  },
-  {
-   "url": "https://api.shopsocial-api.workers.dev/api/social/youtube-shorts",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
-   "url": "https://api.companyrecords-api.workers.dev/api/b2b/linkedin-company-profiles",
-   "price_usdc": 0.003,
    "description": null
   },
   {
@@ -426,12 +416,22 @@
    "description": null
   },
   {
+   "url": "https://api.sitecheck-api.workers.dev/api/dex/pools",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
    "url": "https://api.sitecheck-api.workers.dev/api/github/issues",
    "price_usdc": 0.002,
    "description": null
   },
   {
    "url": "https://api.fadeandco.workers.dev/api/dev/screenshot-url",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://api.webintel-api.workers.dev/api/search/seo-audit-tool",
    "price_usdc": 0.002,
    "description": null
   },
@@ -461,7 +461,7 @@
    "description": null
   },
   {
-   "url": "https://api.sitecheck-api.workers.dev/api/dex/pools",
+   "url": "https://api.sitecheck-api.workers.dev/api/markets",
    "price_usdc": 0.002,
    "description": null
   },
@@ -472,6 +472,11 @@
   },
   {
    "url": "https://api.jobsproperty-api.workers.dev/api/jobs/builtin-tech-jobs",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://api.chainmarket-api.workers.dev/api/crypto/dex-pool-liquidity",
    "price_usdc": 0.002,
    "description": null
   },
@@ -498,6 +503,11 @@
   {
    "url": "https://api.healthtravel-api.workers.dev/api/travel/crtsh-certificate-transparency",
    "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://api.companyrecords-api.workers.dev/api/b2b/linkedin-company-profiles",
+   "price_usdc": 0.003,
    "description": null
   },
   {
@@ -556,6 +566,11 @@
    "description": null
   },
   {
+   "url": "https://api.sitecheck-api.workers.dev/api/wiki/pageviews",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
    "url": "https://api.webintel-api.workers.dev/api/security/ssh-banner-audit",
    "price_usdc": 0.002,
    "description": null
@@ -572,11 +587,6 @@
   },
   {
    "url": "https://api.webintel-api.workers.dev/api/search/article-extractor",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
-   "url": "https://api.chainmarket-api.workers.dev/api/crypto/dex-pool-liquidity",
    "price_usdc": 0.002,
    "description": null
   },
@@ -602,11 +612,6 @@
   },
   {
    "url": "https://api.fadeandco.workers.dev/api/agent-intel/gleif-corporate-lei-registry",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
-   "url": "https://api.fadeandco.workers.dev/api/agent-intel/ip-fraud-reputation-score",
    "price_usdc": 0.002,
    "description": null
   },
@@ -656,6 +661,11 @@
    "description": null
   },
   {
+   "url": "https://api.sitecheck-api.workers.dev/api/llm/chat/completions",
+   "price_usdc": 0.005,
+   "description": null
+  },
+  {
    "url": "https://api.sitecheck-api.workers.dev/api/clinical-trials",
    "price_usdc": 0.002,
    "description": null
@@ -663,11 +673,6 @@
   {
    "url": "https://api.sitecheck-api.workers.dev/api/tech",
    "price_usdc": 0.003,
-   "description": null
-  },
-  {
-   "url": "https://api.sitecheck-api.workers.dev/api/wiki/pageviews",
-   "price_usdc": 0.002,
    "description": null
   },
   {
@@ -681,12 +686,12 @@
    "description": null
   },
   {
-   "url": "https://api.sitecheck-api.workers.dev/api/markets",
+   "url": "https://api.sitecheck-api.workers.dev/api/dns",
    "price_usdc": 0.002,
    "description": null
   },
   {
-   "url": "https://api.sitecheck-api.workers.dev/api/dns",
+   "url": "https://api.chainmarket-api.workers.dev/api/crypto/subtensor-block-metrics",
    "price_usdc": 0.002,
    "description": null
   },
@@ -733,6 +738,51 @@
   {
    "url": "https://api.sitecheck-api.workers.dev/api/markdown",
    "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://api.chainmarket-api.workers.dev/api/crypto/kaspa-block",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://api.chainmarket-api.workers.dev/api/crypto/kaspa-mempool",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://api.chainmarket-api.workers.dev/api/crypto/kaspa-supply",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
+   "url": "https://api.chainmarket-api.workers.dev/api/crypto/kaspa-dag-state",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://api.chainmarket-api.workers.dev/api/crypto/kaspa-mining-economics",
+   "price_usdc": 0.005,
+   "description": null
+  },
+  {
+   "url": "https://api.chainmarket-api.workers.dev/api/crypto/kaspa-metrics-history",
+   "price_usdc": 0.005,
+   "description": null
+  },
+  {
+   "url": "https://api.chainmarket-api.workers.dev/api/crypto/kaspa-hashrate",
+   "price_usdc": 0.005,
+   "description": null
+  },
+  {
+   "url": "https://api.chainmarket-api.workers.dev/api/crypto/kaspa-fee-estimate",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
+   "url": "https://api.chainmarket-api.workers.dev/api/crypto/kaspa-fee-regime",
+   "price_usdc": 0.005,
    "description": null
   },
   {
@@ -911,11 +961,6 @@
    "description": null
   },
   {
-   "url": "https://api.sitecheck-api.workers.dev/api/iban",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
    "url": "https://api.sitecheck-api.workers.dev/api/sec/search",
    "price_usdc": 0.002,
    "description": null
@@ -991,6 +1036,16 @@
    "description": null
   },
   {
+   "url": "https://api.webintel-api.workers.dev/api/search/google-search",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://api.shopsocial-api.workers.dev/api/ecommerce/made-in-china",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
    "url": "https://api.shopsocial-api.workers.dev/api/social/x-com",
    "price_usdc": 0.002,
    "description": null
@@ -1041,7 +1096,7 @@
    "description": null
   },
   {
-   "url": "https://api.shopsocial-api.workers.dev/api/ecommerce/made-in-china",
+   "url": "https://api.companyrecords-api.workers.dev/api/gov/ip-australia-trademarks",
    "price_usdc": 0.002,
    "description": null
   },
@@ -1332,11 +1387,6 @@
   },
   {
    "url": "https://api.tradeenergy-api.workers.dev/api/energy/nickel-class1-cash-settle",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
-   "url": "https://api.tradeenergy-api.workers.dev/api/energy/pvwatts-solar-simulator",
    "price_usdc": 0.002,
    "description": null
   },
@@ -1951,7 +2001,7 @@
    "description": null
   },
   {
-   "url": "https://api.companyrecords-api.workers.dev/api/gov/ip-australia-trademarks",
+   "url": "https://api.companyrecords-api.workers.dev/api/b2b/google-maps",
    "price_usdc": 0.002,
    "description": null
   },
@@ -2566,11 +2616,6 @@
    "description": null
   },
   {
-   "url": "https://api.companyrecords-api.workers.dev/api/b2b/google-maps",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
    "url": "https://api.shopsocial-api.workers.dev/api/ecommerce/whatnot",
    "price_usdc": 0.002,
    "description": null
@@ -2602,6 +2647,11 @@
   },
   {
    "url": "https://api.shopsocial-api.workers.dev/api/social/youtube-channel-email",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://api.shopsocial-api.workers.dev/api/social/youtube-shorts",
    "price_usdc": 0.002,
    "description": null
   },
@@ -4001,11 +4051,6 @@
    "description": null
   },
   {
-   "url": "https://api.webintel-api.workers.dev/api/search/google-search",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
    "url": "https://api.chainmarket-api.workers.dev/api/crypto/debank-wallet-portfolio",
    "price_usdc": 0.004,
    "description": null
@@ -4017,6 +4062,11 @@
   },
   {
    "url": "https://api.fadeandco.workers.dev/api/dev/action-network",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://api.fadeandco.workers.dev/api/agent-intel/ip-fraud-reputation-score",
    "price_usdc": 0.002,
    "description": null
   },
@@ -4486,13 +4536,28 @@
    "description": null
   },
   {
-   "url": "https://api.sitecheck-api.workers.dev/api/llm/chat/completions",
+   "url": "https://api.sitecheck-api.workers.dev/api/congress",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://api.sitecheck-api.workers.dev/api/markets/quote",
    "price_usdc": 0.005,
+   "description": null
+  },
+  {
+   "url": "https://api.sitecheck-api.workers.dev/api/markets/brief",
+   "price_usdc": 0.01,
    "description": null
   },
   {
    "url": "https://api.sitecheck-api.workers.dev/api/uk-insolvency",
    "price_usdc": 0.003,
+   "description": null
+  },
+  {
+   "url": "https://api.chainmarket-api.workers.dev/api/finance/stockanalysis-etf",
+   "price_usdc": 0.002,
    "description": null
   },
   {
@@ -4571,12 +4636,7 @@
    "description": null
   },
   {
-   "url": "https://api.sitecheck-api.workers.dev/api/congress",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
-   "url": "https://api.sitecheck-api.workers.dev/api/markets/brief",
+   "url": "https://api.sitecheck-api.workers.dev/api/markets/build-buy",
    "price_usdc": 0.01,
    "description": null
   },
@@ -4958,16 +5018,6 @@
   {
    "url": "https://api.sitecheck-api.workers.dev/api/rpc/solana",
    "price_usdc": 0.002,
-   "description": null
-  },
-  {
-   "url": "https://api.sitecheck-api.workers.dev/api/markets/quote",
-   "price_usdc": 0.005,
-   "description": null
-  },
-  {
-   "url": "https://api.sitecheck-api.workers.dev/api/markets/build-buy",
-   "price_usdc": 0.01,
    "description": null
   },
   {
@@ -5451,6 +5501,11 @@
    "description": null
   },
   {
+   "url": "https://api.shopsocial-api.workers.dev/api/social/reddit-posts",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
    "url": "https://api.shopsocial-api.workers.dev/api/social/threads-search",
    "price_usdc": 0.002,
    "description": null
@@ -5467,11 +5522,6 @@
   },
   {
    "url": "https://api.jobsproperty-api.workers.dev/api/jobs/linkedin-jobs",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
-   "url": "https://api.shopsocial-api.workers.dev/api/social/reddit-posts",
    "price_usdc": 0.002,
    "description": null
   },
@@ -5496,6 +5546,11 @@
    "description": null
   },
   {
+   "url": "https://api.chainmarket-api.workers.dev/api/crypto/binance-orderbook-depth",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
    "url": "https://api.jobsproperty-api.workers.dev/api/jobs/jobrapido",
    "price_usdc": 0.01,
    "description": null
@@ -5513,11 +5568,6 @@
   {
    "url": "https://api.companyrecords-api.workers.dev/api/b2b/similarweb",
    "price_usdc": 0.05,
-   "description": null
-  },
-  {
-   "url": "https://api.chainmarket-api.workers.dev/api/crypto/binance-orderbook-depth",
-   "price_usdc": 0.003,
    "description": null
   },
   {
@@ -6166,11 +6216,6 @@
    "description": null
   },
   {
-   "url": "https://api.chainmarket-api.workers.dev/api/crypto/subtensor-block-metrics",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
    "url": "https://api.chainmarket-api.workers.dev/api/crypto/subtensor-evm-activity",
    "price_usdc": 0.005,
    "description": null
@@ -6281,52 +6326,7 @@
    "description": null
   },
   {
-   "url": "https://api.chainmarket-api.workers.dev/api/crypto/kaspa-block",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
-   "url": "https://api.chainmarket-api.workers.dev/api/crypto/kaspa-mempool",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
-   "url": "https://api.chainmarket-api.workers.dev/api/crypto/kaspa-supply",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
-   "url": "https://api.chainmarket-api.workers.dev/api/crypto/kaspa-dag-state",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
-   "url": "https://api.chainmarket-api.workers.dev/api/crypto/kaspa-mining-economics",
-   "price_usdc": 0.005,
-   "description": null
-  },
-  {
-   "url": "https://api.chainmarket-api.workers.dev/api/crypto/kaspa-metrics-history",
-   "price_usdc": 0.005,
-   "description": null
-  },
-  {
-   "url": "https://api.chainmarket-api.workers.dev/api/crypto/kaspa-fee-estimate",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
-   "url": "https://api.chainmarket-api.workers.dev/api/crypto/kaspa-hashrate",
-   "price_usdc": 0.005,
-   "description": null
-  },
-  {
    "url": "https://api.chainmarket-api.workers.dev/api/crypto/kaspa-throughput",
-   "price_usdc": 0.005,
-   "description": null
-  },
-  {
-   "url": "https://api.chainmarket-api.workers.dev/api/crypto/kaspa-fee-regime",
    "price_usdc": 0.005,
    "description": null
   },
@@ -6337,13 +6337,13 @@
   }
  ],
  "listed_endpoints": 1266,
- "payments": 350,
- "usdc": 0.905,
+ "payments": 356,
+ "usdc": 0.917,
  "payers": 5,
  "relayed_share": 1.0,
  "classic_transfers_excluded": 0,
  "first_paid": "2026-10-24T04:39:38Z",
- "last_paid": "2026-12-24T00:01:38Z",
+ "last_paid": "2026-12-25T11:48:54Z",
  "daily": {
   "2026-10-24": 11,
   "2026-10-26": 8,
@@ -6402,13 +6402,14 @@
   "2026-12-21": 4,
   "2026-12-22": 2,
   "2026-12-23": 22,
-  "2026-12-24": 1
+  "2026-12-24": 1,
+  "2026-12-25": 6
  },
  "sample_txs": [
-  "0a83cb8d6af920365116517d712db71f9822dd8e92b9dae6c9955a769bc522f1",
-  "82e7063a24543122342f909b9459ae091dfd759b827817fbd9f42d3d9246c557",
-  "a012901e6be3c81b773661948fe97dee481849322e4934dbe3bf16e4dd2e6baa",
-  "820d20aec91e82147d82cd6822c504bc60cd48981719e8c3941065ef0135c8b9",
-  "2a1c4896d96dd721506ee953a1dcf64aebe92260967031d7f403d9cc443c305a"
+  "a61d1e6c1fe98cfd53ecef2a80ac9c01c81159674f4790d987215d3e98d3da1d",
+  "2a3f0cba6b335b8f23526ada26a8de665ba0ddb614f9cac9c84ae0f11febcdca",
+  "ef7935fc599269328abb4a21ebcdaa79ea819b1271fe14ec3374c381693aa9fb",
+  "615bc00b5052fbecbeadcad5ebb4a58532bce3766a04673ef5f57e2ab9fa40f2",
+  "c8b20bb9faf2993da05f88869ade7b3f0c6a473492798e992ad4f4f388d436cb"
  ]
 }
