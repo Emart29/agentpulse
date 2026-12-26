@@ -36,11 +36,6 @@
    "description": null
   },
   {
-   "url": "https://api.carbon-cashmere.de/v1/btc-derivatives/diversity",
-   "price_usdc": 0.02,
-   "description": null
-  },
-  {
    "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/alpha-prices",
    "price_usdc": 0.02,
    "description": null
@@ -48,6 +43,36 @@
   {
    "url": "https://api.carbon-cashmere.de/v1/subtensor-derivatives/events/:block_number",
    "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/subtensor-derivatives/weights-activity",
+   "price_usdc": 0.1,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/btc-derivatives/reorg-stream",
+   "price_usdc": 0.1,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/subnet/:netuid/coordination",
+   "price_usdc": 0.1,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/subnet/:netuid/stake-flows",
+   "price_usdc": 0.1,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/top-validators-cross-subnet",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/subnets-all",
+   "price_usdc": 0.05,
    "description": null
   },
   {
@@ -151,6 +176,11 @@
    "description": null
   },
   {
+   "url": "https://api.carbon-cashmere.de/v1/btc-derivatives/diversity",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
    "url": "https://api.carbon-cashmere.de/v1/btc-derivatives/fee-curve",
    "price_usdc": 0.02,
    "description": null
@@ -201,7 +231,7 @@
    "description": null
   }
  ],
- "listed_endpoints": 39,
+ "listed_endpoints": 45,
  "payments": 0,
  "usdc": 0,
  "payers": 0,

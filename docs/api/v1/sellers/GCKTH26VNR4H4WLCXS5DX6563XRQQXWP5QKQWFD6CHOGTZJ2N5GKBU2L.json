@@ -16,13 +16,13 @@
    "description": null
   },
   {
-   "url": "https://api.lumitrades.io/v1/check/batch",
-   "price_usdc": 0.008,
+   "url": "https://api.lumitrades.io/v1/trust/vendors/printmoneylab/report",
+   "price_usdc": 0.02,
    "description": null
   },
   {
-   "url": "https://api.lumitrades.io/v1/trust/vendors/printmoneylab/report",
-   "price_usdc": 0.02,
+   "url": "https://api.lumitrades.io/v1/check/batch",
+   "price_usdc": 0.008,
    "description": null
   },
   {

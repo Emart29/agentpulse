@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-25T12:12:38+00:00",
+ "generated_at": "2026-12-26T11:41:43+00:00",
  "sellers_listed": 12,
  "sellers_ever_paid": 10,
- "endpoints_listed": 2217,
- "payments": 3001,
- "usdc": 30.4008,
+ "endpoints_listed": 2215,
+ "payments": 3008,
+ "usdc": 30.4128,
  "paying_accounts": 48,
  "relayed_share": 1.0,
  "first_payment": "2026-04-10T07:03:57Z",
@@ -1026,26 +1026,31 @@
   },
   {
    "date": "2026-12-25",
-   "payments": 8,
-   "usdc": 0.014
+   "payments": 10,
+   "usdc": 0.018
+  },
+  {
+   "date": "2026-12-26",
+   "payments": 5,
+   "usdc": 0.008
   }
  ],
  "funnel": {
-  "endpoints_listed": 2217,
-  "endpoints_of_paid_sellers": 2174,
+  "endpoints_listed": 2215,
+  "endpoints_of_paid_sellers": 2166,
   "sellers_listed": 12,
   "sellers_ever_paid": 10,
   "sellers_paid_last_30d": 9
  },
  "last_30d": {
-  "payments": 358,
-  "usdc": 2.7521,
+  "payments": 359,
+  "usdc": 2.7551,
   "payers": 19,
   "sellers": 9
  },
  "previous_30d": {
-  "payments": 884,
-  "usdc": 10.4306,
+  "payments": 863,
+  "usdc": 9.8822,
   "payers": 18,
   "sellers": 8
  },
@@ -1107,28 +1112,32 @@
   },
   {
    "month": "2026-12",
-   "payments": 272,
-   "usdc": 2.0377,
+   "payments": 279,
+   "usdc": 2.0497,
    "payers": 12
   }
  ],
  "mpp_sessions": {
-  "as_of": "2026-12-25T12:12:38+00:00",
-  "opened": 45,
-  "paid": 31,
+  "as_of": "2026-12-26T11:41:43+00:00",
+  "opened": 58,
+  "paid": 37,
   "funders": 9,
   "sellers": 5,
   "funded_by_seller": 12,
-  "paid_by_others": 25,
-  "still_open": 9,
+  "paid_by_others": 31,
+  "still_open": 11,
   "by_asset": {
    "XLM": {
-    "sessions": 16,
-    "paid": 0.454
+    "sessions": 17,
+    "paid": 0.4543712
    },
    "USDC": {
-    "sessions": 12,
-    "paid": 0.3434546
+    "sessions": 16,
+    "paid": 0.3651679
+   },
+   "USDE": {
+    "sessions": 1,
+    "paid": 0.00721
    },
    "USDT0": {
     "sessions": 1,
@@ -1144,7 +1153,7 @@
    }
   },
   "first_opened": "2026-04-09T02:36:07Z",
-  "last_opened": "2026-12-23T18:51:00Z",
+  "last_opened": "2026-12-25T21:25:01Z",
   "payout_mismatches": 0
  },
  "method": "Sellers: x402 Bazaar resources whose payment option is stellar:pubnet, plus sellers cited in public source. Payments: Soroban calls to the USDC Stellar Asset Contract's transfer function that credited a seller address with at most 1.0 USDC, from Horizon. Classic USDC payments to the same addresses are counted separately and excluded. MPP sessions: payment channels running a published one-way-channel build, read from contract storage and checked against Horizon; they are not added to the payment totals."

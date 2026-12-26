@@ -11,13 +11,13 @@
    "description": null
   },
   {
-   "url": "https://app.heinrichstech.com/v1/cdp/whois",
-   "price_usdc": 0.01,
+   "url": "https://app.heinrichstech.com/v1/cdp/pii-redact",
+   "price_usdc": 0.008,
    "description": null
   },
   {
-   "url": "https://app.heinrichstech.com/v1/cdp/pii-redact",
-   "price_usdc": 0.008,
+   "url": "https://app.heinrichstech.com/v1/cdp/whois",
+   "price_usdc": 0.01,
    "description": null
   },
   {
