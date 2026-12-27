@@ -46,16 +46,6 @@
    "description": null
   },
   {
-   "url": "https://ichimoku-signal.fizzl.eu/setup/:pair",
-   "price_usdc": 0.1,
-   "description": null
-  },
-  {
-   "url": "https://ichimoku-signal.fizzl.eu/scan",
-   "price_usdc": 0.1,
-   "description": null
-  },
-  {
    "url": "https://presign-guard.fizzl.eu/v1/screen",
    "price_usdc": 0.01,
    "description": null
@@ -141,19 +131,29 @@
    "description": null
   },
   {
+   "url": "https://ichimoku-signal.fizzl.eu/setup/:pair",
+   "price_usdc": 0.1,
+   "description": null
+  },
+  {
+   "url": "https://ichimoku-signal.fizzl.eu/scan",
+   "price_usdc": 0.1,
+   "description": null
+  },
+  {
    "url": "https://buy.fizzl.eu/v1/pay",
    "price_usdc": 0.012,
    "description": null
   }
  ],
  "listed_endpoints": 28,
- "payments": 69,
- "usdc": 1.072,
+ "payments": 75,
+ "usdc": 1.116,
  "payers": 4,
  "relayed_share": 1.0,
  "classic_transfers_excluded": 1,
  "first_paid": "2026-10-17T15:29:27Z",
- "last_paid": "2026-12-26T10:29:53Z",
+ "last_paid": "2026-12-27T10:31:14Z",
  "daily": {
   "2026-10-17": 1,
   "2026-10-19": 3,
@@ -201,13 +201,14 @@
   "2026-12-21": 1,
   "2026-12-22": 1,
   "2026-12-23": 4,
-  "2026-12-26": 1
+  "2026-12-26": 5,
+  "2026-12-27": 2
  },
  "sample_txs": [
-  "922d114f72968240744dbf43092e9a59927258d54ea09f103921a5cc284e6c86",
-  "56e26a3394484768a71815084fe2f0318109ac1dd08bbb6a2fa1a8c4412e2a1f",
-  "813a591d76cbdce244a9b745deab386cc639e11e1d5526e9b68921547f997b69",
-  "26911f2d5b220e6d2e77fc18b88917df4481dfc63b1c178738fd2f1e15519261",
-  "986ca07a6352a5cee8c5421e4942dfa93ad68a51f0fb5532b60a81e5054c7dd5"
+  "c69873ddfb85eb2e481ee3020841e6518656337b628246a36d432b33a8bcc1f7",
+  "e4d9844750b503c3fd2f94cd9dc8349e7869bd690197e63f0a098fba22d31e83",
+  "dc6deaf87fbfb91c619baa6a9bbc2267f85c7ab1cff319de2fba0afe4a7e8290",
+  "005f6c5a9de53bb40935a29a0fe549d194782bb772fd262bbcba6f420ce086f8",
+  "b7a01db6b56dac2a0d132dc8444baecbf52cd26b60986fe2f70fde3bc038f91b"
  ]
 }

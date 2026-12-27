@@ -1,0 +1,293 @@
+[
+ {
+  "pay_to": "GDK3AVW3YE6UL3J4WLNKBMP65KSY32YPUKIOC6PXW65XJ3LEG3YIDXXB",
+  "name": "MPP Router",
+  "sources": [
+   "https://github.com/mpprouter/rozo-mpprouter/blob/main/docs/spec/stellar-x402.md"
+  ],
+  "listed_endpoints": 0,
+  "payments": 1746,
+  "usdc": 23.325846,
+  "payers": 26,
+  "relayed_share": 1.0,
+  "classic_transfers_excluded": 2,
+  "first_paid": "2026-04-10T07:03:57Z",
+  "last_paid": "2026-12-14T01:00:54Z",
+  "sample_txs": [
+   "ac8efbd4d541c4d424c0298ec070264751d24f96f9b7181a5218b6c2984490bb",
+   "6b93b193fb2a175a7a7141e33e561b38927ffe1843171f0f79071b23172455f3",
+   "cacdebc1be7002095f88b96975d997c39d12ba0b1bc5dd7816770d404abec956",
+   "755ab01c013dcedcba09e9ffce2419c5b3def9f8f6949b587ce763447e061c18",
+   "c38282080b014710353c3a5b2b15915061bfdaa1ea3f998671554af2ae89763b"
+  ],
+  "hosts": []
+ },
+ {
+  "pay_to": "GDNJXCKW7ZM7GEEVP674TWPU26YJNBQ2FI4ZIPRKTPTNUEJMDHFJWWRL",
+  "name": null,
+  "sources": [
+   "x402 Bazaar"
+  ],
+  "listed_endpoints": 617,
+  "payments": 769,
+  "usdc": 4.451,
+  "payers": 16,
+  "relayed_share": 1.0,
+  "classic_transfers_excluded": 1,
+  "first_paid": "2026-07-04T14:52:48Z",
+  "last_paid": "2026-12-27T08:34:08Z",
+  "sample_txs": [
+   "0c11c11926d9daf7f8913571cd679dce54263a54e3e43868025b6882b3189ea5",
+   "305d772d0fe268221596123f1ce9774d6afe6e8ea00063bb9c3c4b2b1c015b5e",
+   "25aa05c34d35b9b9dbfcac05cbfd3709f000aa0fdb590f5f93829130871a3cb0",
+   "b0a2587b44d76f7430e830397e6ea89e3294b6ad0a0d2edcb51acf0230524641",
+   "f450e6467f14d7c28cac25cca59f8dd161d9c65706cb86b92c940ba8de43cd28"
+  ],
+  "hosts": [
+   "agent402.tools"
+  ]
+ },
+ {
+  "pay_to": "GBIX2M7HNL2G2VYU5KZ446OSN55ZWHS3WBEUP4JTLS6R34VXIGTDOAFI",
+  "name": null,
+  "sources": [
+   "x402 Bazaar"
+  ],
+  "listed_endpoints": 1266,
+  "payments": 368,
+  "usdc": 0.94,
+  "payers": 5,
+  "relayed_share": 1.0,
+  "classic_transfers_excluded": 0,
+  "first_paid": "2026-10-24T04:39:38Z",
+  "last_paid": "2026-12-27T10:30:54Z",
+  "sample_txs": [
+   "b25ff64e17e4dd087c24a0f4486ed3390686765995d4ff43574e5c172a240688",
+   "d5336ce5d83cb291320e5eb281ad903babdce53394176dfb45d209f34fe45938",
+   "c5f045d3f7bcfeb66f7835e20ee666baf410f432bfdfce7000d924bd9198df62",
+   "cfe70706067d97031d1639f78c5c55547d9d666f2c1768aba939c1cb8d952499",
+   "a217e2822d0c73cceab12a7352055a3d5c6728277358e651ceacb7b85eb31470"
+  ],
+  "hosts": [
+   "api.chainmarket-api.workers.dev",
+   "api.companyrecords-api.workers.dev",
+   "api.fadeandco.workers.dev",
+   "api.healthtravel-api.workers.dev",
+   "api.jobsproperty-api.workers.dev",
+   "api.shopsocial-api.workers.dev",
+   "api.sitecheck-api.workers.dev",
+   "api.tradeenergy-api.workers.dev",
+   "api.webintel-api.workers.dev"
+  ]
+ },
+ {
+  "pay_to": "GCH2J5UAY24YNKA65MPAATVKWRCZZRZNF3JZKYYS5MIBZPG6U7WJ6CDQ",
+  "name": null,
+  "sources": [
+   "x402 Bazaar"
+  ],
+  "listed_endpoints": 28,
+  "payments": 75,
+  "usdc": 1.116,
+  "payers": 4,
+  "relayed_share": 1.0,
+  "classic_transfers_excluded": 1,
+  "first_paid": "2026-10-17T15:29:27Z",
+  "last_paid": "2026-12-27T10:31:14Z",
+  "sample_txs": [
+   "c69873ddfb85eb2e481ee3020841e6518656337b628246a36d432b33a8bcc1f7",
+   "e4d9844750b503c3fd2f94cd9dc8349e7869bd690197e63f0a098fba22d31e83",
+   "dc6deaf87fbfb91c619baa6a9bbc2267f85c7ab1cff319de2fba0afe4a7e8290",
+   "005f6c5a9de53bb40935a29a0fe549d194782bb772fd262bbcba6f420ce086f8",
+   "b7a01db6b56dac2a0d132dc8444baecbf52cd26b60986fe2f70fde3bc038f91b"
+  ],
+  "hosts": [
+   "buy.fizzl.eu",
+   "ichimoku-signal.fizzl.eu",
+   "presign-guard.fizzl.eu",
+   "x402-doctor.fizzl.eu"
+  ]
+ },
+ {
+  "pay_to": "GD6AWK4HTMG3FHNTXRFI2GZC2AQQCNQRFBMS5RXWYIJTEX2RR7GOYSAH",
+  "name": null,
+  "sources": [
+   "x402 Bazaar"
+  ],
+  "listed_endpoints": 232,
+  "payments": 28,
+  "usdc": 0.057,
+  "payers": 4,
+  "relayed_share": 1.0,
+  "classic_transfers_excluded": 1,
+  "first_paid": "2026-11-09T17:23:22Z",
+  "last_paid": "2026-12-26T11:56:50Z",
+  "sample_txs": [
+   "9449d8836f0a80d7eaff3a0f46396f96682dda8c76f85d84392f8f839b3dafa7",
+   "29f20dc9ad50b263f245ece1b71a92902d13a54d81d29b2ca6496047940dd7e3",
+   "031e95f6f826c8bd91e012a8d59ea72ebbdd8209355a3cf60ea1980acf249a98",
+   "63b091041b2e97c6247bb1b84581d41eaaef40a93248a283c5c85b95794aace2",
+   "8c270108e79bc7affa3dd494a43c6b17306881202a8c03150b9c2f2857d22c1c"
+  ],
+  "hosts": [
+   "api.vextorium.com"
+  ]
+ },
+ {
+  "pay_to": "GB7THTEVT2T7CZQ5TFUOIQSI32XCJ7BHWS35OBTAI2V4FNL7BXZZ2GM2",
+  "name": null,
+  "sources": [
+   "x402 Bazaar"
+  ],
+  "listed_endpoints": 4,
+  "payments": 22,
+  "usdc": 0.22,
+  "payers": 3,
+  "relayed_share": 1.0,
+  "classic_transfers_excluded": 72,
+  "first_paid": "2026-10-26T10:32:48Z",
+  "last_paid": "2026-12-26T12:01:35Z",
+  "sample_txs": [
+   "7ef8b1e41742cf6d6b79f8ffb4b4f54931ba5083a954a886b14286070d2a31f9",
+   "b452e5d696751f4975c69cbf496f692bedf10d3ae2e78b9d8949f4b8f7883bf3",
+   "5dfb951b82d925e54120c3bbb540725c5f70c7a7ff68285fc11b3ab7b622e622",
+   "1e306be9b9f6c6942d810cf01b66d02b159ffca044ef4ebabf5ee57552ac309d",
+   "f438ed2876de58461acab322fd6ac9ac31e81b2f2b15a147160541d088c04d28"
+  ],
+  "hosts": [
+   "agentpay.tools"
+  ]
+ },
+ {
+  "pay_to": "GAROVY3KM7MSM44NXTWXQPHBGJAVX3JXT3Q3M43NGMJNSS2DPAYWMOIV",
+  "name": null,
+  "sources": [
+   "x402 Bazaar"
+  ],
+  "listed_endpoints": 5,
+  "payments": 12,
+  "usdc": 0.024,
+  "payers": 4,
+  "relayed_share": 1.0,
+  "classic_transfers_excluded": 1,
+  "first_paid": "2026-11-28T01:20:39Z",
+  "last_paid": "2026-12-26T12:00:20Z",
+  "sample_txs": [
+   "a55e7ee7ef9b217975a03ac8b7b3bffaeb84c22b49b0d83991985bf3458fbfaa",
+   "0bdef1380f2b6c80d4a42485f844e206beb6e1afa63fea27559b4b3d93afbdc9",
+   "f0e2f1825f76637c379cff2d49643f6dd3087d56c19888c88e6a890cb1ff971d",
+   "2d4ae2957c4c853dcedcba1609f8da00bd706b1c872a4df5da0725b170c3f8e1",
+   "7111aaf3dad8b4cd7934d345036c0fff4f88807e4a7e0e4a89d567a0773a9fb4"
+  ],
+  "hosts": [
+   "api.agentweather.io"
+  ]
+ },
+ {
+  "pay_to": "GB3XVWOCLA6XERF4AXOW5UV6Z534CGP2KFUPNYSXCNNVA57PWAMWYJP7",
+  "name": null,
+  "sources": [
+   "x402 Bazaar"
+  ],
+  "listed_endpoints": 1,
+  "payments": 7,
+  "usdc": 0.31,
+  "payers": 3,
+  "relayed_share": 1.0,
+  "classic_transfers_excluded": 1,
+  "first_paid": "2026-09-30T08:21:57Z",
+  "last_paid": "2026-12-08T00:01:09Z",
+  "sample_txs": [
+   "043e452ee3aa033962665f6d43770f0c70a7b4cdd44d6dfb698685b382ef335e",
+   "03769527206a1fcb011ab56c0c394d25192f962641bbf2ce05ac5c10b778de42",
+   "b49aaad93eee68dca204f11320781f14bb297a3f7a05dd863c3f5e1840a1c7f9",
+   "bc4c2a72977f60709a2dc071e4131edc4be222425293ec38c6bf9fe113e1d7b7",
+   "db901d92298666f8520e750254e7cb49251fd1cde7bc6d149ae8635d02038b5b"
+  ],
+  "hosts": [
+   "helprentdanang.com"
+  ]
+ },
+ {
+  "pay_to": "GCKTH26VNR4H4WLCXS5DX6563XRQQXWP5QKQWFD6CHOGTZJ2N5GKBU2L",
+  "name": null,
+  "sources": [
+   "x402 Bazaar"
+  ],
+  "listed_endpoints": 6,
+  "payments": 6,
+  "usdc": 0.051,
+  "payers": 4,
+  "relayed_share": 1.0,
+  "classic_transfers_excluded": 1,
+  "first_paid": "2026-10-23T15:49:03Z",
+  "last_paid": "2026-12-26T12:00:00Z",
+  "sample_txs": [
+   "eddd1c84298c5cd8df64a6c0a3928cafb2830c6defc895ed8e5cb3161e489b62",
+   "e858c62f9077ac3e029d93e6cdf5fc01d4cc31f7a45a7bebacb12ba96f7a9bd0",
+   "41e289aa6da1e44c052134d7e7082b08a8411842871eb75ae74d352abc382888",
+   "d92af15b6895d6de5cb2a7ab2635c0ac7a4ae5d325a68e1b315948db0971dfe0",
+   "bcd26f364ed7c6e304a8a9e43259bc31f28e760c23e0ab9ab3a9d492e975def6"
+  ],
+  "hosts": [
+   "api.lumitrades.io"
+  ]
+ },
+ {
+  "pay_to": "GCCVHOHJ72ZG2NOXD5DUAEDL3JEITF5XLGBV5DAXC5KO34ZQO44DA24K",
+  "name": "StellarExpert API",
+  "sources": [
+   "payment-required header of https://api.stellar.expert/explorer/public/asset/..."
+  ],
+  "listed_endpoints": 0,
+  "payments": 1,
+  "usdc": 0.004,
+  "payers": 1,
+  "relayed_share": 1.0,
+  "classic_transfers_excluded": 0,
+  "first_paid": "2026-11-06T15:36:07Z",
+  "last_paid": "2026-11-06T15:36:07Z",
+  "sample_txs": [
+   "9df640713b913a55f6bf943b912a70c8f46b250bef4cfe7eb87b79676e4426e9"
+  ],
+  "hosts": []
+ },
+ {
+  "pay_to": "GCB5WZT5VCBBATGMQMTB6TLUXD6KQC6N5ITRWK3CCP4J3YOCE45FA2GO",
+  "name": null,
+  "sources": [
+   "x402 Bazaar"
+  ],
+  "listed_endpoints": 4,
+  "payments": 0,
+  "usdc": 0,
+  "payers": 0,
+  "relayed_share": null,
+  "classic_transfers_excluded": 5,
+  "first_paid": null,
+  "last_paid": null,
+  "sample_txs": [],
+  "hosts": [
+   "app.heinrichstech.com"
+  ]
+ },
+ {
+  "pay_to": "GDYFWCUFLG7MZAITOOVITYDNCLVJXWJ7OASYJAJPPOTONUQRNBCRO2VP",
+  "name": null,
+  "sources": [
+   "x402 Bazaar"
+  ],
+  "listed_endpoints": 45,
+  "payments": 0,
+  "usdc": 0,
+  "payers": 0,
+  "relayed_share": null,
+  "classic_transfers_excluded": 0,
+  "first_paid": null,
+  "last_paid": null,
+  "sample_txs": [],
+  "hosts": [
+   "api.carbon-cashmere.de"
+  ]
+ }
+]
