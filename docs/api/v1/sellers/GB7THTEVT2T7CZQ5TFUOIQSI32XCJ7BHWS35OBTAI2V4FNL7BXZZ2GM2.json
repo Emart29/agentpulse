@@ -24,9 +24,14 @@
    "url": "https://agentpay.tools/tools/funding_spread/call",
    "price_usdc": 0.01,
    "description": "AgentPay funding_spread"
+  },
+  {
+   "url": "https://agentpay.tools/v1/session/create",
+   "price_usdc": 0.01,
+   "description": "A stateful, multi-chain spending session for AI agents. One session enforces a hard USDC budget cap across every tool call, with a verifiable receipt and running ledger for each payment \u2014 not a one-shot budget check, but persistent spend governance with a full audit trail. USDC settles on Base (standard x402) or Stellar (via the AgentPay SDK). Costs $0.01 USDC once; returns a session_id and budget config. Enforce the cap client-side with the AgentPay SDK (from agentpay import Session)."
   }
  ],
- "listed_endpoints": 4,
+ "listed_endpoints": 5,
  "payments": 22,
  "usdc": 0.22,
  "payers": 3,

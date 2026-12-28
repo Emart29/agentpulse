@@ -16,6 +16,11 @@
    "description": null
   },
   {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/diagnose",
+   "price_usdc": 0.01,
+   "description": null
+  },
+  {
    "url": "https://ichimoku-signal.fizzl.eu/signal/:pair",
    "price_usdc": 0.01,
    "description": null
@@ -36,13 +41,13 @@
    "description": null
   },
   {
-   "url": "https://x402-doctor.fizzl.eu/api/v1/diagnose",
-   "price_usdc": 0.01,
+   "url": "https://buy.fizzl.eu/v1/buy",
+   "price_usdc": 0.02,
    "description": null
   },
   {
-   "url": "https://buy.fizzl.eu/v1/buy",
-   "price_usdc": 0.02,
+   "url": "https://buy.fizzl.eu/v1/pay",
+   "price_usdc": 0.012,
    "description": null
   },
   {
@@ -138,11 +143,6 @@
   {
    "url": "https://ichimoku-signal.fizzl.eu/scan",
    "price_usdc": 0.1,
-   "description": null
-  },
-  {
-   "url": "https://buy.fizzl.eu/v1/pay",
-   "price_usdc": 0.012,
    "description": null
   }
  ],

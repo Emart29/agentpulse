@@ -1,0 +1,60 @@
+{
+ "pay_to": "GCZS3H7TRO6KW3Q2JWRIQN5U6T54S7ZOABPUNI3IOZ4HGIHK745LJN22",
+ "name": null,
+ "sources": [
+  "x402 Bazaar"
+ ],
+ "resources": [
+  {
+   "url": "https://x402search.com/api/v1/search",
+   "price_usdc": 0.01,
+   "description": null
+  },
+  {
+   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/energy/eu-grid",
+   "price_usdc": 0.03,
+   "description": null
+  },
+  {
+   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/energy/uk-grid",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/global-permits",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
+   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/energy/us-fuel",
+   "price_usdc": 0.03,
+   "description": null
+  },
+  {
+   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/energy/us-nuclear",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/energy/us-grid",
+   "price_usdc": 0.03,
+   "description": null
+  }
+ ],
+ "listed_endpoints": 7,
+ "payments": 3,
+ "usdc": 0.08,
+ "payers": 2,
+ "relayed_share": 1.0,
+ "classic_transfers_excluded": 2,
+ "first_paid": "2026-12-28T06:01:53Z",
+ "last_paid": "2026-12-28T10:33:29Z",
+ "daily": {
+  "2026-12-28": 3
+ },
+ "sample_txs": [
+  "dfcd8513cabd82628fcea349f68ebb06dca816f93a848e2a8aa8fed296aa01fd",
+  "19f6467ed13c31ed0c6ba3904e105df3c9017a94023ae250fb701375d6543275",
+  "b9e00fc9edb20250595b56bc5fddde20b21d100eb91d7061c10d903e29b61d1f"
+ ]
+}

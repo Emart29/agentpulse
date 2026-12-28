@@ -176,8 +176,23 @@
    "description": null
   },
   {
+   "url": "https://agent402.tools/api/weather-daily",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
    "url": "https://agent402.tools/api/jwt-verify",
    "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/wallet-positions",
+   "price_usdc": 0.004,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/summarize",
+   "price_usdc": 0.009,
    "description": null
   },
   {
@@ -203,6 +218,11 @@
   {
    "url": "https://agent402.tools/api/search",
    "price_usdc": 0.009,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/stock-token-price",
+   "price_usdc": 0.002,
    "description": null
   },
   {
@@ -276,6 +296,11 @@
    "description": null
   },
   {
+   "url": "https://agent402.tools/api/degree-days-calc",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
    "url": "https://agent402.tools/api/calc",
    "price_usdc": 0.001,
    "description": null
@@ -288,16 +313,6 @@
   {
    "url": "https://agent402.tools/api/random",
    "price_usdc": 0.001,
-   "description": null
-  },
-  {
-   "url": "https://agent402.tools/api/summarize",
-   "price_usdc": 0.009,
-   "description": null
-  },
-  {
-   "url": "https://agent402.tools/api/wallet-positions",
-   "price_usdc": 0.004,
    "description": null
   },
   {
@@ -322,11 +337,6 @@
   },
   {
    "url": "https://agent402.tools/api/annuity",
-   "price_usdc": 0.001,
-   "description": null
-  },
-  {
-   "url": "https://agent402.tools/api/degree-days-calc",
    "price_usdc": 0.001,
    "description": null
   },
@@ -396,6 +406,11 @@
    "description": null
   },
   {
+   "url": "https://agent402.tools/api/receipt-verify",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
    "url": "https://agent402.tools/api/webhook-verify",
    "price_usdc": 0.001,
    "description": null
@@ -411,17 +426,7 @@
    "description": null
   },
   {
-   "url": "https://agent402.tools/api/stock-token-price",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
    "url": "https://agent402.tools/api/yaml-to-json",
-   "price_usdc": 0.001,
-   "description": null
-  },
-  {
-   "url": "https://agent402.tools/api/receipt-verify",
    "price_usdc": 0.001,
    "description": null
   },
@@ -432,6 +437,11 @@
   },
   {
    "url": "https://agent402.tools/api/business-days",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/aqi-calc",
    "price_usdc": 0.001,
    "description": null
   },
@@ -477,11 +487,6 @@
   },
   {
    "url": "https://agent402.tools/api/add-time",
-   "price_usdc": 0.001,
-   "description": null
-  },
-  {
-   "url": "https://agent402.tools/api/aqi-calc",
    "price_usdc": 0.001,
    "description": null
   },
@@ -548,11 +553,6 @@
   {
    "url": "https://agent402.tools/api/csv-to-json",
    "price_usdc": 0.002,
-   "description": null
-  },
-  {
-   "url": "https://agent402.tools/api/fx-rate",
-   "price_usdc": 0.001,
    "description": null
   },
   {
@@ -631,11 +631,6 @@
    "description": null
   },
   {
-   "url": "https://agent402.tools/api/weather-daily",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
    "url": "https://agent402.tools/api/sitemap",
    "price_usdc": 0.001,
    "description": null
@@ -646,28 +641,8 @@
    "description": null
   },
   {
-   "url": "https://agent402.tools/api/image-describe",
-   "price_usdc": 0.01,
-   "description": null
-  },
-  {
-   "url": "https://agent402.tools/api/x402-quote",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
    "url": "https://agent402.tools/api/seasonal-outlook",
    "price_usdc": 0.005,
-   "description": null
-  },
-  {
-   "url": "https://agent402.tools/api/ip-info",
-   "price_usdc": 0.001,
-   "description": null
-  },
-  {
-   "url": "https://agent402.tools/api/feed-parse",
-   "price_usdc": 0.001,
    "description": null
   },
   {
@@ -686,13 +661,13 @@
    "description": null
   },
   {
-   "url": "https://agent402.tools/api/air-quality-forecast",
-   "price_usdc": 0.003,
+   "url": "https://agent402.tools/api/marine-forecast",
+   "price_usdc": 0.004,
    "description": null
   },
   {
-   "url": "https://agent402.tools/api/marine-forecast",
-   "price_usdc": 0.004,
+   "url": "https://agent402.tools/api/air-quality-forecast",
+   "price_usdc": 0.003,
    "description": null
   },
   {
@@ -736,6 +711,31 @@
    "description": null
   },
   {
+   "url": "https://agent402.tools/api/image-describe",
+   "price_usdc": 0.01,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/x402-quote",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/uk-company",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/ip-info",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/feed-parse",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
    "url": "https://agent402.tools/api/whois",
    "price_usdc": 0.001,
    "description": null
@@ -748,11 +748,6 @@
   {
    "url": "https://agent402.tools/api/skill/room-types",
    "price_usdc": 0.067,
-   "description": null
-  },
-  {
-   "url": "https://agent402.tools/api/uk-company",
-   "price_usdc": 0.003,
    "description": null
   },
   {
@@ -1366,11 +1361,6 @@
    "description": null
   },
   {
-   "url": "https://agent402.tools/api/testnet-fund",
-   "price_usdc": 0.001,
-   "description": null
-  },
-  {
    "url": "https://agent402.tools/api/robots-check",
    "price_usdc": 0.001,
    "description": null
@@ -1407,6 +1397,11 @@
   },
   {
    "url": "https://agent402.tools/api/cve-lookup",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/fx-rate",
    "price_usdc": 0.001,
    "description": null
   },
@@ -1752,6 +1747,11 @@
   },
   {
    "url": "https://agent402.tools/api/barcode-decode",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/testnet-fund",
    "price_usdc": 0.001,
    "description": null
   },
@@ -2148,6 +2148,61 @@
   {
    "url": "https://agent402.tools/api/weather-market-board",
    "price_usdc": 0.1,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/skill/macro-dashboard",
+   "price_usdc": 0.042,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/skill/onchain-analyst",
+   "price_usdc": 0.03,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/skill/macro-context",
+   "price_usdc": 0.028,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/skill/launch-pack",
+   "price_usdc": 0.022,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/skill/contract-audit",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/second-opinion",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/skill/defi-protocol-scanner",
+   "price_usdc": 0.019,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/skill/energy-weather",
+   "price_usdc": 0.016,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/skill/security-audit",
+   "price_usdc": 0.012,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/skill/yield-dashboard",
+   "price_usdc": 0.01,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/page-speed",
+   "price_usdc": 0.01,
    "description": null
   },
   {
@@ -3076,11 +3131,6 @@
    "description": null
   },
   {
-   "url": "https://agent402.tools/mcp#browser.render",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
    "url": "https://agent402.tools/mcp#weather.current",
    "price_usdc": 0.002,
    "description": null
@@ -3089,16 +3139,21 @@
    "url": "https://agent402.tools/mcp#pdf.markdown",
    "price_usdc": 0.003,
    "description": null
+  },
+  {
+   "url": "https://agent402.tools/mcp#browser.render",
+   "price_usdc": 0.003,
+   "description": null
   }
  ],
- "listed_endpoints": 617,
- "payments": 769,
- "usdc": 4.451,
+ "listed_endpoints": 628,
+ "payments": 771,
+ "usdc": 4.453,
  "payers": 16,
  "relayed_share": 1.0,
  "classic_transfers_excluded": 1,
  "first_paid": "2026-07-04T14:52:48Z",
- "last_paid": "2026-12-27T08:34:08Z",
+ "last_paid": "2026-12-27T18:33:53Z",
  "daily": {
   "2026-07-04": 1,
   "2026-07-08": 7,
@@ -3266,13 +3321,13 @@
   "2026-12-24": 1,
   "2026-12-25": 2,
   "2026-12-26": 6,
-  "2026-12-27": 1
+  "2026-12-27": 3
  },
  "sample_txs": [
+  "9dcc6d30983927527f806502a8cae24a79ab38b57f9dc2774d641d1550d7d8d0",
+  "682562ad12c00e1e4968857d65a2604809fded64e65323a7c43bd80dfee8309c",
   "0c11c11926d9daf7f8913571cd679dce54263a54e3e43868025b6882b3189ea5",
   "305d772d0fe268221596123f1ce9774d6afe6e8ea00063bb9c3c4b2b1c015b5e",
-  "25aa05c34d35b9b9dbfcac05cbfd3709f000aa0fdb590f5f93829130871a3cb0",
-  "b0a2587b44d76f7430e830397e6ea89e3294b6ad0a0d2edcb51acf0230524641",
-  "f450e6467f14d7c28cac25cca59f8dd161d9c65706cb86b92c940ba8de43cd28"
+  "25aa05c34d35b9b9dbfcac05cbfd3709f000aa0fdb590f5f93829130871a3cb0"
  ]
 }
