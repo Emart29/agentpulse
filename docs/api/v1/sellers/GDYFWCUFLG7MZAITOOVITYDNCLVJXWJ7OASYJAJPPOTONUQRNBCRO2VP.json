@@ -16,6 +16,16 @@
    "description": null
   },
   {
+   "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/alpha-prices",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/subtensor-derivatives/events/:block_number",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
    "url": "https://api.carbon-cashmere.de/v1/kaspa-derivatives/throughput-health",
    "price_usdc": 0.1,
    "description": null
@@ -36,12 +46,12 @@
    "description": null
   },
   {
-   "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/alpha-prices",
+   "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/subnet/:netuid/emission-trend",
    "price_usdc": 0.02,
    "description": null
   },
   {
-   "url": "https://api.carbon-cashmere.de/v1/subtensor-derivatives/events/:block_number",
+   "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/alpha-price-history/:netuid",
    "price_usdc": 0.02,
    "description": null
   },
@@ -217,16 +227,6 @@
   },
   {
    "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/registration-cost-history",
-   "price_usdc": 0.02,
-   "description": null
-  },
-  {
-   "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/subnet/:netuid/emission-trend",
-   "price_usdc": 0.02,
-   "description": null
-  },
-  {
-   "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/alpha-price-history/:netuid",
    "price_usdc": 0.02,
    "description": null
   }

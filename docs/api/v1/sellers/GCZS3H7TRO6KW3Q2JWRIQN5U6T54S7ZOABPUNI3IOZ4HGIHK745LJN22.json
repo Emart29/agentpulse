@@ -6,6 +6,196 @@
  ],
  "resources": [
   {
+   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/housing/global",
+   "price_usdc": 0.03,
+   "description": null
+  },
+  {
+   "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/crypto/gas-oracle",
+   "price_usdc": 0.01,
+   "description": null
+  },
+  {
+   "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/crypto/protocol-risk",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/crypto/stablecoin-health",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/mining/global",
+   "price_usdc": 0.03,
+   "description": null
+  },
+  {
+   "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/food/global",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/demographics/global",
+   "price_usdc": 0.03,
+   "description": null
+  },
+  {
+   "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/stellar/rwa-trust",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/space/global",
+   "price_usdc": 0.03,
+   "description": null
+  },
+  {
+   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/agriculture/global",
+   "price_usdc": 0.03,
+   "description": null
+  },
+  {
+   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/water/global",
+   "price_usdc": 0.03,
+   "description": null
+  },
+  {
+   "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/url-check",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/ip-intel",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/tls-check",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/domain-intel",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/marine/conditions",
+   "price_usdc": 0.03,
+   "description": null
+  },
+  {
+   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/hazards/seismic",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/fema-flood",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
+   "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/nhtsa-recalls",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
+   "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/cpsc-recalls",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
+   "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/hts-tariff",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
+   "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/fda-recalls",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
+   "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/npi-provider",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
+   "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/sec-company",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
+   "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/fdic-bank",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
+   "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/ofac-sanctions",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
+   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/global-permits",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
+   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/vechain/provenance",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/corridor-status",
+   "price_usdc": 0.03,
+   "description": null
+  },
+  {
+   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/carrier-trust",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
+   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/recall-check",
+   "price_usdc": 0.03,
+   "description": null
+  },
+  {
+   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/vechain/notary",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
+   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/vechain/proof-of-check",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
+   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/stellar/rwa-check",
+   "price_usdc": 0.03,
+   "description": null
+  },
+  {
+   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/xrpl/token-check",
+   "price_usdc": 0.03,
+   "description": null
+  },
+  {
+   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/solana/token-check",
+   "price_usdc": 0.03,
+   "description": null
+  },
+  {
+   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/evm/token-check",
+   "price_usdc": 0.03,
+   "description": null
+  },
+  {
+   "url": "https://x402search.com/api/v1/trust-check",
+   "price_usdc": 0.01,
+   "description": null
+  },
+  {
    "url": "https://x402search.com/api/v1/search",
    "price_usdc": 0.01,
    "description": null
@@ -18,11 +208,6 @@
   {
    "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/energy/uk-grid",
    "price_usdc": 0.02,
-   "description": null
-  },
-  {
-   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/global-permits",
-   "price_usdc": 0.05,
    "description": null
   },
   {
@@ -41,18 +226,20 @@
    "description": null
   }
  ],
- "listed_endpoints": 7,
- "payments": 3,
- "usdc": 0.08,
+ "listed_endpoints": 44,
+ "payments": 4,
+ "usdc": 0.09,
  "payers": 2,
  "relayed_share": 1.0,
  "classic_transfers_excluded": 2,
  "first_paid": "2026-12-28T06:01:53Z",
- "last_paid": "2026-12-28T10:33:29Z",
+ "last_paid": "2026-12-29T10:02:52Z",
  "daily": {
-  "2026-12-28": 3
+  "2026-12-28": 3,
+  "2026-12-29": 1
  },
  "sample_txs": [
+  "76c64a8da72b2bf3accb618092585279233e8f75de8b7c23eed9914a9f14cee5",
   "dfcd8513cabd82628fcea349f68ebb06dca816f93a848e2a8aa8fed296aa01fd",
   "19f6467ed13c31ed0c6ba3904e105df3c9017a94023ae250fb701375d6543275",
   "b9e00fc9edb20250595b56bc5fddde20b21d100eb91d7061c10d903e29b61d1f"
