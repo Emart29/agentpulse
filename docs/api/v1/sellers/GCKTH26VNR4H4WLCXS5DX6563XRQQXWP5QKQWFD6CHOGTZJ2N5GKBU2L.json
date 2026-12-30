@@ -16,13 +16,13 @@
    "description": null
   },
   {
-   "url": "https://api.lumitrades.io/v1/verdict",
-   "price_usdc": 0.01,
+   "url": "https://api.lumitrades.io/v1/trust/receipts",
+   "price_usdc": 0.005,
    "description": null
   },
   {
-   "url": "https://api.lumitrades.io/v1/trust/receipts",
-   "price_usdc": 0.005,
+   "url": "https://api.lumitrades.io/v1/verdict",
+   "price_usdc": 0.01,
    "description": null
   },
   {

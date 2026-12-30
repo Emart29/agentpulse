@@ -81,12 +81,12 @@
    "description": null
   },
   {
-   "url": "https://api.fadeandco.workers.dev/api/agent-intel/crosschain-gas-priority-fee",
+   "url": "https://api.chainmarket-api.workers.dev/api/crypto/crypto-fundraising-rounds",
    "price_usdc": 0.002,
    "description": null
   },
   {
-   "url": "https://api.chainmarket-api.workers.dev/api/crypto/crypto-fundraising-rounds",
+   "url": "https://api.fadeandco.workers.dev/api/agent-intel/crosschain-gas-priority-fee",
    "price_usdc": 0.002,
    "description": null
   },
@@ -146,6 +146,11 @@
    "description": null
   },
   {
+   "url": "https://api.shopsocial-api.workers.dev/api/social/reddit-posts-comments",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
    "url": "https://api.shopsocial-api.workers.dev/api/ecommerce/gmx-arbitrum-prices",
    "price_usdc": 0.002,
    "description": null
@@ -161,13 +166,18 @@
    "description": null
   },
   {
+   "url": "https://api.healthtravel-api.workers.dev/api/travel/google-flights",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
    "url": "https://api.sitecheck-api.workers.dev/api/qr",
    "price_usdc": 0.002,
    "description": null
   },
   {
-   "url": "https://api.healthtravel-api.workers.dev/api/travel/google-flights",
-   "price_usdc": 0.002,
+   "url": "https://api.sitecheck-api.workers.dev/api/llm/chat/completions",
+   "price_usdc": 0.005,
    "description": null
   },
   {
@@ -181,12 +191,12 @@
    "description": null
   },
   {
-   "url": "https://api.shopsocial-api.workers.dev/api/ecommerce/shopify-stores",
+   "url": "https://api.companyrecords-api.workers.dev/api/b2b/booksy",
    "price_usdc": 0.002,
    "description": null
   },
   {
-   "url": "https://api.shopsocial-api.workers.dev/api/social/reddit-posts-comments",
+   "url": "https://api.shopsocial-api.workers.dev/api/ecommerce/shopify-stores",
    "price_usdc": 0.002,
    "description": null
   },
@@ -326,17 +336,17 @@
    "description": null
   },
   {
+   "url": "https://api.webintel-api.workers.dev/api/search/google-search",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
    "url": "https://api.fadeandco.workers.dev/api/dev/espn-soccer-scoreboard",
    "price_usdc": 0.002,
    "description": null
   },
   {
    "url": "https://api.fadeandco.workers.dev/api/dev/espn-f1-results",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
-   "url": "https://api.webintel-api.workers.dev/api/search/google-search",
    "price_usdc": 0.002,
    "description": null
   },
@@ -386,17 +396,17 @@
    "description": null
   },
   {
+   "url": "https://api.companyrecords-api.workers.dev/api/gov/governmentbids",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
    "url": "https://api.sitecheck-api.workers.dev/api/describe-image",
    "price_usdc": 0.003,
    "description": null
   },
   {
    "url": "https://api.webintel-api.workers.dev/api/security/spamhaus-zen",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
-   "url": "https://api.companyrecords-api.workers.dev/api/gov/governmentbids",
    "price_usdc": 0.002,
    "description": null
   },
@@ -421,17 +431,17 @@
    "description": null
   },
   {
+   "url": "https://api.fadeandco.workers.dev/api/agent-intel/news-radar",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
    "url": "https://api.chainmarket-api.workers.dev/api/crypto/defillama-yields",
    "price_usdc": 0.002,
    "description": null
   },
   {
    "url": "https://api.chainmarket-api.workers.dev/api/finance/iex-cloud-public",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
-   "url": "https://api.fadeandco.workers.dev/api/agent-intel/news-radar",
    "price_usdc": 0.002,
    "description": null
   },
@@ -591,12 +601,7 @@
    "description": null
   },
   {
-   "url": "https://api.sitecheck-api.workers.dev/api/wiki/pageviews",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
-   "url": "https://api.sitecheck-api.workers.dev/api/github/issues",
+   "url": "https://api.fadeandco.workers.dev/api/dev/espn-sports",
    "price_usdc": 0.002,
    "description": null
   },
@@ -776,11 +781,6 @@
    "description": null
   },
   {
-   "url": "https://api.fadeandco.workers.dev/api/dev/espn-sports",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
    "url": "https://api.fadeandco.workers.dev/api/dev/screenshot-url",
    "price_usdc": 0.002,
    "description": null
@@ -818,11 +818,6 @@
   {
    "url": "https://api.webintel-api.workers.dev/api/search/website-content-crawler",
    "price_usdc": 0.002,
-   "description": null
-  },
-  {
-   "url": "https://api.sitecheck-api.workers.dev/api/llm/chat/completions",
-   "price_usdc": 0.005,
    "description": null
   },
   {
@@ -1001,6 +996,26 @@
    "description": null
   },
   {
+   "url": "https://api.chainmarket-api.workers.dev/api/crypto/smart-contract-verify",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://api.webintel-api.workers.dev/api/security/hibp-breach-check",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://api.webintel-api.workers.dev/api/security/ssh-banner-audit",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://api.webintel-api.workers.dev/api/security/cors-misconfig",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
    "url": "https://api.webintel-api.workers.dev/api/security/hibp-breach-check",
    "price_usdc": 0.002,
    "description": null
@@ -1021,7 +1036,7 @@
    "description": null
   },
   {
-   "url": "https://api.chainmarket-api.workers.dev/api/crypto/smart-contract-verify",
+   "url": "https://api.fadeandco.workers.dev/api/agent-intel/eu-vies-vat-batch-validator",
    "price_usdc": 0.002,
    "description": null
   },
@@ -1067,11 +1082,6 @@
   },
   {
    "url": "https://api.fadeandco.workers.dev/api/agent-intel/gleif-corporate-lei-registry",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
-   "url": "https://api.fadeandco.workers.dev/api/agent-intel/eu-vies-vat-batch-validator",
    "price_usdc": 0.002,
    "description": null
   },
@@ -2511,11 +2521,6 @@
    "description": null
   },
   {
-   "url": "https://api.companyrecords-api.workers.dev/api/b2b/booksy",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
    "url": "https://api.companyrecords-api.workers.dev/api/gov/australia-data-gov-au",
    "price_usdc": 0.002,
    "description": null
@@ -3871,6 +3876,11 @@
    "description": null
   },
   {
+   "url": "https://api.shopsocial-api.workers.dev/api/ecommerce/vintage-photo-restorer",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
    "url": "https://api.healthtravel-api.workers.dev/api/travel/hostelz",
    "price_usdc": 0.002,
    "description": null
@@ -4112,11 +4122,6 @@
   },
   {
    "url": "https://api.sitecheck-api.workers.dev/api/wikidata",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
-   "url": "https://api.shopsocial-api.workers.dev/api/ecommerce/vintage-photo-restorer",
    "price_usdc": 0.002,
    "description": null
   },
@@ -6336,14 +6341,14 @@
    "description": null
   }
  ],
- "listed_endpoints": 1266,
- "payments": 369,
- "usdc": 0.942,
+ "listed_endpoints": 1267,
+ "payments": 371,
+ "usdc": 0.945,
  "payers": 5,
  "relayed_share": 1.0,
  "classic_transfers_excluded": 0,
  "first_paid": "2026-10-24T04:39:38Z",
- "last_paid": "2026-12-29T10:03:07Z",
+ "last_paid": "2026-12-30T10:31:31Z",
  "daily": {
   "2026-10-24": 11,
   "2026-10-26": 8,
@@ -6406,13 +6411,14 @@
   "2026-12-25": 6,
   "2026-12-26": 11,
   "2026-12-27": 1,
-  "2026-12-29": 1
+  "2026-12-29": 1,
+  "2026-12-30": 2
  },
  "sample_txs": [
+  "6cd78287ac44dc8eae804f84cb583376917a7ea6eb556ca9574d986b921aeb0e",
+  "12442c56c3174b7ecb62ca9112b9da2253e91f4f48e7875b8352a2fb24695132",
   "371c64e59b369139619a5f11fca4b9a06fce062b36ea407a5c4d6cfc8c7f2b5d",
   "b25ff64e17e4dd087c24a0f4486ed3390686765995d4ff43574e5c172a240688",
-  "d5336ce5d83cb291320e5eb281ad903babdce53394176dfb45d209f34fe45938",
-  "c5f045d3f7bcfeb66f7835e20ee666baf410f432bfdfce7000d924bd9198df62",
-  "cfe70706067d97031d1639f78c5c55547d9d666f2c1768aba939c1cb8d952499"
+  "d5336ce5d83cb291320e5eb281ad903babdce53394176dfb45d209f34fe45938"
  ]
 }

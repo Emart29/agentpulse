@@ -1,45 +1,533 @@
 {
- "generated_at": "2026-12-29T13:32:08+00:00",
+ "generated_at": "2026-12-30T12:51:39+00:00",
  "source": "https://github.com/stellar-experimental/one-way-channel",
  "summary": {
-  "opened": 157,
-  "paid": 121,
-  "funders": 29,
-  "sellers": 7,
+  "opened": 187,
+  "paid": 149,
+  "funders": 34,
+  "sellers": 8,
   "funded_by_seller": 12,
-  "paid_by_others": 115,
-  "still_open": 14,
+  "paid_by_others": 143,
+  "still_open": 13,
   "by_asset": {
    "USDC": {
-    "sessions": 79,
-    "paid": 0.5361947
+    "sessions": 97,
+    "paid": 0.6019335
    },
    "XLM": {
-    "sessions": 33,
-    "paid": 1.1750287
+    "sessions": 39,
+    "paid": 1.4054095
    },
    "EURC": {
-    "sessions": 3,
-    "paid": 0.0010107
+    "sessions": 4,
+    "paid": 0.0010175
    },
    "USDE": {
-    "sessions": 2,
-    "paid": 0.0072172
+    "sessions": 3,
+    "paid": 0.0072244
    },
    "USDT0": {
-    "sessions": 2,
-    "paid": 5.09e-05
+    "sessions": 3,
+    "paid": 5.81e-05
    },
    "PYUSD": {
-    "sessions": 2,
-    "paid": 9.05e-05
+    "sessions": 3,
+    "paid": 9.77e-05
    }
   },
   "first_opened": "2026-04-09T02:36:07Z",
-  "last_opened": "2026-12-29T13:24:49Z",
+  "last_opened": "2026-12-29T18:38:22Z",
   "payout_mismatches": 0
  },
  "sessions": [
+  {
+   "channel": "CCRQ4FHU3KWPNB353WG6WY4ZTIK7MTU3AZHP2EK4QSUIIWOTE7CDULME",
+   "build": "3fa53981",
+   "funder": "GCY4I7RKOXXLSNJ2Y53NWNDAXB2PJT3W2QRVXI4VQ5GSSFDV6DRVGULI",
+   "seller": "GCCOAGJL3W6CECCTJ5VL3WPWQSPM7WTGRNU2YYREXEVZIRNDM3DFKDKK",
+   "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+   "asset": "USDC",
+   "opened": "2026-12-29T18:38:22Z",
+   "open_tx": "9f9fc17f9e7ee948470db0576afaa05c740f3f48200ac35cc60329679edbebef",
+   "deposited": 0.5,
+   "paid": 0.0,
+   "last_paid": null,
+   "paid_txs": [],
+   "status": "open",
+   "funded_by_seller": false,
+   "matches_horizon": true
+  },
+  {
+   "channel": "CDCPE57LLQTI2HYSMTLSVFNCATRVBQMLSAKO2NM7ZMYD5SQ5JQ3WSRJI",
+   "build": "3fa53981",
+   "funder": "GDOMOJIHNCBD753LUC42ALTSGLQHAW23Y245PGOA77BAAOHQLS4GVGN6",
+   "seller": "GDJ4QGG74C267NDEEW336KMEBFYN4I6ZDQCZRA5HBW6IZB7PDXDZIV7L",
+   "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+   "asset": "USDC",
+   "opened": "2026-12-29T17:46:31Z",
+   "open_tx": "87d110ca969be9c4359b0d3a67c9a87d56270afc11242e13d21cc64850669936",
+   "deposited": 0.1,
+   "paid": 7.2e-06,
+   "last_paid": "2026-12-29T17:46:51Z",
+   "paid_txs": [
+    "f83284767cfc6fdbeaa591dab4fdff2394df52246cfbba0ad7b4720c7f5ab2ab"
+   ],
+   "status": "closed",
+   "funded_by_seller": false,
+   "matches_horizon": true
+  },
+  {
+   "channel": "CCEHMWVJE6AIWAPOE26MMTIGMTY6IE3HVFBG7JUBLQK2EDTL5YS5SYGF",
+   "build": "3fa53981",
+   "funder": "GDOMOJIHNCBD753LUC42ALTSGLQHAW23Y245PGOA77BAAOHQLS4GVGN6",
+   "seller": "GDJ4QGG74C267NDEEW336KMEBFYN4I6ZDQCZRA5HBW6IZB7PDXDZIV7L",
+   "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+   "asset": "USDC",
+   "opened": "2026-12-29T17:44:46Z",
+   "open_tx": "53a80c8324d249232220df95dcf8b67a9fac1431ed5a8e5d82032d976fa0c360",
+   "deposited": 0.1,
+   "paid": 0.0016007,
+   "last_paid": "2026-12-29T17:45:56Z",
+   "paid_txs": [
+    "471932e42f083afc8b1f3e996e2a193b749d53d9034c347602644f5721b757d7"
+   ],
+   "status": "closed",
+   "funded_by_seller": false,
+   "matches_horizon": true
+  },
+  {
+   "channel": "CA3JICOMT3ACEKGSGZJJKMVPZCB3WHC3SSHDNQ22P3RW55GXOBJEZINL",
+   "build": "3fa53981",
+   "funder": "GDOMOJIHNCBD753LUC42ALTSGLQHAW23Y245PGOA77BAAOHQLS4GVGN6",
+   "seller": "GDJ4QGG74C267NDEEW336KMEBFYN4I6ZDQCZRA5HBW6IZB7PDXDZIV7L",
+   "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+   "asset": "USDC",
+   "opened": "2026-12-29T17:44:16Z",
+   "open_tx": "2417649808c92b54b07ec20cd3218df3ef8a2bcc250ff1821626ab64ad0007b9",
+   "deposited": 0.1,
+   "paid": 1.73e-05,
+   "last_paid": "2026-12-29T17:44:36Z",
+   "paid_txs": [
+    "1749ff3554084a506f2f4f40504b776090e14997740425bc532216700207bf19"
+   ],
+   "status": "closed",
+   "funded_by_seller": false,
+   "matches_horizon": true
+  },
+  {
+   "channel": "CD4XTMINVURV6OI2XQBJDR2HZLRK5TDDUZBTZNEWKDAGP725CCQXVKVL",
+   "build": "3fa53981",
+   "funder": "GDOMOJIHNCBD753LUC42ALTSGLQHAW23Y245PGOA77BAAOHQLS4GVGN6",
+   "seller": "GDJ4QGG74C267NDEEW336KMEBFYN4I6ZDQCZRA5HBW6IZB7PDXDZIV7L",
+   "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+   "asset": "USDC",
+   "opened": "2026-12-29T17:40:26Z",
+   "open_tx": "b9b84c9f11ff47499413f18ad62a5212e8a29269c1d881bc2da3e851bb4618c6",
+   "deposited": 0.1,
+   "paid": 0.0001537,
+   "last_paid": "2026-12-29T17:41:11Z",
+   "paid_txs": [
+    "9943e9c9fcbccab10306d891baffafb623d3552263f99d5dbc6566b557a5fade"
+   ],
+   "status": "closed",
+   "funded_by_seller": false,
+   "matches_horizon": true
+  },
+  {
+   "channel": "CABVK7GJ76TFNCDMPVLDPIH6TNE3S3RF7AUYCU5W6GAPMDQFGE725SYU",
+   "build": "3fa53981",
+   "funder": "GDOMOJIHNCBD753LUC42ALTSGLQHAW23Y245PGOA77BAAOHQLS4GVGN6",
+   "seller": "GDJ4QGG74C267NDEEW336KMEBFYN4I6ZDQCZRA5HBW6IZB7PDXDZIV7L",
+   "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+   "asset": "USDC",
+   "opened": "2026-12-29T17:39:41Z",
+   "open_tx": "b3f47fd2c0017d6f4859c4c974c5f9aac2643c6374c5148a6098c390c04c753b",
+   "deposited": 0.1,
+   "paid": 0.0001055,
+   "last_paid": "2026-12-29T17:40:11Z",
+   "paid_txs": [
+    "ebc8ffb1b15b4be1cc141dc2c63518003de1fc14e571f2a9f67f80e693ea6569"
+   ],
+   "status": "closed",
+   "funded_by_seller": false,
+   "matches_horizon": true
+  },
+  {
+   "channel": "CDBGSNWLQISV2BY22I4ZURTIQXAR5NUNCJEGJ7OYOPQ2G4INRDGLVDZ7",
+   "build": "3fa53981",
+   "funder": "GDOMOJIHNCBD753LUC42ALTSGLQHAW23Y245PGOA77BAAOHQLS4GVGN6",
+   "seller": "GDJ4QGG74C267NDEEW336KMEBFYN4I6ZDQCZRA5HBW6IZB7PDXDZIV7L",
+   "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+   "asset": "USDC",
+   "opened": "2026-12-29T17:39:21Z",
+   "open_tx": "87b11050785d31735953c08cccc357d1055fbd65520de08efb440481a81ad296",
+   "deposited": 0.1,
+   "paid": 7.2e-06,
+   "last_paid": "2026-12-29T17:39:31Z",
+   "paid_txs": [
+    "3aeb0a643fd4d56e2d9eb38b31bc0039f5a24c6aae3f164b90725b7df943bc1b"
+   ],
+   "status": "closed",
+   "funded_by_seller": false,
+   "matches_horizon": true
+  },
+  {
+   "channel": "CDISHJYKYY67CMMI4Z2ESCR42RPOPC2WBQSYVUDV7326SVXAQ3IUSH7D",
+   "build": "3fa53981",
+   "funder": "GDOMOJIHNCBD753LUC42ALTSGLQHAW23Y245PGOA77BAAOHQLS4GVGN6",
+   "seller": "GDJ4QGG74C267NDEEW336KMEBFYN4I6ZDQCZRA5HBW6IZB7PDXDZIV7L",
+   "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+   "asset": "USDC",
+   "opened": "2026-12-29T17:37:36Z",
+   "open_tx": "b16ce65314fa29bd57a22a0a996790251da5af1b8617ad269f9f40fbd0030cd6",
+   "deposited": 0.02,
+   "paid": 0.0,
+   "last_paid": null,
+   "paid_txs": [],
+   "status": "closed",
+   "funded_by_seller": false,
+   "matches_horizon": true
+  },
+  {
+   "channel": "CDABTIMY2DGDYHVH2COEAXZNUSITYFZMQAPFHJR7FTBF2JPZERP7JRPD",
+   "build": "3fa53981",
+   "funder": "GDOMOJIHNCBD753LUC42ALTSGLQHAW23Y245PGOA77BAAOHQLS4GVGN6",
+   "seller": "GDJ4QGG74C267NDEEW336KMEBFYN4I6ZDQCZRA5HBW6IZB7PDXDZIV7L",
+   "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+   "asset": "USDC",
+   "opened": "2026-12-29T17:37:11Z",
+   "open_tx": "71d893cea2b373a7bcb6327b575119851c9e6fd89045e0bbe66ee0c2a6662625",
+   "deposited": 0.05,
+   "paid": 0.00721,
+   "last_paid": "2026-12-29T17:37:26Z",
+   "paid_txs": [
+    "17b20d3d43ce102b29361c5d2e1164661b8e38eb22ca4dabf74bc4d00475a71d"
+   ],
+   "status": "closed",
+   "funded_by_seller": false,
+   "matches_horizon": true
+  },
+  {
+   "channel": "CCWQI7PCSG22GWSNOPBO5YLEJNI5ZDCLSGUVLPISVKY77NQGQXJDNSOJ",
+   "build": "3fa53981",
+   "funder": "GDOMOJIHNCBD753LUC42ALTSGLQHAW23Y245PGOA77BAAOHQLS4GVGN6",
+   "seller": "GDJ4QGG74C267NDEEW336KMEBFYN4I6ZDQCZRA5HBW6IZB7PDXDZIV7L",
+   "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+   "asset": "USDC",
+   "opened": "2026-12-29T17:34:21Z",
+   "open_tx": "1d29eb56598f028800b50cd010ca6eb264e4545d5409848bace481f62761e2b6",
+   "deposited": 0.25,
+   "paid": 0.0011019,
+   "last_paid": "2026-12-29T17:35:11Z",
+   "paid_txs": [
+    "2fb9cc43c987873d06faa554418f6771c78b100e5357d3022176ecc78d59973f"
+   ],
+   "status": "closed",
+   "funded_by_seller": false,
+   "matches_horizon": true
+  },
+  {
+   "channel": "CD7XLTCDFEFJKB5SMX7BV2FLGXUWXIL6PSJWFVXYZLCH3KZRL3DU7CFQ",
+   "build": "3fa53981",
+   "funder": "GDOMOJIHNCBD753LUC42ALTSGLQHAW23Y245PGOA77BAAOHQLS4GVGN6",
+   "seller": "GDJ4QGG74C267NDEEW336KMEBFYN4I6ZDQCZRA5HBW6IZB7PDXDZIV7L",
+   "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+   "asset": "USDC",
+   "opened": "2026-12-29T17:33:51Z",
+   "open_tx": "011d66e8428209ad1dfd458367170d2868d10810b7ecbddc8a193a9ea14ff88d",
+   "deposited": 0.5,
+   "paid": 7.34e-05,
+   "last_paid": "2026-12-29T17:34:11Z",
+   "paid_txs": [
+    "ab6cc637e37360a58c797ed9a51319631cd734ab9db35797e107bb33eddd3bf8"
+   ],
+   "status": "closed",
+   "funded_by_seller": false,
+   "matches_horizon": true
+  },
+  {
+   "channel": "CAWVG7QQL5VSHMIEW4V5A6MG3E345DWEQRIPVOZLI7NX6B6XODGL7LIE",
+   "build": "3fa53981",
+   "funder": "GDOMOJIHNCBD753LUC42ALTSGLQHAW23Y245PGOA77BAAOHQLS4GVGN6",
+   "seller": "GDJ4QGG74C267NDEEW336KMEBFYN4I6ZDQCZRA5HBW6IZB7PDXDZIV7L",
+   "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+   "asset": "USDC",
+   "opened": "2026-12-29T17:32:36Z",
+   "open_tx": "94b35d827b0192fb1afc8efc4cb84235853dc3cd56635ff2aa5b40755439f420",
+   "deposited": 0.1,
+   "paid": 0.0072172,
+   "last_paid": "2026-12-29T17:32:56Z",
+   "paid_txs": [
+    "e4f320182a3348ad64b1bc3b2ca2891888a83d8424dd56e2df3ed0aee1a22bcf"
+   ],
+   "status": "closed",
+   "funded_by_seller": false,
+   "matches_horizon": true
+  },
+  {
+   "channel": "CAGOY3WQ6UN2VSQUZLI45EBH6XVOIWUBIWUYMS3TJ2QTUT4B6VOHTHCC",
+   "build": "3fa53981",
+   "funder": "GDOMOJIHNCBD753LUC42ALTSGLQHAW23Y245PGOA77BAAOHQLS4GVGN6",
+   "seller": "GDJ4QGG74C267NDEEW336KMEBFYN4I6ZDQCZRA5HBW6IZB7PDXDZIV7L",
+   "token": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+   "asset": "XLM",
+   "opened": "2026-12-29T17:31:56Z",
+   "open_tx": "af6922647e40459441a1a3e9f157444dac86a3a8d13f59480a8982bde74b5978",
+   "deposited": 1.0,
+   "paid": 6.57e-05,
+   "last_paid": "2026-12-29T17:32:16Z",
+   "paid_txs": [
+    "f4e2cd79882f450663673d7e9f431750c76d19e92781e6eac43db7500a77b9ae"
+   ],
+   "status": "closed",
+   "funded_by_seller": false,
+   "matches_horizon": true
+  },
+  {
+   "channel": "CA55MYUKDHE6KJI6UQT36ZDA7M5S6MDFHHJXEA3MHMID2L2MN6QRTBYJ",
+   "build": "3fa53981",
+   "funder": "GDOMOJIHNCBD753LUC42ALTSGLQHAW23Y245PGOA77BAAOHQLS4GVGN6",
+   "seller": "GDJ4QGG74C267NDEEW336KMEBFYN4I6ZDQCZRA5HBW6IZB7PDXDZIV7L",
+   "token": "CCNOV6XVI2O5BSTA3232GIRUQULDEBV7IWGKM6QKI6II5OIIQTU24JJN",
+   "asset": "USDE",
+   "opened": "2026-12-29T17:31:16Z",
+   "open_tx": "38650125074ea94428b618305219750a8727e1670996572972442fdf8a7a9d05",
+   "deposited": 0.1,
+   "paid": 7.2e-06,
+   "last_paid": "2026-12-29T17:31:36Z",
+   "paid_txs": [
+    "4c20be3814d45e65468b497280ac6775e8fc482249c356e02086110a28097e6b"
+   ],
+   "status": "closed",
+   "funded_by_seller": false,
+   "matches_horizon": true
+  },
+  {
+   "channel": "CA2ZRFAKDBOGII5HQM4EM3DSNQFL4CDJ4UXPQNYEHBKWRCVQRCOZHAEW",
+   "build": "3fa53981",
+   "funder": "GDOMOJIHNCBD753LUC42ALTSGLQHAW23Y245PGOA77BAAOHQLS4GVGN6",
+   "seller": "GDJ4QGG74C267NDEEW336KMEBFYN4I6ZDQCZRA5HBW6IZB7PDXDZIV7L",
+   "token": "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV",
+   "asset": "EURC",
+   "opened": "2026-12-29T17:30:36Z",
+   "open_tx": "7fbf16b81bbcb10e76c844edf726279a78439011d5ffec28c38496974e5e630a",
+   "deposited": 0.1,
+   "paid": 6.8e-06,
+   "last_paid": "2026-12-29T17:30:51Z",
+   "paid_txs": [
+    "6d1b867dd8a64399204c023500de0c2e8eef8a2561e7be8f8836ce8952e0a19c"
+   ],
+   "status": "closed",
+   "funded_by_seller": false,
+   "matches_horizon": true
+  },
+  {
+   "channel": "CBM5BIKFTJQKPOZUOPPWGGKLRSSBFUFQI66WRTF4MFLPMU2OPGEHDDQ4",
+   "build": "3fa53981",
+   "funder": "GDOMOJIHNCBD753LUC42ALTSGLQHAW23Y245PGOA77BAAOHQLS4GVGN6",
+   "seller": "GDJ4QGG74C267NDEEW336KMEBFYN4I6ZDQCZRA5HBW6IZB7PDXDZIV7L",
+   "token": "CBSJZEIO5C7KC2SF3MKSNXXJSW5G3VTNBX4ATMKUI3B2MR4JKM4R26YF",
+   "asset": "USDT0",
+   "opened": "2026-12-29T17:29:56Z",
+   "open_tx": "737152bfdc5ea307ddb1518ac70af472fa7cdf24484019613ad236e5d4981421",
+   "deposited": 0.1,
+   "paid": 7.2e-06,
+   "last_paid": "2026-12-29T17:30:11Z",
+   "paid_txs": [
+    "3b1b61acf4def7e970926f650996dc3ce136f373fcefcca986cb3d49da2617f2"
+   ],
+   "status": "closed",
+   "funded_by_seller": false,
+   "matches_horizon": true
+  },
+  {
+   "channel": "CDVFMZCQDLSAJQXFUSLFY6FV2RCK2F7ZBSBIEQMDGQPTBSO7NNUVCCGW",
+   "build": "3fa53981",
+   "funder": "GDOMOJIHNCBD753LUC42ALTSGLQHAW23Y245PGOA77BAAOHQLS4GVGN6",
+   "seller": "GDJ4QGG74C267NDEEW336KMEBFYN4I6ZDQCZRA5HBW6IZB7PDXDZIV7L",
+   "token": "CCCRWH6Q3FNP3I2I57BDLM5AFAT7O6OF6GKQOC6SSJNDAVRZ57SPHGU2",
+   "asset": "PYUSD",
+   "opened": "2026-12-29T17:29:21Z",
+   "open_tx": "6ae9d841e865b70eacade1cb0abcaa1de8c897954da0b1631715a986f74feb6b",
+   "deposited": 0.1,
+   "paid": 7.2e-06,
+   "last_paid": "2026-12-29T17:29:31Z",
+   "paid_txs": [
+    "0d14fece5da7a9e55be63ec5f23a1e5fdd5c96dd1e5712e7f320658c8e1e48f6"
+   ],
+   "status": "closed",
+   "funded_by_seller": false,
+   "matches_horizon": true
+  },
+  {
+   "channel": "CCY2S3EQGTADW3QQEDQQKQXTCCJB2M2PMYOBHIBMOHKTFQUFICMH62JK",
+   "build": "3fa53981",
+   "funder": "GDOMOJIHNCBD753LUC42ALTSGLQHAW23Y245PGOA77BAAOHQLS4GVGN6",
+   "seller": "GDJ4QGG74C267NDEEW336KMEBFYN4I6ZDQCZRA5HBW6IZB7PDXDZIV7L",
+   "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+   "asset": "USDC",
+   "opened": "2026-12-29T17:28:46Z",
+   "open_tx": "7d0ccfeb12b26a17891bfac29255a9dcc9a2e60ab20e7e08cd95331d3fdcea62",
+   "deposited": 0.1,
+   "paid": 7.2e-06,
+   "last_paid": "2026-12-29T17:28:56Z",
+   "paid_txs": [
+    "7b4b778200098cb08f30d8e746c3b61a14f71cf2df6bdde65dbb44ec12dd4f89"
+   ],
+   "status": "closed",
+   "funded_by_seller": false,
+   "matches_horizon": true
+  },
+  {
+   "channel": "CDNZDB54GBRFVJUFMGOSFNLIBXAJT32IMAK6FH5KPYOZHKN2OJLG3PIR",
+   "build": "3fa53981",
+   "funder": "GDOMOJIHNCBD753LUC42ALTSGLQHAW23Y245PGOA77BAAOHQLS4GVGN6",
+   "seller": "GDJ4QGG74C267NDEEW336KMEBFYN4I6ZDQCZRA5HBW6IZB7PDXDZIV7L",
+   "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+   "asset": "USDC",
+   "opened": "2026-12-29T17:28:26Z",
+   "open_tx": "4045632412fdc7abc73f9d5f526feb4ab73b5a1cc108f3a74b6a14b9bbe0c0b7",
+   "deposited": 0.1,
+   "paid": 7.2e-06,
+   "last_paid": "2026-12-29T17:28:36Z",
+   "paid_txs": [
+    "5f297383212a5f2ebe7b809102f4e9335bf10330b5df3d5da23448bdfa866e76"
+   ],
+   "status": "closed",
+   "funded_by_seller": false,
+   "matches_horizon": true
+  },
+  {
+   "channel": "CBNUGRZ4UYMVH5OKUF33WHZG3OYRMSQSQ7JNORITPIE2VVBISPKA4L35",
+   "build": "3fa53981",
+   "funder": "GDOMOJIHNCBD753LUC42ALTSGLQHAW23Y245PGOA77BAAOHQLS4GVGN6",
+   "seller": "GDJ4QGG74C267NDEEW336KMEBFYN4I6ZDQCZRA5HBW6IZB7PDXDZIV7L",
+   "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+   "asset": "USDC",
+   "opened": "2026-12-29T17:27:56Z",
+   "open_tx": "65abed236af246d5f3100168d8e9f586d0ee9c56c63f61160cef8597102268aa",
+   "deposited": 0.1,
+   "paid": 0.0003574,
+   "last_paid": "2026-12-29T17:28:16Z",
+   "paid_txs": [
+    "5d5df4de4497e84deba124243fee37200ac8203a4d7c53218790b1524d7a0e4f"
+   ],
+   "status": "closed",
+   "funded_by_seller": false,
+   "matches_horizon": true
+  },
+  {
+   "channel": "CDOOE6BUW7IYMAZ34DW2B2RS26IRZDQUAIC4TUT7EFUQJEYLNEBPICJW",
+   "build": "3fa53981",
+   "funder": "GDOMOJIHNCBD753LUC42ALTSGLQHAW23Y245PGOA77BAAOHQLS4GVGN6",
+   "seller": "GDJ4QGG74C267NDEEW336KMEBFYN4I6ZDQCZRA5HBW6IZB7PDXDZIV7L",
+   "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+   "asset": "USDC",
+   "opened": "2026-12-29T17:26:51Z",
+   "open_tx": "47850bcf9f37659abebff99749cc372cba09ea59664be157724b790a900a9124",
+   "deposited": 0.1,
+   "paid": 0.0015294,
+   "last_paid": "2026-12-29T17:33:36Z",
+   "paid_txs": [
+    "2b9b67afd2de550f3d871b7d7d1f00ac63007a2ea6b05ab89b62b5ae399b51d1"
+   ],
+   "status": "closed",
+   "funded_by_seller": false,
+   "matches_horizon": true
+  },
+  {
+   "channel": "CAOQPWA5RSYVEH4DIQ3C47GC7I6VKLDOCGIVOUT452MZ7AGCID4RUARI",
+   "build": "3fa53981",
+   "funder": "GDOMOJIHNCBD753LUC42ALTSGLQHAW23Y245PGOA77BAAOHQLS4GVGN6",
+   "seller": "GDJ4QGG74C267NDEEW336KMEBFYN4I6ZDQCZRA5HBW6IZB7PDXDZIV7L",
+   "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+   "asset": "USDC",
+   "opened": "2026-12-29T17:25:56Z",
+   "open_tx": "a3425d4a75c138be470ae7fb0328bd8769193df5ba0f096bed3633109cc0e898",
+   "deposited": 0.05,
+   "paid": 0.0,
+   "last_paid": null,
+   "paid_txs": [],
+   "status": "closed",
+   "funded_by_seller": false,
+   "matches_horizon": true
+  },
+  {
+   "channel": "CDY5MLZCZVIEQ3QIFBOH4OPSUXLXJXQIMS5IB3QV5XZUFOOAKQQYMHGE",
+   "build": "3fa53981",
+   "funder": "GDOMOJIHNCBD753LUC42ALTSGLQHAW23Y245PGOA77BAAOHQLS4GVGN6",
+   "seller": "GDJ4QGG74C267NDEEW336KMEBFYN4I6ZDQCZRA5HBW6IZB7PDXDZIV7L",
+   "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+   "asset": "USDC",
+   "opened": "2026-12-29T17:25:01Z",
+   "open_tx": "50bbd648896a0fed548ca931d81d592658e0439efa43c8a73ca3f7cb02913a6f",
+   "deposited": 0.12,
+   "paid": 0.0072172,
+   "last_paid": "2026-12-29T17:25:46Z",
+   "paid_txs": [
+    "4dbcf56fc8da4688022ee28939662cdde9febec6522c514a164461d43d8389bc"
+   ],
+   "status": "closed",
+   "funded_by_seller": false,
+   "matches_horizon": true
+  },
+  {
+   "channel": "CCZEZ2GQDOAHMQRZHDJB34OIVUQLKIX4RPB4CXYOJAQPKA5S3KQO7Z65",
+   "build": "3fa53981",
+   "funder": "GCFP5DGJJB3NZHLKILTFGBTOYBPNBO76XQBD6KD5O2PBYLRVLYH3K5W7",
+   "seller": "GDJ4QGG74C267NDEEW336KMEBFYN4I6ZDQCZRA5HBW6IZB7PDXDZIV7L",
+   "token": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+   "asset": "XLM",
+   "opened": "2026-12-29T17:22:46Z",
+   "open_tx": "699755fc55215b1ea199e66842db73b0eabb59987a5f0c112f87d1fa19e594f1",
+   "deposited": 1.0,
+   "paid": 0.0397815,
+   "last_paid": "2026-12-29T17:23:26Z",
+   "paid_txs": [
+    "44b397a5291b54baaf8c0503dd7c04577aea17011dd89b757184223e0a1cad39"
+   ],
+   "status": "closed",
+   "funded_by_seller": false,
+   "matches_horizon": true
+  },
+  {
+   "channel": "CDRQXYMMSAQ6ZKSSQBQOQ7YTJWXZ2RY6C6PPXAYDV5LHYCYFD42KIFNI",
+   "build": "3fa53981",
+   "funder": "GDOMOJIHNCBD753LUC42ALTSGLQHAW23Y245PGOA77BAAOHQLS4GVGN6",
+   "seller": "GCCOAGJL3W6CECCTJ5VL3WPWQSPM7WTGRNU2YYREXEVZIRNDM3DFKDKK",
+   "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+   "asset": "USDC",
+   "opened": "2026-12-29T17:22:21Z",
+   "open_tx": "ae7c2e3179357941660578aa7b4f070d79c301bc10dbf77119a7d379bfd7a194",
+   "deposited": 1.0,
+   "paid": 0.0390642,
+   "last_paid": "2026-12-29T17:47:01Z",
+   "paid_txs": [
+    "79eddb221647433ea8a0940b44fa6855a43dbcc243cef2f0e8e58492ac3f0d62"
+   ],
+   "status": "closed",
+   "funded_by_seller": false,
+   "matches_horizon": true
+  },
+  {
+   "channel": "CCXIKIUIPRAJAW2VS4ZX5GXOPA3Q57IQNEAPTXO2RT5V5HAEFW5PCAP3",
+   "build": "3fa53981",
+   "funder": "GCZ3ZP5NMJQAUS2XJKCJF2ZKY3A3JVQINFAB4KGJOYZWH3JKLPXR6KO4",
+   "seller": "GCCOAGJL3W6CECCTJ5VL3WPWQSPM7WTGRNU2YYREXEVZIRNDM3DFKDKK",
+   "token": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+   "asset": "XLM",
+   "opened": "2026-12-29T14:17:59Z",
+   "open_tx": "77ff4ba32f1fecc70e59c2008d98b2509ba1065ffebfc1154e9a34df10e3a8b0",
+   "deposited": 1.0,
+   "paid": 0.0397925,
+   "last_paid": "2026-12-29T14:18:34Z",
+   "paid_txs": [
+    "d63c71d68d69e7da5b1d96e8eed8d552d0e636106eaf420c21ab0fa00901d27b"
+   ],
+   "status": "closed",
+   "funded_by_seller": false,
+   "matches_horizon": true
+  },
   {
    "channel": "CAGXCPL5QHY4KDV3IJ4SOFGQKNO4NKUZRDQWKW2O46AIRMUCBS5JVDQE",
    "build": "3fa53981",
@@ -50,10 +538,12 @@
    "opened": "2026-12-29T13:24:49Z",
    "open_tx": "ac93872394d0aaf48414666043888038d9cc9be4d3327b0fd3708af033fc512b",
    "deposited": 1.0,
-   "paid": 0.0,
-   "last_paid": null,
-   "paid_txs": [],
-   "status": "open",
+   "paid": 0.0040668,
+   "last_paid": "2026-12-29T14:30:20Z",
+   "paid_txs": [
+    "544d18d651904aa8fd65a44579ca224d4f034112df8ab88a4405fa67887f8e99"
+   ],
+   "status": "closed",
    "funded_by_seller": false,
    "matches_horizon": true
   },
@@ -124,10 +614,12 @@
    "opened": "2026-12-29T03:38:33Z",
    "open_tx": "50311e3360f6028a493106d70077498c7217161d9b48cfe186362f2f2de401ec",
    "deposited": 0.5,
-   "paid": 0.0,
-   "last_paid": null,
-   "paid_txs": [],
-   "status": "open",
+   "paid": 4.32e-05,
+   "last_paid": "2026-12-29T13:53:24Z",
+   "paid_txs": [
+    "18f833e84c145e3963dcfbf8289659b58d0335d9f9008197c0892dd5fa3121fb"
+   ],
+   "status": "closing",
    "funded_by_seller": false,
    "matches_horizon": true
   },
@@ -2620,6 +3112,25 @@
    "matches_horizon": true
   },
   {
+   "channel": "CDPKH23QWWJGEUUESOISFI2GZR3BSKKQOWV7NA3RNLRHPCQXJOYJVK6E",
+   "build": "3fa53981",
+   "funder": "CBPMP27TZ67NOHW6PYRYZ2VEVJDZCQDBFVDXQZ7ONJSO6UNPWSJZWP7J",
+   "seller": "GCCOAGJL3W6CECCTJ5VL3WPWQSPM7WTGRNU2YYREXEVZIRNDM3DFKDKK",
+   "token": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+   "asset": "XLM",
+   "opened": null,
+   "open_tx": null,
+   "deposited": 0.0,
+   "paid": 0.0739049,
+   "last_paid": "2026-12-29T14:19:29Z",
+   "paid_txs": [
+    "517097753971d6a5341ec3ef1b84d42cf2dc8ce05d8e3d4ad7e1fb4016cc42c4"
+   ],
+   "status": "closed",
+   "funded_by_seller": false,
+   "matches_horizon": true
+  },
+  {
    "channel": "CDNGICCLAGAITFU63AR5BBROH477QWGFYRHZFVSWN765JIRBQ526IW6O",
    "build": "3fa53981",
    "funder": "CC3CO4KUMIWZDLN42D4IPB2MRAXNB37CBH64657ZF2WOW4DFRD7FBWHU",
@@ -2761,6 +3272,61 @@
    "paid_txs": [
     "44ebd4c1b61805c061cab282fba6c78df6c9c5664c9e39774ece029d26e0753a"
    ],
+   "status": "closed",
+   "funded_by_seller": false,
+   "matches_horizon": true
+  },
+  {
+   "channel": "CCXPCILBADBPBWGKRVADPOZY72I7GWKDN7N3FBPS3JDBRAMLOO45B55E",
+   "build": "3fa53981",
+   "funder": "CCS2UEWBOSPOZ2MMPFBFQ6HFYUG6CXQKDSRSYB6VAQVR7CNYEVHORY6A",
+   "seller": "GDJ4QGG74C267NDEEW336KMEBFYN4I6ZDQCZRA5HBW6IZB7PDXDZIV7L",
+   "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+   "asset": "USDC",
+   "opened": null,
+   "open_tx": null,
+   "deposited": 0.0,
+   "paid": 1.89e-05,
+   "last_paid": "2026-12-29T17:35:46Z",
+   "paid_txs": [
+    "fb88b7133fe340bd2d68c633d468babca616347d2d5dbeda875064423e7bf0b2"
+   ],
+   "status": "closed",
+   "funded_by_seller": false,
+   "matches_horizon": true
+  },
+  {
+   "channel": "CCWOIX4WR3EAE654PNXJBDUA3TPZMFEIFXREY5I63L4S5H2OHD4L5XGX",
+   "build": "3fa53981",
+   "funder": "CBWPNQHKVOZGPFKBBLNKHSRB5GS2MTCXJYUHTSM7AUEMN2DVL56L6KUZ",
+   "seller": "GDJ4QGG74C267NDEEW336KMEBFYN4I6ZDQCZRA5HBW6IZB7PDXDZIV7L",
+   "token": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+   "asset": "XLM",
+   "opened": null,
+   "open_tx": null,
+   "deposited": 0.0,
+   "paid": 0.0727694,
+   "last_paid": "2026-12-29T17:24:21Z",
+   "paid_txs": [
+    "09f33a424d4d094d2bb3fdb1b49f2ad36232129ab8ddda3527e7e139b8abe316"
+   ],
+   "status": "closed",
+   "funded_by_seller": false,
+   "matches_horizon": true
+  },
+  {
+   "channel": "CCKBICIJLDLCQSWAL7YXMJA7VKMFJPGVIZG7NKYUUNKD4V7TRC5XH7DU",
+   "build": "3fa53981",
+   "funder": "CCS2UEWBOSPOZ2MMPFBFQ6HFYUG6CXQKDSRSYB6VAQVR7CNYEVHORY6A",
+   "seller": "GDJ4QGG74C267NDEEW336KMEBFYN4I6ZDQCZRA5HBW6IZB7PDXDZIV7L",
+   "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+   "asset": "USDC",
+   "opened": null,
+   "open_tx": null,
+   "deposited": 0.0,
+   "paid": 0.0,
+   "last_paid": null,
+   "paid_txs": [],
    "status": "closed",
    "funded_by_seller": false,
    "matches_horizon": true

@@ -6,13 +6,43 @@
  ],
  "resources": [
   {
-   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/housing/global",
+   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/un/global-intel",
    "price_usdc": 0.03,
+   "description": null
+  },
+  {
+   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/vehicles/recalls",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/pharma/safety",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/corporate/filings",
+   "price_usdc": 0.03,
+   "description": null
+  },
+  {
+   "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/pqc/tls-check",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/pqc/readiness",
+   "price_usdc": 0.02,
    "description": null
   },
   {
    "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/crypto/gas-oracle",
    "price_usdc": 0.01,
+   "description": null
+  },
+  {
+   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/housing/global",
+   "price_usdc": 0.03,
    "description": null
   },
   {
@@ -43,11 +73,6 @@
   {
    "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/stellar/rwa-trust",
    "price_usdc": 0.02,
-   "description": null
-  },
-  {
-   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/space/global",
-   "price_usdc": 0.03,
    "description": null
   },
   {
@@ -201,11 +226,6 @@
    "description": null
   },
   {
-   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/energy/eu-grid",
-   "price_usdc": 0.03,
-   "description": null
-  },
-  {
    "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/energy/uk-grid",
    "price_usdc": 0.02,
    "description": null
@@ -226,7 +246,7 @@
    "description": null
   }
  ],
- "listed_endpoints": 44,
+ "listed_endpoints": 48,
  "payments": 4,
  "usdc": 0.09,
  "payers": 2,

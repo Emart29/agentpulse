@@ -28,20 +28,20 @@
   "sources": [
    "x402 Bazaar"
   ],
-  "listed_endpoints": 628,
-  "payments": 774,
-  "usdc": 4.456,
+  "listed_endpoints": 625,
+  "payments": 775,
+  "usdc": 4.457,
   "payers": 16,
   "relayed_share": 1.0,
   "classic_transfers_excluded": 1,
   "first_paid": "2026-07-04T14:52:48Z",
-  "last_paid": "2026-12-28T23:25:06Z",
+  "last_paid": "2026-12-29T20:49:34Z",
   "sample_txs": [
+   "27f634bec1030319a763e331c14b7ca2549eadedd9309c2d54356ec53b6b66c0",
    "d5c4a7b0acd89b03d8b9e75cda46a1e0c8d5a698c9abbfcf7363c3484ef82176",
    "fc6b6dd298a490fe0bdfddea3200c06bfbce710ab24055933fd5df9307962f2b",
    "97fa8481d45d41155e8b874e5a2a188e96c0e50bea4105d59d6ea63c1da78573",
-   "9dcc6d30983927527f806502a8cae24a79ab38b57f9dc2774d641d1550d7d8d0",
-   "682562ad12c00e1e4968857d65a2604809fded64e65323a7c43bd80dfee8309c"
+   "9dcc6d30983927527f806502a8cae24a79ab38b57f9dc2774d641d1550d7d8d0"
   ],
   "hosts": [
    "agent402.tools"
@@ -53,20 +53,20 @@
   "sources": [
    "x402 Bazaar"
   ],
-  "listed_endpoints": 1266,
-  "payments": 369,
-  "usdc": 0.942,
+  "listed_endpoints": 1267,
+  "payments": 371,
+  "usdc": 0.945,
   "payers": 5,
   "relayed_share": 1.0,
   "classic_transfers_excluded": 0,
   "first_paid": "2026-10-24T04:39:38Z",
-  "last_paid": "2026-12-29T10:03:07Z",
+  "last_paid": "2026-12-30T10:31:31Z",
   "sample_txs": [
+   "6cd78287ac44dc8eae804f84cb583376917a7ea6eb556ca9574d986b921aeb0e",
+   "12442c56c3174b7ecb62ca9112b9da2253e91f4f48e7875b8352a2fb24695132",
    "371c64e59b369139619a5f11fca4b9a06fce062b36ea407a5c4d6cfc8c7f2b5d",
    "b25ff64e17e4dd087c24a0f4486ed3390686765995d4ff43574e5c172a240688",
-   "d5336ce5d83cb291320e5eb281ad903babdce53394176dfb45d209f34fe45938",
-   "c5f045d3f7bcfeb66f7835e20ee666baf410f432bfdfce7000d924bd9198df62",
-   "cfe70706067d97031d1639f78c5c55547d9d666f2c1768aba939c1cb8d952499"
+   "d5336ce5d83cb291320e5eb281ad903babdce53394176dfb45d209f34fe45938"
   ],
   "hosts": [
    "api.chainmarket-api.workers.dev",
@@ -140,19 +140,19 @@
    "x402 Bazaar"
   ],
   "listed_endpoints": 5,
-  "payments": 22,
-  "usdc": 0.22,
+  "payments": 23,
+  "usdc": 0.23,
   "payers": 3,
   "relayed_share": 1.0,
   "classic_transfers_excluded": 72,
   "first_paid": "2026-10-26T10:32:48Z",
-  "last_paid": "2026-12-26T12:01:35Z",
+  "last_paid": "2026-12-30T10:30:51Z",
   "sample_txs": [
+   "8a3250797c78d86a281aefd12ae800fcc9b4ebeff26b4df0ee6f4aec9f85f5cb",
    "7ef8b1e41742cf6d6b79f8ffb4b4f54931ba5083a954a886b14286070d2a31f9",
    "b452e5d696751f4975c69cbf496f692bedf10d3ae2e78b9d8949f4b8f7883bf3",
    "5dfb951b82d925e54120c3bbb540725c5f70c7a7ff68285fc11b3ab7b622e622",
-   "1e306be9b9f6c6942d810cf01b66d02b159ffca044ef4ebabf5ee57552ac309d",
-   "f438ed2876de58461acab322fd6ac9ac31e81b2f2b15a147160541d088c04d28"
+   "1e306be9b9f6c6942d810cf01b66d02b159ffca044ef4ebabf5ee57552ac309d"
   ],
   "hosts": [
    "agentpay.tools"
@@ -239,7 +239,7 @@
   "sources": [
    "x402 Bazaar"
   ],
-  "listed_endpoints": 44,
+  "listed_endpoints": 48,
   "payments": 4,
   "usdc": 0.09,
   "payers": 2,
