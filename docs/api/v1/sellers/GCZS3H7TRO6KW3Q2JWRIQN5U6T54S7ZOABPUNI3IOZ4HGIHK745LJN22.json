@@ -6,6 +6,21 @@
  ],
  "resources": [
   {
+   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/central-banks/global",
+   "price_usdc": 0.03,
+   "description": null
+  },
+  {
+   "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/reserves/bullion",
+   "price_usdc": 0.03,
+   "description": null
+  },
+  {
+   "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/payments/iso20022-validate",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
    "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/un/global-intel",
    "price_usdc": 0.03,
    "description": null
@@ -246,7 +261,7 @@
    "description": null
   }
  ],
- "listed_endpoints": 48,
+ "listed_endpoints": 51,
  "payments": 4,
  "usdc": 0.09,
  "payers": 2,

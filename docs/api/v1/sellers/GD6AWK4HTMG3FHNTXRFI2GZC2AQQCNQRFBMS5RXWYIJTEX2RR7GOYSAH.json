@@ -101,6 +101,11 @@
    "description": null
   },
   {
+   "url": "https://api.vextorium.com/v1/loan-calculator",
+   "price_usdc": 0.004,
+   "description": null
+  },
+  {
    "url": "https://api.vextorium.com/v1/url-redirects",
    "price_usdc": 0.005,
    "description": null
@@ -847,11 +852,6 @@
   },
   {
    "url": "https://api.vextorium.com/v1/perp-calculator",
-   "price_usdc": 0.004,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/loan-calculator",
    "price_usdc": 0.004,
    "description": null
   },

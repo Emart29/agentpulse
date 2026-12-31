@@ -46,32 +46,32 @@
    "description": null
   },
   {
+   "url": "https://api.carbon-cashmere.de/v1/btc-derivatives/fee-curve",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/btc-derivatives/mempool-pressure",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/btc-derivatives/ordinals-flow",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/registration-cost-history",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
    "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/subnet/:netuid/emission-trend",
    "price_usdc": 0.02,
    "description": null
   },
   {
    "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/alpha-price-history/:netuid",
-   "price_usdc": 0.02,
-   "description": null
-  },
-  {
-   "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/subnet/:netuid/validators",
-   "price_usdc": 0.02,
-   "description": null
-  },
-  {
-   "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/subnet/:netuid",
-   "price_usdc": 0.02,
-   "description": null
-  },
-  {
-   "url": "https://api.carbon-cashmere.de/v1/subtensor-derivatives/block-metrics",
-   "price_usdc": 0.02,
-   "description": null
-  },
-  {
-   "url": "https://api.carbon-cashmere.de/v1/kaspa-derivatives/recent-blocks",
    "price_usdc": 0.02,
    "description": null
   },
@@ -211,22 +211,22 @@
    "description": null
   },
   {
-   "url": "https://api.carbon-cashmere.de/v1/btc-derivatives/fee-curve",
+   "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/subnet/:netuid/validators",
    "price_usdc": 0.02,
    "description": null
   },
   {
-   "url": "https://api.carbon-cashmere.de/v1/btc-derivatives/mempool-pressure",
+   "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/subnet/:netuid",
    "price_usdc": 0.02,
    "description": null
   },
   {
-   "url": "https://api.carbon-cashmere.de/v1/btc-derivatives/ordinals-flow",
+   "url": "https://api.carbon-cashmere.de/v1/subtensor-derivatives/block-metrics",
    "price_usdc": 0.02,
    "description": null
   },
   {
-   "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/registration-cost-history",
+   "url": "https://api.carbon-cashmere.de/v1/kaspa-derivatives/recent-blocks",
    "price_usdc": 0.02,
    "description": null
   }

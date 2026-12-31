@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T12:51:39+00:00",
+ "generated_at": "2026-12-31T13:06:02+00:00",
  "source": "https://github.com/stellar-experimental/one-way-channel",
  "summary": {
   "opened": 187,
@@ -619,7 +619,7 @@
    "paid_txs": [
     "18f833e84c145e3963dcfbf8289659b58d0335d9f9008197c0892dd5fa3121fb"
    ],
-   "status": "closing",
+   "status": "closed",
    "funded_by_seller": false,
    "matches_horizon": true
   },

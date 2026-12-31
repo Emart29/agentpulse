@@ -36,11 +36,6 @@
    "description": null
   },
   {
-   "url": "https://agent402.tools/api/perp-basis",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
    "url": "https://agent402.tools/v1/metered/responses",
    "price_usdc": 0.007528,
    "description": null
@@ -91,13 +86,13 @@
    "description": null
   },
   {
-   "url": "https://agent402.tools/api/render",
-   "price_usdc": 0.003,
+   "url": "https://agent402.tools/api/search",
+   "price_usdc": 0.009,
    "description": null
   },
   {
-   "url": "https://agent402.tools/api/search",
-   "price_usdc": 0.009,
+   "url": "https://agent402.tools/api/render",
+   "price_usdc": 0.003,
    "description": null
   },
   {
@@ -111,13 +106,13 @@
    "description": null
   },
   {
-   "url": "https://agent402.tools/v1/nano/responses",
-   "price_usdc": 0.003,
+   "url": "https://agent402.tools/api/random",
+   "price_usdc": 0.001,
    "description": null
   },
   {
-   "url": "https://agent402.tools/api/skill/crypto-dossier",
-   "price_usdc": 0.027,
+   "url": "https://agent402.tools/v1/nano/responses",
+   "price_usdc": 0.003,
    "description": null
   },
   {
@@ -141,8 +136,8 @@
    "description": null
   },
   {
-   "url": "https://agent402.tools/api/random",
-   "price_usdc": 0.001,
+   "url": "https://agent402.tools/api/perp-basis",
+   "price_usdc": 0.002,
    "description": null
   },
   {
@@ -156,16 +151,6 @@
    "description": null
   },
   {
-   "url": "https://agent402.tools/api/wallet-pnl",
-   "price_usdc": 0.009,
-   "description": null
-  },
-  {
-   "url": "https://agent402.tools/api/stablecoin-peg",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
    "url": "https://agent402.tools/v1/ipo-report",
    "price_usdc": 0.05,
    "description": null
@@ -173,6 +158,11 @@
   {
    "url": "https://agent402.tools/api/time",
    "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/stablecoin-peg",
+   "price_usdc": 0.003,
    "description": null
   },
   {
@@ -188,11 +178,6 @@
   {
    "url": "https://agent402.tools/api/image-describe",
    "price_usdc": 0.01,
-   "description": null
-  },
-  {
-   "url": "https://agent402.tools/api/wallet-positions",
-   "price_usdc": 0.004,
    "description": null
   },
   {
@@ -221,13 +206,18 @@
    "description": null
   },
   {
-   "url": "https://agent402.tools/api/company-financials",
-   "price_usdc": 0.015,
+   "url": "https://agent402.tools/api/duration",
+   "price_usdc": 0.001,
    "description": null
   },
   {
-   "url": "https://agent402.tools/api/seller-dossier",
-   "price_usdc": 0.05,
+   "url": "https://agent402.tools/api/company-registry",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/company-financials",
+   "price_usdc": 0.015,
    "description": null
   },
   {
@@ -236,18 +226,8 @@
    "description": null
   },
   {
-   "url": "https://agent402.tools/api/duration",
-   "price_usdc": 0.001,
-   "description": null
-  },
-  {
-   "url": "https://agent402.tools/api/stock-token-price",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
-   "url": "https://agent402.tools/api/company-registry",
-   "price_usdc": 0.003,
+   "url": "https://agent402.tools/api/skill/crypto-dossier",
+   "price_usdc": 0.027,
    "description": null
   },
   {
@@ -286,6 +266,11 @@
    "description": null
   },
   {
+   "url": "https://agent402.tools/api/json-diff",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
    "url": "https://agent402.tools/api/epoch-convert",
    "price_usdc": 0.001,
    "description": null
@@ -301,22 +286,17 @@
    "description": null
   },
   {
+   "url": "https://agent402.tools/api/calc",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
    "url": "https://agent402.tools/api/degree-days-calc",
    "price_usdc": 0.001,
    "description": null
   },
   {
-   "url": "https://agent402.tools/api/json-diff",
-   "price_usdc": 0.001,
-   "description": null
-  },
-  {
    "url": "https://agent402.tools/api/isbn-validate",
-   "price_usdc": 0.001,
-   "description": null
-  },
-  {
-   "url": "https://agent402.tools/api/calc",
    "price_usdc": 0.001,
    "description": null
   },
@@ -576,6 +556,11 @@
    "description": null
   },
   {
+   "url": "https://agent402.tools/api/fx-rate",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
    "url": "https://agent402.tools/api/weather-history",
    "price_usdc": 0.002,
    "description": null
@@ -583,11 +568,6 @@
   {
    "url": "https://agent402.tools/api/image-gen",
    "price_usdc": 0.03,
-   "description": null
-  },
-  {
-   "url": "https://agent402.tools/api/fx-rate",
-   "price_usdc": 0.001,
    "description": null
   },
   {
@@ -606,13 +586,13 @@
    "description": null
   },
   {
-   "url": "https://agent402.tools/api/x-search-recent",
-   "price_usdc": 0.08,
+   "url": "https://agent402.tools/api/wallet-pnl",
+   "price_usdc": 0.009,
    "description": null
   },
   {
-   "url": "https://agent402.tools/api/token-top-traders",
-   "price_usdc": 0.01,
+   "url": "https://agent402.tools/api/x-search-recent",
+   "price_usdc": 0.08,
    "description": null
   },
   {
@@ -623,6 +603,11 @@
   {
    "url": "https://agent402.tools/api/onchain-sql",
    "price_usdc": 0.03,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/perp-signal",
+   "price_usdc": 0.006,
    "description": null
   },
   {
@@ -638,11 +623,6 @@
   {
    "url": "https://agent402.tools/api/funding-screener",
    "price_usdc": 0.005,
-   "description": null
-  },
-  {
-   "url": "https://agent402.tools/api/perp-signal",
-   "price_usdc": 0.006,
    "description": null
   },
   {
@@ -677,6 +657,11 @@
   },
   {
    "url": "https://agent402.tools/api/wind-power-forecast",
+   "price_usdc": 0.004,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/wallet-positions",
    "price_usdc": 0.004,
    "description": null
   },
@@ -741,6 +726,11 @@
    "description": null
   },
   {
+   "url": "https://agent402.tools/api/stock-token-price",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
    "url": "https://agent402.tools/api/uk-company",
    "price_usdc": 0.003,
    "description": null
@@ -768,6 +758,11 @@
   {
    "url": "https://agent402.tools/v1/chat/completions",
    "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/dmarc-check",
+   "price_usdc": 0.001,
    "description": null
   },
   {
@@ -801,12 +796,17 @@
    "description": null
   },
   {
+   "url": "https://agent402.tools/api/leap-year",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
    "url": "https://agent402.tools/api/transcribe",
    "price_usdc": 0.02,
    "description": null
   },
   {
-   "url": "https://agent402.tools/api/leap-year",
+   "url": "https://agent402.tools/api/sort-lines",
    "price_usdc": 0.001,
    "description": null
   },
@@ -816,7 +816,17 @@
    "description": null
   },
   {
-   "url": "https://agent402.tools/api/sort-lines",
+   "url": "https://agent402.tools/api/seller-dossier",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/truncate",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/effective-annual-rate",
    "price_usdc": 0.001,
    "description": null
   },
@@ -856,26 +866,6 @@
    "description": null
   },
   {
-   "url": "https://agent402.tools/api/truncate",
-   "price_usdc": 0.001,
-   "description": null
-  },
-  {
-   "url": "https://agent402.tools/api/effective-annual-rate",
-   "price_usdc": 0.001,
-   "description": null
-  },
-  {
-   "url": "https://agent402.tools/api/answer",
-   "price_usdc": 0.08,
-   "description": null
-  },
-  {
-   "url": "https://agent402.tools/api/gas-snapshot",
-   "price_usdc": 0.001,
-   "description": null
-  },
-  {
    "url": "https://agent402.tools/api/crc32",
    "price_usdc": 0.001,
    "description": null
@@ -887,6 +877,16 @@
   },
   {
    "url": "https://agent402.tools/api/time-convert",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/answer",
+   "price_usdc": 0.08,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/gas-snapshot",
    "price_usdc": 0.001,
    "description": null
   },
@@ -992,16 +992,6 @@
   },
   {
    "url": "https://agent402.tools/api/treasury-yield-history",
-   "price_usdc": 0.005,
-   "description": null
-  },
-  {
-   "url": "https://agent402.tools/api/pdf-summarize",
-   "price_usdc": 0.03,
-   "description": null
-  },
-  {
-   "url": "https://agent402.tools/api/edgar-recent-ipos",
    "price_usdc": 0.005,
    "description": null
   },
@@ -1476,11 +1466,6 @@
    "description": null
   },
   {
-   "url": "https://agent402.tools/api/stock-token-history",
-   "price_usdc": 0.002,
-   "description": null
-  },
-  {
    "url": "https://agent402.tools/api/settlement-calendar",
    "price_usdc": 0.002,
    "description": null
@@ -1608,11 +1593,6 @@
   {
    "url": "https://agent402.tools/api/edgar-search",
    "price_usdc": 0.005,
-   "description": null
-  },
-  {
-   "url": "https://agent402.tools/api/bestsellers",
-   "price_usdc": 0.05,
    "description": null
   },
   {
@@ -1771,6 +1751,11 @@
    "description": null
   },
   {
+   "url": "https://agent402.tools/api/stock-token-history",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
    "url": "https://agent402.tools/api/uk-company-search",
    "price_usdc": 0.003,
    "description": null
@@ -1793,6 +1778,11 @@
   {
    "url": "https://agent402.tools/api/name-records",
    "price_usdc": 0.005,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/token-top-traders",
+   "price_usdc": 0.01,
    "description": null
   },
   {
@@ -1848,6 +1838,31 @@
   {
    "url": "https://agent402.tools/api/x-tweet",
    "price_usdc": 0.008,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/tx-simulate",
+   "price_usdc": 0.004,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/contract-code",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/skill/seo-audit",
+   "price_usdc": 0.008,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/v1/audio/transcriptions",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://agent402.tools/api/x-user-tweets",
+   "price_usdc": 0.088,
    "description": null
   },
   {
@@ -2073,11 +2088,6 @@
   {
    "url": "https://agent402.tools/api/skill/text-hygiene",
    "price_usdc": 0.009,
-   "description": null
-  },
-  {
-   "url": "https://agent402.tools/api/dmarc-check",
-   "price_usdc": 0.001,
    "description": null
   },
   {
@@ -2846,6 +2856,11 @@
    "description": null
   },
   {
+   "url": "https://agent402.tools/api/bestsellers",
+   "price_usdc": 0.05,
+   "description": null
+  },
+  {
    "url": "https://agent402.tools/api/route/execute-plus",
    "price_usdc": 0.05,
    "description": null
@@ -3131,14 +3146,14 @@
    "description": null
   }
  ],
- "listed_endpoints": 625,
- "payments": 775,
- "usdc": 4.457,
+ "listed_endpoints": 628,
+ "payments": 778,
+ "usdc": 4.46,
  "payers": 16,
  "relayed_share": 1.0,
  "classic_transfers_excluded": 1,
  "first_paid": "2026-07-04T14:52:48Z",
- "last_paid": "2026-12-29T20:49:34Z",
+ "last_paid": "2026-12-31T10:32:25Z",
  "daily": {
   "2026-07-04": 1,
   "2026-07-08": 7,
@@ -3308,13 +3323,15 @@
   "2026-12-26": 6,
   "2026-12-27": 3,
   "2026-12-28": 3,
-  "2026-12-29": 1
+  "2026-12-29": 1,
+  "2026-12-30": 2,
+  "2026-12-31": 1
  },
  "sample_txs": [
+  "7ebedc905183724baae745a104e9fe0b2d1175f8d855dd4af4c259f894b0029d",
+  "155010c577f21849f869f1377d0399ca7adacffe83103af499fe249ce9de19ae",
+  "082c988962251ab441554e128123197f231e0dd2f1b85e57482ff6f3294a77e2",
   "27f634bec1030319a763e331c14b7ca2549eadedd9309c2d54356ec53b6b66c0",
-  "d5c4a7b0acd89b03d8b9e75cda46a1e0c8d5a698c9abbfcf7363c3484ef82176",
-  "fc6b6dd298a490fe0bdfddea3200c06bfbce710ab24055933fd5df9307962f2b",
-  "97fa8481d45d41155e8b874e5a2a188e96c0e50bea4105d59d6ea63c1da78573",
-  "9dcc6d30983927527f806502a8cae24a79ab38b57f9dc2774d641d1550d7d8d0"
+  "d5c4a7b0acd89b03d8b9e75cda46a1e0c8d5a698c9abbfcf7363c3484ef82176"
  ]
 }
