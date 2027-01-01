@@ -26,17 +26,17 @@
    "description": null
   },
   {
-   "url": "https://x402-doctor.fizzl.eu/api/v1/preflight/deep",
-   "price_usdc": 0.01,
-   "description": null
-  },
-  {
    "url": "https://presign-guard.fizzl.eu/v1/injection",
    "price_usdc": 0.01,
    "description": null
   },
   {
    "url": "https://presign-guard.fizzl.eu/v1/check",
+   "price_usdc": 0.01,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/preflight/deep",
    "price_usdc": 0.01,
    "description": null
   },

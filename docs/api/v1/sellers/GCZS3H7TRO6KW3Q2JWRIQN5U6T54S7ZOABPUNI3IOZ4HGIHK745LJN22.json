@@ -6,6 +6,16 @@
  ],
  "resources": [
   {
+   "url": "https://os.overloadstudio.ca/api/v1/crypto/stablecoin-health",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://os.overloadstudio.ca/api/v1/pqc/tls-check",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
    "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/central-banks/global",
    "price_usdc": 0.03,
    "description": null
@@ -261,19 +271,21 @@
    "description": null
   }
  ],
- "listed_endpoints": 51,
- "payments": 4,
- "usdc": 0.09,
+ "listed_endpoints": 53,
+ "payments": 5,
+ "usdc": 0.11,
  "payers": 2,
  "relayed_share": 1.0,
  "classic_transfers_excluded": 2,
  "first_paid": "2026-12-28T06:01:53Z",
- "last_paid": "2026-12-29T10:02:52Z",
+ "last_paid": "2027-01-01T10:02:48Z",
  "daily": {
   "2026-12-28": 3,
-  "2026-12-29": 1
+  "2026-12-29": 1,
+  "2027-01-01": 1
  },
  "sample_txs": [
+  "6f8b0af13a45af7067c936d85ea5a61d2178a285840e371b9bf6ec6ab87ee444",
   "76c64a8da72b2bf3accb618092585279233e8f75de8b7c23eed9914a9f14cee5",
   "dfcd8513cabd82628fcea349f68ebb06dca816f93a848e2a8aa8fed296aa01fd",
   "19f6467ed13c31ed0c6ba3904e105df3c9017a94023ae250fb701375d6543275",

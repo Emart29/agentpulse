@@ -11,14 +11,14 @@
    "description": "AgentPay verified_route"
   },
   {
-   "url": "https://agentpay.tools/tools/pre_trade_check/call",
-   "price_usdc": 0.01,
-   "description": "AgentPay pre_trade_check"
-  },
-  {
    "url": "https://agentpay.tools/tools/sbtc_peg/call",
    "price_usdc": 0.01,
    "description": "AgentPay sbtc_peg"
+  },
+  {
+   "url": "https://agentpay.tools/tools/pre_trade_check/call",
+   "price_usdc": 0.01,
+   "description": "AgentPay pre_trade_check"
   },
   {
    "url": "https://agentpay.tools/tools/funding_spread/call",
