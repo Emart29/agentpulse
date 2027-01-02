@@ -269,9 +269,19 @@
    "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/energy/us-grid",
    "price_usdc": 0.03,
    "description": null
+  },
+  {
+   "url": "https://os.overloadstudio.ca/api/v1/crypto/protocol-risk",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://os.overloadstudio.ca/api/v1/pharma/safety",
+   "price_usdc": 0.02,
+   "description": null
   }
  ],
- "listed_endpoints": 53,
+ "listed_endpoints": 55,
  "payments": 5,
  "usdc": 0.11,
  "payers": 2,

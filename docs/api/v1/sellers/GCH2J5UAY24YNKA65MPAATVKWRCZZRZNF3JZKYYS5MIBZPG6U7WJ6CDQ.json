@@ -6,23 +6,23 @@
  ],
  "resources": [
   {
-   "url": "https://x402-doctor.fizzl.eu/api/v1/preflight",
-   "price_usdc": 0.001,
-   "description": null
-  },
-  {
    "url": "https://presign-guard.fizzl.eu/v1/token",
    "price_usdc": 0.01,
    "description": null
   },
   {
-   "url": "https://x402-doctor.fizzl.eu/api/v1/diagnose",
-   "price_usdc": 0.01,
+   "url": "https://x402-doctor.fizzl.eu/api/v1/preflight",
+   "price_usdc": 0.001,
    "description": null
   },
   {
    "url": "https://ichimoku-signal.fizzl.eu/signal/:pair",
    "price_usdc": 0.01,
+   "description": null
+  },
+  {
+   "url": "https://presign-guard.fizzl.eu/v1/approvals",
+   "price_usdc": 0.02,
    "description": null
   },
   {
@@ -32,11 +32,6 @@
   },
   {
    "url": "https://presign-guard.fizzl.eu/v1/check",
-   "price_usdc": 0.01,
-   "description": null
-  },
-  {
-   "url": "https://x402-doctor.fizzl.eu/api/v1/preflight/deep",
    "price_usdc": 0.01,
    "description": null
   },
@@ -71,16 +66,6 @@
    "description": null
   },
   {
-   "url": "https://x402-doctor.fizzl.eu/api/v1/seller-check",
-   "price_usdc": 0.001,
-   "description": null
-  },
-  {
-   "url": "https://x402-doctor.fizzl.eu/api/v1/x402-preflight",
-   "price_usdc": 0.001,
-   "description": null
-  },
-  {
    "url": "https://ichimoku-signal.fizzl.eu/watch",
    "price_usdc": 0.05,
    "description": null
@@ -101,8 +86,78 @@
    "description": null
   },
   {
-   "url": "https://presign-guard.fizzl.eu/v1/approvals",
-   "price_usdc": 0.02,
+   "url": "https://ichimoku-signal.fizzl.eu/signals/:pair",
+   "price_usdc": 0.15,
+   "description": null
+  },
+  {
+   "url": "https://presign-guard.fizzl.eu/v1/check/explain",
+   "price_usdc": 0.03,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/diagnose",
+   "price_usdc": 0.01,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/preflight/deep",
+   "price_usdc": 0.01,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/werkdagen-nl",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/werkdagen-be",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/tool-answer-check",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/semver-range-check",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/bm25-rank",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/iban-nl",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/btw-nl",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/postcode-nl",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/telefoon-nl",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/seller-check",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/x402-preflight",
+   "price_usdc": 0.001,
    "description": null
   },
   {
@@ -116,37 +171,572 @@
    "description": null
   },
   {
-   "url": "https://ichimoku-signal.fizzl.eu/signals/:pair",
-   "price_usdc": 0.15,
-   "description": null
-  },
-  {
-   "url": "https://presign-guard.fizzl.eu/v1/check/explain",
-   "price_usdc": 0.03,
-   "description": null
-  },
-  {
    "url": "https://x402-doctor.fizzl.eu/api/v1/fix",
    "price_usdc": 0.05,
    "description": null
   },
   {
-   "url": "https://buy.fizzl.eu/v1/find-and-buy-api",
-   "price_usdc": 0.02,
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/xrpl-amount-convert",
+   "price_usdc": 0.001,
    "description": null
   },
   {
-   "url": "https://ichimoku-signal.fizzl.eu/setup/:pair",
-   "price_usdc": 0.1,
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/xlm-memo-ref",
+   "price_usdc": 0.001,
    "description": null
   },
   {
-   "url": "https://ichimoku-signal.fizzl.eu/scan",
-   "price_usdc": 0.1,
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/xlm-address-check",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/wcag-contrast",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/trade-id-check",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/token-units",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/postcode-world",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/postcode-be",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/post-length-x-bluesky",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/phone-check",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/kvk-rsin-check",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/keyphrase-yake",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/kenteken-nl",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/jsonpath-query",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/invisible-chars-scan",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/iban-check",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/fediverse-handle-check",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/erc20-calldata-decode",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/ens-name-check",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/email-auth-check",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/cron-next-runs",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/colour-convert",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/chain-address-detect",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/ccd-ref-check",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/btc-address-check",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/bsn-check-nl",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/vat-deadline-nl",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/robots-check",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/mustache-render",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/json-diff-patch",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/csp-grade",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/xrpl-tx-ref",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/xrpl-tx-decode",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/xrpl-address-check",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/xlm-tx-decode",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/xlm-amount-convert",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/x402-payment-verify",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/x402-header-decode",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/vat-id-check",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/vakantiegeld-nl",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/utm-links",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/uniswap-v3-quote",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/tz-convert",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/tool-definition-check",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/thread-split",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/text-diff",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/text-chunk",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/subtitle-convert",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/string-similarity",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/spdx-expression",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/sol-tx-decode",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/sol-ref-check",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/sol-mint-check",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/sol-amount-convert",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/sol-address-check",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/smpte-timecode",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/sepa-payment-file-check",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/security-txt-check",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/rrule-next-dates",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/rijksregister-be",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/retrieval-metrics",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/rank-fusion",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/psbt-decode",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/post-entities",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/payment-reference-check",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/near-duplicate-groups",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/money-format",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/merkle-claim-check",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/mcp-tool-lint",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/late-payment-interest-eu",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/kor-check-nl",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/jwt-inspect",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/json-repair",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/incassokosten-nl",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/gs1-barcode-parse",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/gitignore-match",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/fiscal-calendar",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/evm-tx-decode",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/evm-contract-address",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/evm-chain-facts",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/evm-abi-codec",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/erc4337-userop-check",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/epc-qr-payment",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/en16931-totals-check",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/eip7702-auth-check",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/eip712-explain",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/depreciation-schedule",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/cvss-score",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/coupon-schedule",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/country-locale-facts",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/conventional-commit-check",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/codeowners-match",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/ccd-x402-terms-check",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/ccd-tx-decode",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/ccd-plt-check",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/ccd-memo-codec",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/ccd-id-statement",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/ccd-amount-convert",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/ccd-agent-card-hash",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/ccd-address-check",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/business-days-world",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/btc-tx-decode",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/bolt11-decode",
+   "price_usdc": 0.002,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/bewaarplicht-nl",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/bank-account-check",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/answer-score",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/algo-tx-ref",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/algo-amount-convert",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/algo-address-check",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/address-format-world",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/accrued-interest",
+   "price_usdc": 0.001,
+   "description": null
+  },
+  {
+   "url": "https://x402-doctor.fizzl.eu/api/v1/tool/a2a-card-check",
+   "price_usdc": 0.001,
    "description": null
   }
  ],
- "listed_endpoints": 28,
+ "listed_endpoints": 146,
  "payments": 77,
  "usdc": 1.127,
  "payers": 4,

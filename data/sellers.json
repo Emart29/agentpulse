@@ -191,6 +191,11 @@
     "description": null
    },
    {
+    "url": "https://agent402.tools/api/company-financials",
+    "price_usdc": 0.015,
+    "description": null
+   },
+   {
     "url": "https://agent402.tools/v1/nano/chat/completions",
     "price_usdc": 0.003,
     "description": null
@@ -203,11 +208,6 @@
    {
     "url": "https://agent402.tools/v1/metered/responses",
     "price_usdc": 0.007528,
-    "description": null
-   },
-   {
-    "url": "https://agent402.tools/api/company-financials",
-    "price_usdc": 0.015,
     "description": null
    },
    {
@@ -236,13 +236,18 @@
     "description": null
    },
    {
+    "url": "https://agent402.tools/api/tts",
+    "price_usdc": 0.007,
+    "description": null
+   },
+   {
     "url": "https://agent402.tools/api/edgar-filings",
     "price_usdc": 0.003,
     "description": null
    },
    {
-    "url": "https://agent402.tools/api/tts",
-    "price_usdc": 0.007,
+    "url": "https://agent402.tools/api/crypto-price",
+    "price_usdc": 0.001,
     "description": null
    },
    {
@@ -271,13 +276,13 @@
     "description": null
    },
    {
-    "url": "https://agent402.tools/api/treasury-yield-curve",
-    "price_usdc": 0.001,
+    "url": "https://agent402.tools/v1/nano/responses",
+    "price_usdc": 0.003,
     "description": null
    },
    {
-    "url": "https://agent402.tools/v1/nano/responses",
-    "price_usdc": 0.003,
+    "url": "https://agent402.tools/api/treasury-yield-curve",
+    "price_usdc": 0.001,
     "description": null
    },
    {
@@ -297,6 +302,11 @@
    },
    {
     "url": "https://agent402.tools/v1/rerank",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/v1/embeddings",
     "price_usdc": 0.002,
     "description": null
    },
@@ -336,18 +346,8 @@
     "description": null
    },
    {
-    "url": "https://agent402.tools/api/crypto-price",
+    "url": "https://agent402.tools/api/fx-rate",
     "price_usdc": 0.001,
-    "description": null
-   },
-   {
-    "url": "https://agent402.tools/api/image-describe",
-    "price_usdc": 0.01,
-    "description": null
-   },
-   {
-    "url": "https://agent402.tools/api/summarize",
-    "price_usdc": 0.009,
     "description": null
    },
    {
@@ -366,17 +366,17 @@
     "description": null
    },
    {
+    "url": "https://agent402.tools/api/image-describe",
+    "price_usdc": 0.01,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/api/summarize",
+    "price_usdc": 0.009,
+    "description": null
+   },
+   {
     "url": "https://agent402.tools/v1/nano/messages",
-    "price_usdc": 0.003,
-    "description": null
-   },
-   {
-    "url": "https://agent402.tools/api/duration",
-    "price_usdc": 0.001,
-    "description": null
-   },
-   {
-    "url": "https://agent402.tools/api/company-registry",
     "price_usdc": 0.003,
     "description": null
    },
@@ -391,12 +391,22 @@
     "description": null
    },
    {
-    "url": "https://agent402.tools/v1/embeddings",
-    "price_usdc": 0.002,
+    "url": "https://agent402.tools/v1/audio/speech",
+    "price_usdc": 0.06,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/v1/images/generations",
+    "price_usdc": 0.08,
     "description": null
    },
    {
     "url": "https://agent402.tools/api/vin-decode",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/api/duration",
     "price_usdc": 0.001,
     "description": null
    },
@@ -413,6 +423,11 @@
    {
     "url": "https://agent402.tools/api/password-strength",
     "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/api/company-registry",
+    "price_usdc": 0.003,
     "description": null
    },
    {
@@ -452,11 +467,6 @@
    },
    {
     "url": "https://agent402.tools/api/isbn-validate",
-    "price_usdc": 0.001,
-    "description": null
-   },
-   {
-    "url": "https://agent402.tools/api/fx-rate",
     "price_usdc": 0.001,
     "description": null
    },
@@ -506,13 +516,13 @@
     "description": null
    },
    {
-    "url": "https://agent402.tools/api/action-gate",
-    "price_usdc": 0.01,
+    "url": "https://agent402.tools/api/age",
+    "price_usdc": 0.001,
     "description": null
    },
    {
-    "url": "https://agent402.tools/api/age",
-    "price_usdc": 0.001,
+    "url": "https://agent402.tools/api/action-gate",
+    "price_usdc": 0.01,
     "description": null
    },
    {
@@ -591,17 +601,12 @@
     "description": null
    },
    {
-    "url": "https://agent402.tools/api/unit-convert",
-    "price_usdc": 0.001,
-    "description": null
-   },
-   {
     "url": "https://agent402.tools/api/add-time",
     "price_usdc": 0.001,
     "description": null
    },
    {
-    "url": "https://agent402.tools/api/password",
+    "url": "https://agent402.tools/api/unit-convert",
     "price_usdc": 0.001,
     "description": null
    },
@@ -622,6 +627,11 @@
    },
    {
     "url": "https://agent402.tools/api/wmo-weather-code",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/api/password",
     "price_usdc": 0.001,
     "description": null
    },
@@ -661,11 +671,6 @@
     "description": null
    },
    {
-    "url": "https://agent402.tools/api/lorem",
-    "price_usdc": 0.001,
-    "description": null
-   },
-   {
     "url": "https://agent402.tools/api/heat-index-calc",
     "price_usdc": 0.001,
     "description": null
@@ -676,7 +681,7 @@
     "description": null
    },
    {
-    "url": "https://agent402.tools/api/earthquakes",
+    "url": "https://agent402.tools/api/lorem",
     "price_usdc": 0.001,
     "description": null
    },
@@ -687,6 +692,11 @@
    },
    {
     "url": "https://agent402.tools/api/openapi-security-summary",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/api/earthquakes",
     "price_usdc": 0.001,
     "description": null
    },
@@ -726,6 +736,11 @@
     "description": null
    },
    {
+    "url": "https://agent402.tools/api/official-site",
+    "price_usdc": 0.014,
+    "description": null
+   },
+   {
     "url": "https://agent402.tools/api/image-gen",
     "price_usdc": 0.03,
     "description": null
@@ -743,11 +758,6 @@
    {
     "url": "https://agent402.tools/api/x-search-recent",
     "price_usdc": 0.08,
-    "description": null
-   },
-   {
-    "url": "https://agent402.tools/api/official-site",
-    "price_usdc": 0.014,
     "description": null
    },
    {
@@ -916,8 +926,8 @@
     "description": null
    },
    {
-    "url": "https://agent402.tools/api/lei-lookup",
-    "price_usdc": 0.002,
+    "url": "https://agent402.tools/api/meta",
+    "price_usdc": 0.001,
     "description": null
    },
    {
@@ -931,18 +941,13 @@
     "description": null
    },
    {
-    "url": "https://agent402.tools/api/leap-year",
-    "price_usdc": 0.001,
-    "description": null
-   },
-   {
     "url": "https://agent402.tools/api/transcribe",
     "price_usdc": 0.02,
     "description": null
    },
    {
-    "url": "https://agent402.tools/api/sort-lines",
-    "price_usdc": 0.001,
+    "url": "https://agent402.tools/api/lei-lookup",
+    "price_usdc": 0.002,
     "description": null
    },
    {
@@ -956,12 +961,7 @@
     "description": null
    },
    {
-    "url": "https://agent402.tools/api/truncate",
-    "price_usdc": 0.001,
-    "description": null
-   },
-   {
-    "url": "https://agent402.tools/api/effective-annual-rate",
+    "url": "https://agent402.tools/api/leap-year",
     "price_usdc": 0.001,
     "description": null
    },
@@ -981,16 +981,6 @@
     "description": null
    },
    {
-    "url": "https://agent402.tools/v1/audio/speech",
-    "price_usdc": 0.06,
-    "description": null
-   },
-   {
-    "url": "https://agent402.tools/v1/images/generations",
-    "price_usdc": 0.08,
-    "description": null
-   },
-   {
     "url": "https://agent402.tools/api/media-info",
     "price_usdc": 0.005,
     "description": null
@@ -998,6 +988,31 @@
    {
     "url": "https://agent402.tools/api/geo-lookup",
     "price_usdc": 0.003,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/api/sort-lines",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/api/answer",
+    "price_usdc": 0.08,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/api/gas-snapshot",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/api/truncate",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/api/effective-annual-rate",
+    "price_usdc": 0.001,
     "description": null
    },
    {
@@ -1012,16 +1027,6 @@
    },
    {
     "url": "https://agent402.tools/api/time-convert",
-    "price_usdc": 0.001,
-    "description": null
-   },
-   {
-    "url": "https://agent402.tools/api/answer",
-    "price_usdc": 0.08,
-    "description": null
-   },
-   {
-    "url": "https://agent402.tools/api/gas-snapshot",
     "price_usdc": 0.001,
     "description": null
    },
@@ -1046,11 +1051,6 @@
     "description": null
    },
    {
-    "url": "https://agent402.tools/api/irr",
-    "price_usdc": 0.001,
-    "description": null
-   },
-   {
     "url": "https://agent402.tools/api/relative-time",
     "price_usdc": 0.001,
     "description": null
@@ -1067,6 +1067,11 @@
    },
    {
     "url": "https://agent402.tools/api/forecast-holt-winters",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/api/irr",
     "price_usdc": 0.001,
     "description": null
    },
@@ -1093,36 +1098,6 @@
    {
     "url": "https://agent402.tools/api/hex",
     "price_usdc": 0.001,
-    "description": null
-   },
-   {
-    "url": "https://agent402.tools/api/dmarc-check",
-    "price_usdc": 0.001,
-    "description": null
-   },
-   {
-    "url": "https://agent402.tools/api/wallet-balance",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://agent402.tools/api/onchain-sql-schema",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://agent402.tools/api/skill/url-inspector",
-    "price_usdc": 0.003,
-    "description": null
-   },
-   {
-    "url": "https://agent402.tools/api/weather-forecast",
-    "price_usdc": 0.001,
-    "description": null
-   },
-   {
-    "url": "https://agent402.tools/api/treasury-yield-history",
-    "price_usdc": 0.005,
     "description": null
    },
    {
@@ -1166,11 +1141,6 @@
     "description": null
    },
    {
-    "url": "https://agent402.tools/api/openapi-redact",
-    "price_usdc": 0.001,
-    "description": null
-   },
-   {
     "url": "https://agent402.tools/api/color",
     "price_usdc": 0.001,
     "description": null
@@ -1197,6 +1167,11 @@
    },
    {
     "url": "https://agent402.tools/api/captcha-generate",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/api/openapi-redact",
     "price_usdc": 0.001,
     "description": null
    },
@@ -1228,6 +1203,36 @@
    {
     "url": "https://agent402.tools/api/bond-price",
     "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/api/dmarc-check",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/api/wallet-balance",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/api/onchain-sql-schema",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/api/skill/url-inspector",
+    "price_usdc": 0.003,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/api/weather-forecast",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/api/treasury-yield-history",
+    "price_usdc": 0.005,
     "description": null
    },
    {
@@ -1326,11 +1331,6 @@
     "description": null
    },
    {
-    "url": "https://agent402.tools/api/regex",
-    "price_usdc": 0.001,
-    "description": null
-   },
-   {
     "url": "https://agent402.tools/api/finance",
     "price_usdc": 0.001,
     "description": null
@@ -1347,6 +1347,11 @@
    },
    {
     "url": "https://agent402.tools/api/hmac",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/api/regex",
     "price_usdc": 0.001,
     "description": null
    },
@@ -1381,11 +1386,6 @@
     "description": null
    },
    {
-    "url": "https://agent402.tools/api/jsonl",
-    "price_usdc": 0.001,
-    "description": null
-   },
-   {
     "url": "https://agent402.tools/api/outliers",
     "price_usdc": 0.001,
     "description": null
@@ -1407,6 +1407,11 @@
    },
    {
     "url": "https://agent402.tools/api/linear-regression",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/api/jsonl",
     "price_usdc": 0.001,
     "description": null
    },
@@ -1451,11 +1456,6 @@
     "description": null
    },
    {
-    "url": "https://agent402.tools/api/html-meta",
-    "price_usdc": 0.001,
-    "description": null
-   },
-   {
     "url": "https://agent402.tools/api/openapi-search",
     "price_usdc": 0.001,
     "description": null
@@ -1468,6 +1468,11 @@
    {
     "url": "https://agent402.tools/api/image-convert",
     "price_usdc": 0.003,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/api/html-meta",
+    "price_usdc": 0.001,
     "description": null
    },
    {
@@ -1487,6 +1492,31 @@
    },
    {
     "url": "https://agent402.tools/api/openapi-resolve-refs",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/api/email-guard",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/api/forecast-eval",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/api/day-of-year",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/api/levenshtein",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/api/html-links",
     "price_usdc": 0.001,
     "description": null
    },
@@ -1653,31 +1683,6 @@
    {
     "url": "https://agent402.tools/api/skill/document-intel",
     "price_usdc": 0.018,
-    "description": null
-   },
-   {
-    "url": "https://agent402.tools/api/email-guard",
-    "price_usdc": 0.001,
-    "description": null
-   },
-   {
-    "url": "https://agent402.tools/api/forecast-eval",
-    "price_usdc": 0.001,
-    "description": null
-   },
-   {
-    "url": "https://agent402.tools/api/day-of-year",
-    "price_usdc": 0.001,
-    "description": null
-   },
-   {
-    "url": "https://agent402.tools/api/levenshtein",
-    "price_usdc": 0.001,
-    "description": null
-   },
-   {
-    "url": "https://agent402.tools/api/html-links",
-    "price_usdc": 0.001,
     "description": null
    },
    {
@@ -2103,6 +2108,11 @@
    {
     "url": "https://agent402.tools/api/skill/text-hygiene",
     "price_usdc": 0.009,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/api/x-users-lookup",
+    "price_usdc": 0.145,
     "description": null
    },
    {
@@ -2571,11 +2581,6 @@
     "description": null
    },
    {
-    "url": "https://agent402.tools/api/meta",
-    "price_usdc": 0.001,
-    "description": null
-   },
-   {
     "url": "https://agent402.tools/api/skill/loan-comparison",
     "price_usdc": 0.006,
     "description": null
@@ -2583,6 +2588,16 @@
    {
     "url": "https://agent402.tools/api/skill/decode-blob",
     "price_usdc": 0.007,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/api/llm-premium",
+    "price_usdc": 0.5,
+    "description": null
+   },
+   {
+    "url": "https://agent402.tools/api/dub",
+    "price_usdc": 0.14,
     "description": null
    },
    {
@@ -3056,11 +3071,6 @@
     "description": null
    },
    {
-    "url": "https://agent402.tools/api/x-users-lookup",
-    "price_usdc": 0.145,
-    "description": null
-   },
-   {
     "url": "https://agent402.tools/api/edgar-insider-trades",
     "price_usdc": 0.004,
     "description": null
@@ -3123,16 +3133,6 @@
    {
     "url": "https://agent402.tools/v1/premium/responses",
     "price_usdc": 0.5,
-    "description": null
-   },
-   {
-    "url": "https://agent402.tools/api/llm-premium",
-    "price_usdc": 0.5,
-    "description": null
-   },
-   {
-    "url": "https://agent402.tools/api/dub",
-    "price_usdc": 0.14,
     "description": null
    },
    {
@@ -3307,13 +3307,13 @@
    }
   ],
   "listed_endpoints": 628,
-  "payments": 780,
-  "usdc": 4.462,
+  "payments": 783,
+  "usdc": 4.465,
   "payers": 16,
   "relayed_share": 1.0,
   "classic_transfers_excluded": 1,
   "first_paid": "2026-07-04T14:52:48Z",
-  "last_paid": "2026-12-31T20:34:02Z",
+  "last_paid": "2027-01-02T10:34:06Z",
   "daily": {
    "2026-07-04": 1,
    "2026-07-08": 7,
@@ -3485,14 +3485,16 @@
    "2026-12-28": 3,
    "2026-12-29": 1,
    "2026-12-30": 2,
-   "2026-12-31": 3
+   "2026-12-31": 3,
+   "2027-01-01": 2,
+   "2027-01-02": 1
   },
   "sample_txs": [
+   "22cfbfb7922a8834fa2529df6d38f6d55018181b506dfc34acc0137836088ad4",
+   "f68feed8d65cd8cc82a0062663b090d7aa733f34646d61f8ee7480cf3bb4a97f",
+   "0c4b80287eb7dc079c5c1bf153662567eef14583ac1b2b1d1a61514e6d6b7d63",
    "e8bc837d5aa153e889e84e9f0f279cad51038e7561c2477d1d1fa4668b0dcdca",
-   "68ae7edc38ef550a2e8926da5f296e5369114f67d6c2acaa4f2af340a98ab4fe",
-   "7ebedc905183724baae745a104e9fe0b2d1175f8d855dd4af4c259f894b0029d",
-   "155010c577f21849f869f1377d0399ca7adacffe83103af499fe249ce9de19ae",
-   "082c988962251ab441554e128123197f231e0dd2f1b85e57482ff6f3294a77e2"
+   "68ae7edc38ef550a2e8926da5f296e5369114f67d6c2acaa4f2af340a98ab4fe"
   ]
  },
  {
@@ -3508,22 +3510,22 @@
     "description": null
    },
    {
-    "url": "https://api.tradeenergy-api.workers.dev/api/energy/nrel-atb-cost-benchmarks",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
     "url": "https://api.sitecheck-api.workers.dev/api/hn/search",
     "price_usdc": 0.002,
     "description": null
    },
    {
-    "url": "https://api.webintel-api.workers.dev/api/security/cve-nvd-lookup",
+    "url": "https://api.sitecheck-api.workers.dev/api/fx",
     "price_usdc": 0.002,
     "description": null
    },
    {
-    "url": "https://api.sitecheck-api.workers.dev/api/fx",
+    "url": "https://api.tradeenergy-api.workers.dev/api/energy/nrel-atb-cost-benchmarks",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.webintel-api.workers.dev/api/security/cve-nvd-lookup",
     "price_usdc": 0.002,
     "description": null
    },
@@ -3563,11 +3565,6 @@
     "description": null
    },
    {
-    "url": "https://api.fadeandco.workers.dev/api/agent-intel/crosschain-gas-priority-fee",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
     "url": "https://api.chainmarket-api.workers.dev/api/dev/investing-com-economic-calendar",
     "price_usdc": 0.002,
     "description": null
@@ -3588,7 +3585,17 @@
     "description": null
    },
    {
+    "url": "https://api.chainmarket-api.workers.dev/api/finance/stockanalysis",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
     "url": "https://api.webintel-api.workers.dev/api/security/censys-exposure",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.fadeandco.workers.dev/api/agent-intel/crosschain-gas-priority-fee",
     "price_usdc": 0.002,
     "description": null
    },
@@ -3599,11 +3606,6 @@
    },
    {
     "url": "https://api.fadeandco.workers.dev/api/agent-intel/x402-endpoint-health-vetting",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.chainmarket-api.workers.dev/api/finance/stockanalysis",
     "price_usdc": 0.002,
     "description": null
    },
@@ -3623,6 +3625,11 @@
     "description": null
    },
    {
+    "url": "https://api.webintel-api.workers.dev/api/search/google-search",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
     "url": "https://api.healthtravel-api.workers.dev/api/travel/bringatrailer-auctions",
     "price_usdc": 0.002,
     "description": null
@@ -3638,7 +3645,7 @@
     "description": null
    },
    {
-    "url": "https://api.webintel-api.workers.dev/api/search/google-search",
+    "url": "https://api.shopsocial-api.workers.dev/api/social/reddit-posts-comments",
     "price_usdc": 0.002,
     "description": null
    },
@@ -3683,11 +3690,6 @@
     "description": null
    },
    {
-    "url": "https://api.shopsocial-api.workers.dev/api/social/reddit-posts-comments",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
     "url": "https://api.companyrecords-api.workers.dev/api/b2b/booksy",
     "price_usdc": 0.002,
     "description": null
@@ -3723,12 +3725,27 @@
     "description": null
    },
    {
+    "url": "https://api.shopsocial-api.workers.dev/api/social/alltrails",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
     "url": "https://api.shopsocial-api.workers.dev/api/ecommerce/aliexpress",
     "price_usdc": 0.002,
     "description": null
    },
    {
     "url": "https://api.shopsocial-api.workers.dev/api/social/youtube",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.tradeenergy-api.workers.dev/api/logistics/hazardous-placard-id",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.tradeenergy-api.workers.dev/api/logistics/jet-a1-fuel-index",
     "price_usdc": 0.002,
     "description": null
    },
@@ -3749,6 +3766,11 @@
    },
    {
     "url": "https://api.webintel-api.workers.dev/api/security/robots-security-txt",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.companyrecords-api.workers.dev/api/b2b/ny-business-entity",
     "price_usdc": 0.002,
     "description": null
    },
@@ -3788,6 +3810,11 @@
     "description": null
    },
    {
+    "url": "https://api.shopsocial-api.workers.dev/api/social/youtube-transcript",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
     "url": "https://api.fadeandco.workers.dev/api/dev/understat-xg",
     "price_usdc": 0.002,
     "description": null
@@ -3798,17 +3825,22 @@
     "description": null
    },
    {
-    "url": "https://api.shopsocial-api.workers.dev/api/social/youtube-transcript",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
     "url": "https://api.sitecheck-api.workers.dev/api/clinical-trials",
     "price_usdc": 0.002,
     "description": null
    },
    {
     "url": "https://api.chainmarket-api.workers.dev/api/crypto/subtensor-block-metrics",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.fadeandco.workers.dev/api/dev/espn-sports",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.healthtravel-api.workers.dev/api/health/clinical-trials-gov",
     "price_usdc": 0.002,
     "description": null
    },
@@ -3840,11 +3872,6 @@
    {
     "url": "https://api.chainmarket-api.workers.dev/api/crypto/subtensor-evm-activity",
     "price_usdc": 0.005,
-    "description": null
-   },
-   {
-    "url": "https://api.fadeandco.workers.dev/api/dev/espn-sports",
-    "price_usdc": 0.002,
     "description": null
    },
    {
@@ -3898,12 +3925,22 @@
     "description": null
    },
    {
+    "url": "https://api.sitecheck-api.workers.dev/api/wiki/pageviews",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
     "url": "https://api.shopsocial-api.workers.dev/api/ecommerce/rakuten-japan",
     "price_usdc": 0.002,
     "description": null
    },
    {
     "url": "https://api.shopsocial-api.workers.dev/api/ecommerce/cpsc-recalls",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.fadeandco.workers.dev/api/dev/mlb-statsapi",
     "price_usdc": 0.002,
     "description": null
    },
@@ -3918,22 +3955,7 @@
     "description": null
    },
    {
-    "url": "https://api.sitecheck-api.workers.dev/api/wiki/pageviews",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.fadeandco.workers.dev/api/dev/mlb-statsapi",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
     "url": "https://api.companyrecords-api.workers.dev/api/gov/justia-case-law",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.sitecheck-api.workers.dev/api/github/issues",
     "price_usdc": 0.002,
     "description": null
    },
@@ -3979,6 +4001,21 @@
    },
    {
     "url": "https://api.jobsproperty-api.workers.dev/api/realestate/cookcountyassessor",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.sitecheck-api.workers.dev/api/github/issues",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.shopsocial-api.workers.dev/api/social/youtube-twitch-kick-creator-outreach",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.shopsocial-api.workers.dev/api/social/youtube-channel-email",
     "price_usdc": 0.002,
     "description": null
    },
@@ -4033,12 +4070,37 @@
     "description": null
    },
    {
-    "url": "https://api.shopsocial-api.workers.dev/api/social/alltrails",
+    "url": "https://api.companyrecords-api.workers.dev/api/gov/ip-australia-trademarks",
     "price_usdc": 0.002,
     "description": null
    },
    {
-    "url": "https://api.companyrecords-api.workers.dev/api/gov/ip-australia-trademarks",
+    "url": "https://api.tradeenergy-api.workers.dev/api/energy/steel-rebar-hrc-futures",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.tradeenergy-api.workers.dev/api/logistics/lithium-battery-rules",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.tradeenergy-api.workers.dev/api/logistics/mississippi-barge-rates",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.tradeenergy-api.workers.dev/api/logistics/incoterms-compliance",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.tradeenergy-api.workers.dev/api/logistics/last-mile-courier",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.tradeenergy-api.workers.dev/api/logistics/hs-code-classifier",
     "price_usdc": 0.002,
     "description": null
    },
@@ -4093,16 +4155,6 @@
     "description": null
    },
    {
-    "url": "https://api.tradeenergy-api.workers.dev/api/logistics/hazardous-placard-id",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.tradeenergy-api.workers.dev/api/logistics/jet-a1-fuel-index",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
     "url": "https://api.webintel-api.workers.dev/api/search/wayback-cdx",
     "price_usdc": 0.002,
     "description": null
@@ -4138,12 +4190,27 @@
     "description": null
    },
    {
+    "url": "https://api.tradeenergy-api.workers.dev/api/energy/global-solar-atlas-pv",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
     "url": "https://api.sitecheck-api.workers.dev/api/image",
     "price_usdc": 0.005,
     "description": null
    },
    {
-    "url": "https://api.tradeenergy-api.workers.dev/api/energy/global-solar-atlas-pv",
+    "url": "https://api.chainmarket-api.workers.dev/api/crypto/sanctioned-crypto-wallets",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.chainmarket-api.workers.dev/api/crypto/dex-pool-liquidity",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.jobsproperty-api.workers.dev/api/realestate/cook-county-property-records",
     "price_usdc": 0.002,
     "description": null
    },
@@ -4198,12 +4265,67 @@
     "description": null
    },
    {
-    "url": "https://api.chainmarket-api.workers.dev/api/crypto/sanctioned-crypto-wallets",
+    "url": "https://api.fadeandco.workers.dev/api/dev/apple-app-store-iphone",
     "price_usdc": 0.002,
     "description": null
    },
    {
-    "url": "https://api.chainmarket-api.workers.dev/api/crypto/dex-pool-liquidity",
+    "url": "https://api.fadeandco.workers.dev/api/agent-intel/consumer-product-recalls",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.fadeandco.workers.dev/api/agent-intel/eu-vies-vat-batch-validator",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.fadeandco.workers.dev/api/dev/espn-soccer-scoreboard",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.fadeandco.workers.dev/api/dev/espn-f1-results",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.healthtravel-api.workers.dev/api/travel/wikivoyage-articles",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.healthtravel-api.workers.dev/api/health/clinical-evidence-cochrane",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.healthtravel-api.workers.dev/api/health/fda-device-gudid",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.healthtravel-api.workers.dev/api/health/nursing-licensure-nursys",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.companyrecords-api.workers.dev/api/b2b/slovakia-rpo-companies",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.companyrecords-api.workers.dev/api/b2b/finland-ytj-companies",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.companyrecords-api.workers.dev/api/b2b/lead-formatter",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.companyrecords-api.workers.dev/api/gov/fueleconomy-gov",
     "price_usdc": 0.002,
     "description": null
    },
@@ -4368,26 +4490,6 @@
     "description": null
    },
    {
-    "url": "https://api.companyrecords-api.workers.dev/api/b2b/ny-business-entity",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.fadeandco.workers.dev/api/agent-intel/eu-vies-vat-batch-validator",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.fadeandco.workers.dev/api/dev/espn-soccer-scoreboard",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.fadeandco.workers.dev/api/dev/espn-f1-results",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
     "url": "https://api.sitecheck-api.workers.dev/api/markets",
     "price_usdc": 0.002,
     "description": null
@@ -4414,6 +4516,61 @@
    },
    {
     "url": "https://api.chainmarket-api.workers.dev/api/crypto/smart-contract-verify",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.fadeandco.workers.dev/api/dev/google-play-store",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.fadeandco.workers.dev/api/dev/football-data-couk",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.fadeandco.workers.dev/api/dev/fbref",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.fadeandco.workers.dev/api/agent-intel/html-dom-to-clean-markdown",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.fadeandco.workers.dev/api/agent-intel/highres-qr-code-generator",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.fadeandco.workers.dev/api/agent-intel/marine-weather-tide-forecast",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.fadeandco.workers.dev/api/agent-intel/agent-json-schema-guard",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.fadeandco.workers.dev/api/agent-intel/defi-yield-risk-optimizer",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.fadeandco.workers.dev/api/agent-intel/token-composite-safety-score",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.fadeandco.workers.dev/api/agent-intel/viral-trending-radar",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.fadeandco.workers.dev/api/agent-intel/web-search-turbo",
     "price_usdc": 0.002,
     "description": null
    },
@@ -4493,12 +4650,12 @@
     "description": null
    },
    {
-    "url": "https://api.fadeandco.workers.dev/api/agent-intel/consumer-product-recalls",
+    "url": "https://api.fadeandco.workers.dev/api/agent-intel/gleif-corporate-lei-registry",
     "price_usdc": 0.002,
     "description": null
    },
    {
-    "url": "https://api.fadeandco.workers.dev/api/agent-intel/gleif-corporate-lei-registry",
+    "url": "https://api.sitecheck-api.workers.dev/api/wikidata",
     "price_usdc": 0.002,
     "description": null
    },
@@ -4533,7 +4690,42 @@
     "description": null
    },
    {
+    "url": "https://api.sitecheck-api.workers.dev/api/uk-company",
+    "price_usdc": 0.003,
+    "description": null
+   },
+   {
     "url": "https://api.sitecheck-api.workers.dev/api/eu-tenders",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.chainmarket-api.workers.dev/api/finance/norges-bank-norway",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.chainmarket-api.workers.dev/api/finance/mexc-tickers",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.chainmarket-api.workers.dev/api/crypto/sui-move-objects",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.chainmarket-api.workers.dev/api/crypto/ton-blockchain-jettons",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.chainmarket-api.workers.dev/api/crypto/solana-token-extensions",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.chainmarket-api.workers.dev/api/crypto/whale-alert-transfers",
     "price_usdc": 0.002,
     "description": null
    },
@@ -4668,6 +4860,16 @@
     "description": null
    },
    {
+    "url": "https://api.sitecheck-api.workers.dev/api/apps/search",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.sitecheck-api.workers.dev/api/rpc/solana",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
     "url": "https://api.sitecheck-api.workers.dev/api/rpc/evm",
     "price_usdc": 0.002,
     "description": null
@@ -4675,6 +4877,51 @@
    {
     "url": "https://api.sitecheck-api.workers.dev/api/places",
     "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.sitecheck-api.workers.dev/api/law/federal-register",
+    "price_usdc": 0.003,
+    "description": null
+   },
+   {
+    "url": "https://api.sitecheck-api.workers.dev/api/invoice/extract",
+    "price_usdc": 0.005,
+    "description": null
+   },
+   {
+    "url": "https://api.sitecheck-api.workers.dev/api/json-validate",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.sitecheck-api.workers.dev/api/btc/address",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.sitecheck-api.workers.dev/api/wiki",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.sitecheck-api.workers.dev/api/github/repo",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.sitecheck-api.workers.dev/api/email-check",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.sitecheck-api.workers.dev/api/recalls",
+    "price_usdc": 0.003,
+    "description": null
+   },
+   {
+    "url": "https://api.sitecheck-api.workers.dev/api/transcribe",
+    "price_usdc": 0.01,
     "description": null
    },
    {
@@ -4848,11 +5095,6 @@
     "description": null
    },
    {
-    "url": "https://api.healthtravel-api.workers.dev/api/health/clinical-trials-gov",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
     "url": "https://api.webintel-api.workers.dev/api/security/spamhaus-zen",
     "price_usdc": 0.002,
     "description": null
@@ -4903,7 +5145,22 @@
     "description": null
    },
    {
+    "url": "https://api.shopsocial-api.workers.dev/api/social/tiktok-hashtag-analytics",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.shopsocial-api.workers.dev/api/social/labx-com",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
     "url": "https://api.shopsocial-api.workers.dev/api/ecommerce/made-in-china",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.tradeenergy-api.workers.dev/api/logistics/fuel-bunker-prices",
     "price_usdc": 0.002,
     "description": null
    },
@@ -4943,6 +5200,26 @@
     "description": null
    },
    {
+    "url": "https://api.jobsproperty-api.workers.dev/api/realestate/auction-com-property-scraper-ppe",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.jobsproperty-api.workers.dev/api/jobs/authentic-jobs",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.jobsproperty-api.workers.dev/api/jobs/gumtree-jobs",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.jobsproperty-api.workers.dev/api/jobs/payscale",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
     "url": "https://api.jobsproperty-api.workers.dev/api/realestate/zillow",
     "price_usdc": 0.002,
     "description": null
@@ -4954,6 +5231,121 @@
    },
    {
     "url": "https://api.fadeandco.workers.dev/api/dev/screenshot-url",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.healthtravel-api.workers.dev/api/travel/rag-web-browser",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.healthtravel-api.workers.dev/api/travel/equibase",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.healthtravel-api.workers.dev/api/travel/plugshare",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.healthtravel-api.workers.dev/api/health/cosmetics-inci-ingredients",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.healthtravel-api.workers.dev/api/health/string-protein-networks",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.healthtravel-api.workers.dev/api/health/dbSNP-polymorphisms",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.healthtravel-api.workers.dev/api/health/clinvar-genetic-variants",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.healthtravel-api.workers.dev/api/health/uniprot-protein-knowledge",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.healthtravel-api.workers.dev/api/health/chEMBL-bioactive-molecules",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.healthtravel-api.workers.dev/api/health/nih-reporter-grants",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.healthtravel-api.workers.dev/api/health/open-payments-cms",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.healthtravel-api.workers.dev/api/health/cms-medicare-part-d",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.healthtravel-api.workers.dev/api/health/rxnorm-concept-id",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.healthtravel-api.workers.dev/api/health/cdc-wonder-mortality",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.healthtravel-api.workers.dev/api/health/who-global-health-stats",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.healthtravel-api.workers.dev/api/health/fda-drug-shortages",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.companyrecords-api.workers.dev/api/b2b/payscale-company-benefits",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.companyrecords-api.workers.dev/api/b2b/nz-companies-register",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.companyrecords-api.workers.dev/api/b2b/doabooks-directory-open-access",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.companyrecords-api.workers.dev/api/gov/government-contract-awards",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.companyrecords-api.workers.dev/api/gov/business-bankruptcy-filings",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.companyrecords-api.workers.dev/api/gov/delaware-business-search",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.companyrecords-api.workers.dev/api/gov/tmview-trademarks",
     "price_usdc": 0.002,
     "description": null
    },
@@ -5004,11 +5396,6 @@
    },
    {
     "url": "https://api.shopsocial-api.workers.dev/api/social/snapchat",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.shopsocial-api.workers.dev/api/social/labx-com",
     "price_usdc": 0.002,
     "description": null
    },
@@ -5144,21 +5531,6 @@
    },
    {
     "url": "https://api.shopsocial-api.workers.dev/api/social/tiktok-comments",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.shopsocial-api.workers.dev/api/social/tiktok-hashtag-analytics",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.shopsocial-api.workers.dev/api/social/youtube-channel-email",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.shopsocial-api.workers.dev/api/social/youtube-twitch-kick-creator-outreach",
     "price_usdc": 0.002,
     "description": null
    },
@@ -5508,37 +5880,22 @@
     "description": null
    },
    {
-    "url": "https://api.tradeenergy-api.workers.dev/api/energy/steel-rebar-hrc-futures",
+    "url": "https://api.webintel-api.workers.dev/api/search/university-rankings-mega-pack",
+    "price_usdc": 0.003,
+    "description": null
+   },
+   {
+    "url": "https://api.webintel-api.workers.dev/api/search/bing-search",
     "price_usdc": 0.002,
     "description": null
    },
    {
-    "url": "https://api.tradeenergy-api.workers.dev/api/logistics/fuel-bunker-prices",
+    "url": "https://api.webintel-api.workers.dev/api/security/talos-ip-blacklist",
     "price_usdc": 0.002,
     "description": null
    },
    {
-    "url": "https://api.tradeenergy-api.workers.dev/api/logistics/hs-code-classifier",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.tradeenergy-api.workers.dev/api/logistics/incoterms-compliance",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.tradeenergy-api.workers.dev/api/logistics/last-mile-courier",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.tradeenergy-api.workers.dev/api/logistics/lithium-battery-rules",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.tradeenergy-api.workers.dev/api/logistics/mississippi-barge-rates",
+    "url": "https://api.webintel-api.workers.dev/api/security/subdomain-takeover",
     "price_usdc": 0.002,
     "description": null
    },
@@ -5563,7 +5920,12 @@
     "description": null
    },
    {
-    "url": "https://api.fadeandco.workers.dev/api/dev/apple-app-store-iphone",
+    "url": "https://api.fadeandco.workers.dev/api/dev/apple-app-store-reviews",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.fadeandco.workers.dev/api/dev/espn-nhl-scoreboard",
     "price_usdc": 0.002,
     "description": null
    },
@@ -5895,31 +6257,6 @@
    {
     "url": "https://api.jobsproperty-api.workers.dev/api/jobs/themuse-jobs",
     "price_usdc": 0.02,
-    "description": null
-   },
-   {
-    "url": "https://api.jobsproperty-api.workers.dev/api/realestate/auction-com-property-scraper-ppe",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.jobsproperty-api.workers.dev/api/jobs/authentic-jobs",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.jobsproperty-api.workers.dev/api/jobs/gumtree-jobs",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.jobsproperty-api.workers.dev/api/jobs/payscale",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.jobsproperty-api.workers.dev/api/realestate/cook-county-property-records",
-    "price_usdc": 0.002,
     "description": null
    },
    {
@@ -6553,166 +6890,6 @@
     "description": null
    },
    {
-    "url": "https://api.companyrecords-api.workers.dev/api/b2b/payscale-company-benefits",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.healthtravel-api.workers.dev/api/travel/plugshare",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.healthtravel-api.workers.dev/api/health/chEMBL-bioactive-molecules",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.healthtravel-api.workers.dev/api/health/nih-reporter-grants",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.companyrecords-api.workers.dev/api/b2b/doabooks-directory-open-access",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.companyrecords-api.workers.dev/api/gov/government-contract-awards",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.companyrecords-api.workers.dev/api/gov/business-bankruptcy-filings",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.companyrecords-api.workers.dev/api/gov/delaware-business-search",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.companyrecords-api.workers.dev/api/b2b/slovakia-rpo-companies",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.companyrecords-api.workers.dev/api/b2b/lead-formatter",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.companyrecords-api.workers.dev/api/gov/fueleconomy-gov",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.healthtravel-api.workers.dev/api/travel/rag-web-browser",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.healthtravel-api.workers.dev/api/travel/equibase",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.healthtravel-api.workers.dev/api/health/cosmetics-inci-ingredients",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.healthtravel-api.workers.dev/api/health/string-protein-networks",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.healthtravel-api.workers.dev/api/health/dbSNP-polymorphisms",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.healthtravel-api.workers.dev/api/health/clinvar-genetic-variants",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.healthtravel-api.workers.dev/api/health/uniprot-protein-knowledge",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.healthtravel-api.workers.dev/api/health/open-payments-cms",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.healthtravel-api.workers.dev/api/health/cms-medicare-part-d",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.healthtravel-api.workers.dev/api/health/rxnorm-concept-id",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.healthtravel-api.workers.dev/api/health/cdc-wonder-mortality",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.healthtravel-api.workers.dev/api/health/who-global-health-stats",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.healthtravel-api.workers.dev/api/health/fda-drug-shortages",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.companyrecords-api.workers.dev/api/b2b/nz-companies-register",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.companyrecords-api.workers.dev/api/gov/tmview-trademarks",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.companyrecords-api.workers.dev/api/b2b/finland-ytj-companies",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.healthtravel-api.workers.dev/api/travel/wikivoyage-articles",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.healthtravel-api.workers.dev/api/health/clinical-evidence-cochrane",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.healthtravel-api.workers.dev/api/health/fda-device-gudid",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.healthtravel-api.workers.dev/api/health/nursing-licensure-nursys",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.sitecheck-api.workers.dev/api/wikidata",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
     "url": "https://api.webintel-api.workers.dev/api/security/hibp-breach-check",
     "price_usdc": 0.002,
     "description": null
@@ -6740,16 +6917,6 @@
    {
     "url": "https://api.webintel-api.workers.dev/api/search/press-release-multi-wire",
     "price_usdc": 0.003,
-    "description": null
-   },
-   {
-    "url": "https://api.webintel-api.workers.dev/api/search/crossref",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.webintel-api.workers.dev/api/search/mangadex-manga",
-    "price_usdc": 0.002,
     "description": null
    },
    {
@@ -7183,26 +7350,6 @@
     "description": null
    },
    {
-    "url": "https://api.webintel-api.workers.dev/api/search/university-rankings-mega-pack",
-    "price_usdc": 0.003,
-    "description": null
-   },
-   {
-    "url": "https://api.webintel-api.workers.dev/api/security/talos-ip-blacklist",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.webintel-api.workers.dev/api/search/bing-search",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.webintel-api.workers.dev/api/security/subdomain-takeover",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
     "url": "https://api.fadeandco.workers.dev/api/agent-intel/live-page-diff",
     "price_usdc": 0.002,
     "description": null
@@ -7613,78 +7760,33 @@
     "description": null
    },
    {
-    "url": "https://api.fadeandco.workers.dev/api/agent-intel/html-dom-to-clean-markdown",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.fadeandco.workers.dev/api/agent-intel/agent-json-schema-guard",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.fadeandco.workers.dev/api/agent-intel/highres-qr-code-generator",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.fadeandco.workers.dev/api/agent-intel/web-search-turbo",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.fadeandco.workers.dev/api/agent-intel/defi-yield-risk-optimizer",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.fadeandco.workers.dev/api/agent-intel/token-composite-safety-score",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.fadeandco.workers.dev/api/dev/apple-app-store-reviews",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.fadeandco.workers.dev/api/dev/espn-nhl-scoreboard",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.fadeandco.workers.dev/api/dev/google-play-store",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.fadeandco.workers.dev/api/dev/fbref",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.fadeandco.workers.dev/api/dev/football-data-couk",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.fadeandco.workers.dev/api/agent-intel/viral-trending-radar",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.fadeandco.workers.dev/api/agent-intel/marine-weather-tide-forecast",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
     "url": "https://api.sitecheck-api.workers.dev/api/doi",
     "price_usdc": 0.002,
     "description": null
    },
    {
-    "url": "https://api.sitecheck-api.workers.dev/api/uk-company",
-    "price_usdc": 0.003,
+    "url": "https://api.chainmarket-api.workers.dev/api/finance/coingecko",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.chainmarket-api.workers.dev/api/crypto/blast-gold-points",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.chainmarket-api.workers.dev/api/crypto/tether-treasury-burns",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.chainmarket-api.workers.dev/api/crypto/zerion-dna-feed",
+    "price_usdc": 0.004,
+    "description": null
+   },
+   {
+    "url": "https://api.chainmarket-api.workers.dev/api/crypto/zapper-token-balances",
+    "price_usdc": 0.002,
     "description": null
    },
    {
@@ -8138,58 +8240,28 @@
     "description": null
    },
    {
-    "url": "https://api.chainmarket-api.workers.dev/api/crypto/blast-gold-points",
+    "url": "https://api.sitecheck-api.workers.dev/api/crypto/indicators",
     "price_usdc": 0.002,
     "description": null
    },
    {
-    "url": "https://api.chainmarket-api.workers.dev/api/crypto/tether-treasury-burns",
+    "url": "https://api.sitecheck-api.workers.dev/api/certs",
     "price_usdc": 0.002,
     "description": null
    },
    {
-    "url": "https://api.chainmarket-api.workers.dev/api/crypto/zerion-dna-feed",
-    "price_usdc": 0.004,
-    "description": null
-   },
-   {
-    "url": "https://api.chainmarket-api.workers.dev/api/crypto/zapper-token-balances",
+    "url": "https://api.sitecheck-api.workers.dev/api/npi",
     "price_usdc": 0.002,
     "description": null
    },
    {
-    "url": "https://api.chainmarket-api.workers.dev/api/finance/coingecko",
+    "url": "https://api.sitecheck-api.workers.dev/api/meta",
     "price_usdc": 0.002,
     "description": null
    },
    {
-    "url": "https://api.chainmarket-api.workers.dev/api/crypto/solana-token-extensions",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.chainmarket-api.workers.dev/api/crypto/whale-alert-transfers",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.chainmarket-api.workers.dev/api/finance/norges-bank-norway",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.chainmarket-api.workers.dev/api/finance/mexc-tickers",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.chainmarket-api.workers.dev/api/crypto/ton-blockchain-jettons",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.chainmarket-api.workers.dev/api/crypto/sui-move-objects",
-    "price_usdc": 0.002,
+    "url": "https://api.sitecheck-api.workers.dev/api/solana/trending",
+    "price_usdc": 0.003,
     "description": null
    },
    {
@@ -8235,16 +8307,6 @@
    {
     "url": "https://api.sitecheck-api.workers.dev/api/pagespeed",
     "price_usdc": 0.005,
-    "description": null
-   },
-   {
-    "url": "https://api.sitecheck-api.workers.dev/api/apps/search",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.sitecheck-api.workers.dev/api/rpc/solana",
-    "price_usdc": 0.002,
     "description": null
    },
    {
@@ -8933,76 +8995,6 @@
     "description": null
    },
    {
-    "url": "https://api.sitecheck-api.workers.dev/api/json-validate",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.sitecheck-api.workers.dev/api/email-check",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.sitecheck-api.workers.dev/api/invoice/extract",
-    "price_usdc": 0.005,
-    "description": null
-   },
-   {
-    "url": "https://api.sitecheck-api.workers.dev/api/crypto/indicators",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.sitecheck-api.workers.dev/api/certs",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.sitecheck-api.workers.dev/api/npi",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.sitecheck-api.workers.dev/api/meta",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.sitecheck-api.workers.dev/api/solana/trending",
-    "price_usdc": 0.003,
-    "description": null
-   },
-   {
-    "url": "https://api.sitecheck-api.workers.dev/api/recalls",
-    "price_usdc": 0.003,
-    "description": null
-   },
-   {
-    "url": "https://api.sitecheck-api.workers.dev/api/github/repo",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.sitecheck-api.workers.dev/api/law/federal-register",
-    "price_usdc": 0.003,
-    "description": null
-   },
-   {
-    "url": "https://api.sitecheck-api.workers.dev/api/btc/address",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.sitecheck-api.workers.dev/api/wiki",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.sitecheck-api.workers.dev/api/transcribe",
-    "price_usdc": 0.01,
-    "description": null
-   },
-   {
     "url": "https://api.companyrecords-api.workers.dev/api/b2b/yellowpages",
     "price_usdc": 0.004,
     "description": null
@@ -9093,6 +9085,11 @@
     "description": null
    },
    {
+    "url": "https://api.shopsocial-api.workers.dev/api/social/facebook-search",
+    "price_usdc": 0.01,
+    "description": null
+   },
+   {
     "url": "https://api.shopsocial-api.workers.dev/api/ecommerce/singlecare",
     "price_usdc": 0.01,
     "description": null
@@ -9108,11 +9105,6 @@
     "description": null
    },
    {
-    "url": "https://api.shopsocial-api.workers.dev/api/social/instagram-posts",
-    "price_usdc": 0.005,
-    "description": null
-   },
-   {
     "url": "https://api.tradeenergy-api.workers.dev/api/energy/nuclear-reactor-status-pris",
     "price_usdc": 0.002,
     "description": null
@@ -9125,6 +9117,11 @@
    {
     "url": "https://api.chainmarket-api.workers.dev/api/finance/etf-com",
     "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.jobsproperty-api.workers.dev/api/jobs/jobrapido",
+    "price_usdc": 0.01,
     "description": null
    },
    {
@@ -9145,6 +9142,21 @@
    {
     "url": "https://api.jobsproperty-api.workers.dev/api/realestate/apartments-com",
     "price_usdc": 0.01,
+    "description": null
+   },
+   {
+    "url": "https://api.companyrecords-api.workers.dev/api/b2b/manta",
+    "price_usdc": 0.01,
+    "description": null
+   },
+   {
+    "url": "https://api.companyrecords-api.workers.dev/api/b2b/similarweb",
+    "price_usdc": 0.05,
+    "description": null
+   },
+   {
+    "url": "https://api.companyrecords-api.workers.dev/api/gov/nrc-licenses",
+    "price_usdc": 0.004,
     "description": null
    },
    {
@@ -9178,6 +9190,11 @@
     "description": null
    },
    {
+    "url": "https://api.shopsocial-api.workers.dev/api/ecommerce/grubhub",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
     "url": "https://api.jobsproperty-api.workers.dev/api/jobs/foundit-jobs",
     "price_usdc": 0.002,
     "description": null
@@ -9185,6 +9202,16 @@
    {
     "url": "https://api.jobsproperty-api.workers.dev/api/jobs/linkedin-jobs",
     "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.shopsocial-api.workers.dev/api/ecommerce/backmarket",
+    "price_usdc": 0.02,
+    "description": null
+   },
+   {
+    "url": "https://api.shopsocial-api.workers.dev/api/social/instagram",
+    "price_usdc": 0.005,
     "description": null
    },
    {
@@ -9213,18 +9240,38 @@
     "description": null
    },
    {
-    "url": "https://api.shopsocial-api.workers.dev/api/ecommerce/grubhub",
+    "url": "https://api.tradeenergy-api.workers.dev/api/logistics/imo-vessel-dossier",
     "price_usdc": 0.002,
     "description": null
    },
    {
-    "url": "https://api.tradeenergy-api.workers.dev/api/logistics/imo-vessel-dossier",
+    "url": "https://api.jobsproperty-api.workers.dev/api/realestate/bankrate-mortgage-rates",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.jobsproperty-api.workers.dev/api/jobs/seekingalpha",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.jobsproperty-api.workers.dev/api/realestate/realtytrac",
     "price_usdc": 0.002,
     "description": null
    },
    {
     "url": "https://api.jobsproperty-api.workers.dev/api/realestate/showcase-commercial",
     "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.healthtravel-api.workers.dev/api/travel/virtual-staging-actor",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.companyrecords-api.workers.dev/api/b2b/webmd-healthcare-provider-directory",
+    "price_usdc": 0.003,
     "description": null
    },
    {
@@ -9333,6 +9380,11 @@
     "description": null
    },
    {
+    "url": "https://api.shopsocial-api.workers.dev/api/social/instagram-posts",
+    "price_usdc": 0.005,
+    "description": null
+   },
+   {
     "url": "https://api.shopsocial-api.workers.dev/api/ecommerce/metalprices-com",
     "price_usdc": 0.002,
     "description": null
@@ -9360,21 +9412,6 @@
    {
     "url": "https://api.shopsocial-api.workers.dev/api/social/facebook-marketplace",
     "price_usdc": 0.01,
-    "description": null
-   },
-   {
-    "url": "https://api.shopsocial-api.workers.dev/api/social/facebook-search",
-    "price_usdc": 0.01,
-    "description": null
-   },
-   {
-    "url": "https://api.shopsocial-api.workers.dev/api/social/instagram",
-    "price_usdc": 0.005,
-    "description": null
-   },
-   {
-    "url": "https://api.shopsocial-api.workers.dev/api/ecommerce/backmarket",
-    "price_usdc": 0.02,
     "description": null
    },
    {
@@ -9465,26 +9502,6 @@
    {
     "url": "https://api.jobsproperty-api.workers.dev/api/jobs/simplyhired",
     "price_usdc": 0.01,
-    "description": null
-   },
-   {
-    "url": "https://api.jobsproperty-api.workers.dev/api/jobs/jobrapido",
-    "price_usdc": 0.01,
-    "description": null
-   },
-   {
-    "url": "https://api.jobsproperty-api.workers.dev/api/realestate/bankrate-mortgage-rates",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.jobsproperty-api.workers.dev/api/realestate/realtytrac",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.jobsproperty-api.workers.dev/api/jobs/seekingalpha",
-    "price_usdc": 0.002,
     "description": null
    },
    {
@@ -9588,31 +9605,6 @@
     "description": null
    },
    {
-    "url": "https://api.companyrecords-api.workers.dev/api/b2b/manta",
-    "price_usdc": 0.01,
-    "description": null
-   },
-   {
-    "url": "https://api.healthtravel-api.workers.dev/api/travel/virtual-staging-actor",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.companyrecords-api.workers.dev/api/b2b/webmd-healthcare-provider-directory",
-    "price_usdc": 0.003,
-    "description": null
-   },
-   {
-    "url": "https://api.companyrecords-api.workers.dev/api/gov/nrc-licenses",
-    "price_usdc": 0.004,
-    "description": null
-   },
-   {
-    "url": "https://api.companyrecords-api.workers.dev/api/b2b/similarweb",
-    "price_usdc": 0.05,
-    "description": null
-   },
-   {
     "url": "https://api.webintel-api.workers.dev/api/seo/linkedin-ad-library",
     "price_usdc": 0.01,
     "description": null
@@ -9693,62 +9685,7 @@
     "description": null
    },
    {
-    "url": "https://api.chainmarket-api.workers.dev/api/finance/leboncoin",
-    "price_usdc": 0.03,
-    "description": null
-   },
-   {
-    "url": "https://api.chainmarket-api.workers.dev/api/finance/bitget-tickers",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.chainmarket-api.workers.dev/api/finance/dataroma-superinvestors",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.chainmarket-api.workers.dev/api/finance/bitvavo-tickers",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.chainmarket-api.workers.dev/api/finance/binance-prices",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.chainmarket-api.workers.dev/api/crypto/coinmarketcap-listings",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
-    "url": "https://api.chainmarket-api.workers.dev/api/crypto/subtensor-weights-activity",
-    "price_usdc": 0.005,
-    "description": null
-   },
-   {
-    "url": "https://api.chainmarket-api.workers.dev/api/finance/nerdwallet",
-    "price_usdc": 0.003,
-    "description": null
-   },
-   {
-    "url": "https://api.chainmarket-api.workers.dev/api/finance/kalshi-prediction-markets",
-    "price_usdc": 0.002,
-    "description": null
-   },
-   {
     "url": "https://api.chainmarket-api.workers.dev/api/crypto/subtensor-transfers",
-    "price_usdc": 0.005,
-    "description": null
-   },
-   {
-    "url": "https://api.chainmarket-api.workers.dev/api/crypto/kaspa-chain-density",
-    "price_usdc": 0.005,
-    "description": null
-   },
-   {
-    "url": "https://api.chainmarket-api.workers.dev/api/crypto/kaspa-chain-color",
     "price_usdc": 0.005,
     "description": null
    },
@@ -9833,6 +9770,16 @@
     "description": null
    },
    {
+    "url": "https://api.chainmarket-api.workers.dev/api/crypto/kaspa-chain-density",
+    "price_usdc": 0.005,
+    "description": null
+   },
+   {
+    "url": "https://api.chainmarket-api.workers.dev/api/crypto/kaspa-chain-color",
+    "price_usdc": 0.005,
+    "description": null
+   },
+   {
     "url": "https://api.chainmarket-api.workers.dev/api/crypto/kaspa-throughput",
     "price_usdc": 0.005,
     "description": null
@@ -9841,16 +9788,61 @@
     "url": "https://api.chainmarket-api.workers.dev/api/crypto/btc-coin-days-destroyed",
     "price_usdc": 0.003,
     "description": null
+   },
+   {
+    "url": "https://api.chainmarket-api.workers.dev/api/finance/leboncoin",
+    "price_usdc": 0.03,
+    "description": null
+   },
+   {
+    "url": "https://api.chainmarket-api.workers.dev/api/finance/bitget-tickers",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.chainmarket-api.workers.dev/api/finance/dataroma-superinvestors",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.chainmarket-api.workers.dev/api/finance/bitvavo-tickers",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.chainmarket-api.workers.dev/api/finance/binance-prices",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.chainmarket-api.workers.dev/api/crypto/coinmarketcap-listings",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://api.chainmarket-api.workers.dev/api/crypto/subtensor-weights-activity",
+    "price_usdc": 0.005,
+    "description": null
+   },
+   {
+    "url": "https://api.chainmarket-api.workers.dev/api/finance/nerdwallet",
+    "price_usdc": 0.003,
+    "description": null
+   },
+   {
+    "url": "https://api.chainmarket-api.workers.dev/api/finance/kalshi-prediction-markets",
+    "price_usdc": 0.002,
+    "description": null
    }
   ],
-  "listed_endpoints": 1268,
-  "payments": 374,
-  "usdc": 0.951,
+  "listed_endpoints": 1266,
+  "payments": 376,
+  "usdc": 0.955,
   "payers": 5,
   "relayed_share": 1.0,
   "classic_transfers_excluded": 0,
   "first_paid": "2026-10-24T04:39:38Z",
-  "last_paid": "2027-01-01T10:03:18Z",
+  "last_paid": "2027-01-02T10:34:21Z",
   "daily": {
    "2026-10-24": 11,
    "2026-10-26": 8,
@@ -9916,14 +9908,15 @@
    "2026-12-29": 1,
    "2026-12-30": 2,
    "2026-12-31": 1,
-   "2027-01-01": 2
+   "2027-01-01": 2,
+   "2027-01-02": 2
   },
   "sample_txs": [
+   "d5c6db8ecff2dda1e5f579123f97cf763a210ef9a2d0fff379da325083fe3560",
+   "c7995ea38649e5535b5c344e94704415af3dc16362f14a0ae4f8852d7e030f9d",
    "9219ba862697e6fa511ca9bb1cbc0e4e2bf7945da0ba02ed2a7ff8a307a87bac",
    "82badcee1e4f6cc2cec264af12b9fc0207bd6d09ca066cc88f1afed422056433",
-   "a613400583a78462bb5e2ce9c09a62c332a819ff622317395bc0f390888707fa",
-   "6cd78287ac44dc8eae804f84cb583376917a7ea6eb556ca9574d986b921aeb0e",
-   "12442c56c3174b7ecb62ca9112b9da2253e91f4f48e7875b8352a2fb24695132"
+   "a613400583a78462bb5e2ce9c09a62c332a819ff622317395bc0f390888707fa"
   ]
  },
  {
@@ -9934,23 +9927,23 @@
   ],
   "resources": [
    {
-    "url": "https://x402-doctor.fizzl.eu/api/v1/preflight",
-    "price_usdc": 0.001,
-    "description": null
-   },
-   {
     "url": "https://presign-guard.fizzl.eu/v1/token",
     "price_usdc": 0.01,
     "description": null
    },
    {
-    "url": "https://x402-doctor.fizzl.eu/api/v1/diagnose",
-    "price_usdc": 0.01,
+    "url": "https://x402-doctor.fizzl.eu/api/v1/preflight",
+    "price_usdc": 0.001,
     "description": null
    },
    {
     "url": "https://ichimoku-signal.fizzl.eu/signal/:pair",
     "price_usdc": 0.01,
+    "description": null
+   },
+   {
+    "url": "https://presign-guard.fizzl.eu/v1/approvals",
+    "price_usdc": 0.02,
     "description": null
    },
    {
@@ -9960,11 +9953,6 @@
    },
    {
     "url": "https://presign-guard.fizzl.eu/v1/check",
-    "price_usdc": 0.01,
-    "description": null
-   },
-   {
-    "url": "https://x402-doctor.fizzl.eu/api/v1/preflight/deep",
     "price_usdc": 0.01,
     "description": null
    },
@@ -9999,16 +9987,6 @@
     "description": null
    },
    {
-    "url": "https://x402-doctor.fizzl.eu/api/v1/seller-check",
-    "price_usdc": 0.001,
-    "description": null
-   },
-   {
-    "url": "https://x402-doctor.fizzl.eu/api/v1/x402-preflight",
-    "price_usdc": 0.001,
-    "description": null
-   },
-   {
     "url": "https://ichimoku-signal.fizzl.eu/watch",
     "price_usdc": 0.05,
     "description": null
@@ -10029,8 +10007,78 @@
     "description": null
    },
    {
-    "url": "https://presign-guard.fizzl.eu/v1/approvals",
-    "price_usdc": 0.02,
+    "url": "https://ichimoku-signal.fizzl.eu/signals/:pair",
+    "price_usdc": 0.15,
+    "description": null
+   },
+   {
+    "url": "https://presign-guard.fizzl.eu/v1/check/explain",
+    "price_usdc": 0.03,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/diagnose",
+    "price_usdc": 0.01,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/preflight/deep",
+    "price_usdc": 0.01,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/werkdagen-nl",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/werkdagen-be",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/tool-answer-check",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/semver-range-check",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/bm25-rank",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/iban-nl",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/btw-nl",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/postcode-nl",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/telefoon-nl",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/seller-check",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/x402-preflight",
+    "price_usdc": 0.001,
     "description": null
    },
    {
@@ -10044,37 +10092,572 @@
     "description": null
    },
    {
-    "url": "https://ichimoku-signal.fizzl.eu/signals/:pair",
-    "price_usdc": 0.15,
-    "description": null
-   },
-   {
-    "url": "https://presign-guard.fizzl.eu/v1/check/explain",
-    "price_usdc": 0.03,
-    "description": null
-   },
-   {
     "url": "https://x402-doctor.fizzl.eu/api/v1/fix",
     "price_usdc": 0.05,
     "description": null
    },
    {
-    "url": "https://buy.fizzl.eu/v1/find-and-buy-api",
-    "price_usdc": 0.02,
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/xrpl-amount-convert",
+    "price_usdc": 0.001,
     "description": null
    },
    {
-    "url": "https://ichimoku-signal.fizzl.eu/setup/:pair",
-    "price_usdc": 0.1,
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/xlm-memo-ref",
+    "price_usdc": 0.001,
     "description": null
    },
    {
-    "url": "https://ichimoku-signal.fizzl.eu/scan",
-    "price_usdc": 0.1,
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/xlm-address-check",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/wcag-contrast",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/trade-id-check",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/token-units",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/postcode-world",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/postcode-be",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/post-length-x-bluesky",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/phone-check",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/kvk-rsin-check",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/keyphrase-yake",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/kenteken-nl",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/jsonpath-query",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/invisible-chars-scan",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/iban-check",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/fediverse-handle-check",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/erc20-calldata-decode",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/ens-name-check",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/email-auth-check",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/cron-next-runs",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/colour-convert",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/chain-address-detect",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/ccd-ref-check",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/btc-address-check",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/bsn-check-nl",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/vat-deadline-nl",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/robots-check",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/mustache-render",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/json-diff-patch",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/csp-grade",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/xrpl-tx-ref",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/xrpl-tx-decode",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/xrpl-address-check",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/xlm-tx-decode",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/xlm-amount-convert",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/x402-payment-verify",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/x402-header-decode",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/vat-id-check",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/vakantiegeld-nl",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/utm-links",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/uniswap-v3-quote",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/tz-convert",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/tool-definition-check",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/thread-split",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/text-diff",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/text-chunk",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/subtitle-convert",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/string-similarity",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/spdx-expression",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/sol-tx-decode",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/sol-ref-check",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/sol-mint-check",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/sol-amount-convert",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/sol-address-check",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/smpte-timecode",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/sepa-payment-file-check",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/security-txt-check",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/rrule-next-dates",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/rijksregister-be",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/retrieval-metrics",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/rank-fusion",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/psbt-decode",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/post-entities",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/payment-reference-check",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/near-duplicate-groups",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/money-format",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/merkle-claim-check",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/mcp-tool-lint",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/late-payment-interest-eu",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/kor-check-nl",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/jwt-inspect",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/json-repair",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/incassokosten-nl",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/gs1-barcode-parse",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/gitignore-match",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/fiscal-calendar",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/evm-tx-decode",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/evm-contract-address",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/evm-chain-facts",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/evm-abi-codec",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/erc4337-userop-check",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/epc-qr-payment",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/en16931-totals-check",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/eip7702-auth-check",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/eip712-explain",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/depreciation-schedule",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/cvss-score",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/coupon-schedule",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/country-locale-facts",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/conventional-commit-check",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/codeowners-match",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/ccd-x402-terms-check",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/ccd-tx-decode",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/ccd-plt-check",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/ccd-memo-codec",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/ccd-id-statement",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/ccd-amount-convert",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/ccd-agent-card-hash",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/ccd-address-check",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/business-days-world",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/btc-tx-decode",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/bolt11-decode",
+    "price_usdc": 0.002,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/bewaarplicht-nl",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/bank-account-check",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/answer-score",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/algo-tx-ref",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/algo-amount-convert",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/algo-address-check",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/address-format-world",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/accrued-interest",
+    "price_usdc": 0.001,
+    "description": null
+   },
+   {
+    "url": "https://x402-doctor.fizzl.eu/api/v1/tool/a2a-card-check",
+    "price_usdc": 0.001,
     "description": null
    }
   ],
-  "listed_endpoints": 28,
+  "listed_endpoints": 146,
   "payments": 77,
   "usdc": 1.127,
   "payers": 4,
@@ -10235,12 +10818,57 @@
     "description": null
    },
    {
+    "url": "https://api.vextorium.com/v1/fx-rates",
+    "price_usdc": 0.005,
+    "description": null
+   },
+   {
+    "url": "https://api.vextorium.com/v1/fed-rates",
+    "price_usdc": 0.003,
+    "description": null
+   },
+   {
+    "url": "https://api.vextorium.com/v1/llm-token-count",
+    "price_usdc": 0.003,
+    "description": null
+   },
+   {
+    "url": "https://api.vextorium.com/v1/classify-text",
+    "price_usdc": 0.005,
+    "description": null
+   },
+   {
+    "url": "https://api.vextorium.com/v1/market-sentiment",
+    "price_usdc": 0.006,
+    "description": null
+   },
+   {
+    "url": "https://api.vextorium.com/v1/us-crypto-regulation",
+    "price_usdc": 0.018,
+    "description": null
+   },
+   {
     "url": "https://api.vextorium.com/v1/mcp-inspect",
     "price_usdc": 0.005,
     "description": null
    },
    {
     "url": "https://api.vextorium.com/v1/ecb-exchange-rates",
+    "price_usdc": 0.003,
+    "description": null
+   },
+   {
+    "url": "https://api.vextorium.com/v1/wikipedia-summary",
+    "price_usdc": 0.005,
+    "description": null
+   },
+   {
+    "url": "https://api.vextorium.com/v1/earthquakes",
+    "price_usdc": 0.01,
+    "description": null
+   },
+   {
+    "url": "https://api.vextorium.com/v1/random",
     "price_usdc": 0.003,
     "description": null
    },
@@ -10505,21 +11133,6 @@
     "description": null
    },
    {
-    "url": "https://api.vextorium.com/v1/fed-rates",
-    "price_usdc": 0.003,
-    "description": null
-   },
-   {
-    "url": "https://api.vextorium.com/v1/market-sentiment",
-    "price_usdc": 0.006,
-    "description": null
-   },
-   {
-    "url": "https://api.vextorium.com/v1/llm-token-count",
-    "price_usdc": 0.003,
-    "description": null
-   },
-   {
     "url": "https://api.vextorium.com/v1/spain-boe-item",
     "price_usdc": 0.012,
     "description": null
@@ -10590,21 +11203,6 @@
     "description": null
    },
    {
-    "url": "https://api.vextorium.com/v1/fx-rates",
-    "price_usdc": 0.005,
-    "description": null
-   },
-   {
-    "url": "https://api.vextorium.com/v1/classify-text",
-    "price_usdc": 0.005,
-    "description": null
-   },
-   {
-    "url": "https://api.vextorium.com/v1/us-crypto-regulation",
-    "price_usdc": 0.018,
-    "description": null
-   },
-   {
     "url": "https://api.vextorium.com/v1/spain-boe-summary",
     "price_usdc": 0.004,
     "description": null
@@ -10640,6 +11238,11 @@
     "description": null
    },
    {
+    "url": "https://api.vextorium.com/v1/eu-inflation",
+    "price_usdc": 0.004,
+    "description": null
+   },
+   {
     "url": "https://api.vextorium.com/v1/solana-signature-verify",
     "price_usdc": 0.003,
     "description": null
@@ -10652,11 +11255,6 @@
    {
     "url": "https://api.vextorium.com/v1/ping",
     "price_usdc": 0.001,
-    "description": null
-   },
-   {
-    "url": "https://api.vextorium.com/v1/wikipedia-summary",
-    "price_usdc": 0.005,
     "description": null
    },
    {
@@ -10687,11 +11285,6 @@
    {
     "url": "https://api.vextorium.com/v1/tech-detect",
     "price_usdc": 0.005,
-    "description": null
-   },
-   {
-    "url": "https://api.vextorium.com/v1/eu-inflation",
-    "price_usdc": 0.004,
     "description": null
    },
    {
@@ -10796,11 +11389,6 @@
    },
    {
     "url": "https://api.vextorium.com/v1/business-days",
-    "price_usdc": 0.01,
-    "description": null
-   },
-   {
-    "url": "https://api.vextorium.com/v1/earthquakes",
     "price_usdc": 0.01,
     "description": null
    },
@@ -11006,11 +11594,6 @@
    },
    {
     "url": "https://api.vextorium.com/v1/eu-instrument-lookup",
-    "price_usdc": 0.003,
-    "description": null
-   },
-   {
-    "url": "https://api.vextorium.com/v1/random",
     "price_usdc": 0.003,
     "description": null
    },
@@ -11854,9 +12437,19 @@
     "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/energy/us-grid",
     "price_usdc": 0.03,
     "description": null
+   },
+   {
+    "url": "https://os.overloadstudio.ca/api/v1/crypto/protocol-risk",
+    "price_usdc": 0.02,
+    "description": null
+   },
+   {
+    "url": "https://os.overloadstudio.ca/api/v1/pharma/safety",
+    "price_usdc": 0.02,
+    "description": null
    }
   ],
-  "listed_endpoints": 53,
+  "listed_endpoints": 55,
   "payments": 5,
   "usdc": 0.11,
   "payers": 2,
@@ -11982,11 +12575,6 @@
    },
    {
     "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/alpha-prices",
-    "price_usdc": 0.02,
-    "description": null
-   },
-   {
-    "url": "https://api.carbon-cashmere.de/v1/subtensor-derivatives/events/:block_number",
     "price_usdc": 0.02,
     "description": null
    },
@@ -12147,6 +12735,11 @@
    },
    {
     "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/alpha-price-history/:netuid",
+    "price_usdc": 0.02,
+    "description": null
+   },
+   {
+    "url": "https://api.carbon-cashmere.de/v1/subtensor-derivatives/events/:block_number",
     "price_usdc": 0.02,
     "description": null
    },

@@ -29,19 +29,19 @@
    "x402 Bazaar"
   ],
   "listed_endpoints": 628,
-  "payments": 780,
-  "usdc": 4.462,
+  "payments": 783,
+  "usdc": 4.465,
   "payers": 16,
   "relayed_share": 1.0,
   "classic_transfers_excluded": 1,
   "first_paid": "2026-07-04T14:52:48Z",
-  "last_paid": "2026-12-31T20:34:02Z",
+  "last_paid": "2027-01-02T10:34:06Z",
   "sample_txs": [
+   "22cfbfb7922a8834fa2529df6d38f6d55018181b506dfc34acc0137836088ad4",
+   "f68feed8d65cd8cc82a0062663b090d7aa733f34646d61f8ee7480cf3bb4a97f",
+   "0c4b80287eb7dc079c5c1bf153662567eef14583ac1b2b1d1a61514e6d6b7d63",
    "e8bc837d5aa153e889e84e9f0f279cad51038e7561c2477d1d1fa4668b0dcdca",
-   "68ae7edc38ef550a2e8926da5f296e5369114f67d6c2acaa4f2af340a98ab4fe",
-   "7ebedc905183724baae745a104e9fe0b2d1175f8d855dd4af4c259f894b0029d",
-   "155010c577f21849f869f1377d0399ca7adacffe83103af499fe249ce9de19ae",
-   "082c988962251ab441554e128123197f231e0dd2f1b85e57482ff6f3294a77e2"
+   "68ae7edc38ef550a2e8926da5f296e5369114f67d6c2acaa4f2af340a98ab4fe"
   ],
   "hosts": [
    "agent402.tools"
@@ -53,20 +53,20 @@
   "sources": [
    "x402 Bazaar"
   ],
-  "listed_endpoints": 1268,
-  "payments": 374,
-  "usdc": 0.951,
+  "listed_endpoints": 1266,
+  "payments": 376,
+  "usdc": 0.955,
   "payers": 5,
   "relayed_share": 1.0,
   "classic_transfers_excluded": 0,
   "first_paid": "2026-10-24T04:39:38Z",
-  "last_paid": "2027-01-01T10:03:18Z",
+  "last_paid": "2027-01-02T10:34:21Z",
   "sample_txs": [
+   "d5c6db8ecff2dda1e5f579123f97cf763a210ef9a2d0fff379da325083fe3560",
+   "c7995ea38649e5535b5c344e94704415af3dc16362f14a0ae4f8852d7e030f9d",
    "9219ba862697e6fa511ca9bb1cbc0e4e2bf7945da0ba02ed2a7ff8a307a87bac",
    "82badcee1e4f6cc2cec264af12b9fc0207bd6d09ca066cc88f1afed422056433",
-   "a613400583a78462bb5e2ce9c09a62c332a819ff622317395bc0f390888707fa",
-   "6cd78287ac44dc8eae804f84cb583376917a7ea6eb556ca9574d986b921aeb0e",
-   "12442c56c3174b7ecb62ca9112b9da2253e91f4f48e7875b8352a2fb24695132"
+   "a613400583a78462bb5e2ce9c09a62c332a819ff622317395bc0f390888707fa"
   ],
   "hosts": [
    "api.chainmarket-api.workers.dev",
@@ -86,7 +86,7 @@
   "sources": [
    "x402 Bazaar"
   ],
-  "listed_endpoints": 28,
+  "listed_endpoints": 146,
   "payments": 77,
   "usdc": 1.127,
   "payers": 4,
@@ -239,7 +239,7 @@
   "sources": [
    "x402 Bazaar"
   ],
-  "listed_endpoints": 53,
+  "listed_endpoints": 55,
   "payments": 5,
   "usdc": 0.11,
   "payers": 2,

@@ -91,12 +91,57 @@
    "description": null
   },
   {
+   "url": "https://api.vextorium.com/v1/fx-rates",
+   "price_usdc": 0.005,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/fed-rates",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/llm-token-count",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/classify-text",
+   "price_usdc": 0.005,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/market-sentiment",
+   "price_usdc": 0.006,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/us-crypto-regulation",
+   "price_usdc": 0.018,
+   "description": null
+  },
+  {
    "url": "https://api.vextorium.com/v1/mcp-inspect",
    "price_usdc": 0.005,
    "description": null
   },
   {
    "url": "https://api.vextorium.com/v1/ecb-exchange-rates",
+   "price_usdc": 0.003,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/wikipedia-summary",
+   "price_usdc": 0.005,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/earthquakes",
+   "price_usdc": 0.01,
+   "description": null
+  },
+  {
+   "url": "https://api.vextorium.com/v1/random",
    "price_usdc": 0.003,
    "description": null
   },
@@ -361,21 +406,6 @@
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/fed-rates",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/market-sentiment",
-   "price_usdc": 0.006,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/llm-token-count",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
    "url": "https://api.vextorium.com/v1/spain-boe-item",
    "price_usdc": 0.012,
    "description": null
@@ -446,21 +476,6 @@
    "description": null
   },
   {
-   "url": "https://api.vextorium.com/v1/fx-rates",
-   "price_usdc": 0.005,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/classify-text",
-   "price_usdc": 0.005,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/us-crypto-regulation",
-   "price_usdc": 0.018,
-   "description": null
-  },
-  {
    "url": "https://api.vextorium.com/v1/spain-boe-summary",
    "price_usdc": 0.004,
    "description": null
@@ -496,6 +511,11 @@
    "description": null
   },
   {
+   "url": "https://api.vextorium.com/v1/eu-inflation",
+   "price_usdc": 0.004,
+   "description": null
+  },
+  {
    "url": "https://api.vextorium.com/v1/solana-signature-verify",
    "price_usdc": 0.003,
    "description": null
@@ -508,11 +528,6 @@
   {
    "url": "https://api.vextorium.com/v1/ping",
    "price_usdc": 0.001,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/wikipedia-summary",
-   "price_usdc": 0.005,
    "description": null
   },
   {
@@ -543,11 +558,6 @@
   {
    "url": "https://api.vextorium.com/v1/tech-detect",
    "price_usdc": 0.005,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/eu-inflation",
-   "price_usdc": 0.004,
    "description": null
   },
   {
@@ -652,11 +662,6 @@
   },
   {
    "url": "https://api.vextorium.com/v1/business-days",
-   "price_usdc": 0.01,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/earthquakes",
    "price_usdc": 0.01,
    "description": null
   },
@@ -862,11 +867,6 @@
   },
   {
    "url": "https://api.vextorium.com/v1/eu-instrument-lookup",
-   "price_usdc": 0.003,
-   "description": null
-  },
-  {
-   "url": "https://api.vextorium.com/v1/random",
    "price_usdc": 0.003,
    "description": null
   },

@@ -46,11 +46,6 @@
    "description": null
   },
   {
-   "url": "https://api.carbon-cashmere.de/v1/subtensor-derivatives/events/:block_number",
-   "price_usdc": 0.02,
-   "description": null
-  },
-  {
    "url": "https://api.carbon-cashmere.de/v1/btc-derivatives/diversity",
    "price_usdc": 0.02,
    "description": null
@@ -207,6 +202,11 @@
   },
   {
    "url": "https://api.carbon-cashmere.de/v1/bittensor-derivatives/alpha-price-history/:netuid",
+   "price_usdc": 0.02,
+   "description": null
+  },
+  {
+   "url": "https://api.carbon-cashmere.de/v1/subtensor-derivatives/events/:block_number",
    "price_usdc": 0.02,
    "description": null
   },
